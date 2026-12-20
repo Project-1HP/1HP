@@ -1,0 +1,259 @@
+### EPISTEMIC ILLUMINATED TERMINOLOGY
+
+Scientific · Epistemological · Optical · Photonic · Cognitive · Linguistic · Informational · Institutional
+
+### 01\. Terminological Calibration
+
+The conventional spelling is illuminated. The term illuminated can describe the physical production of light, the visibility of information, the clarification of knowledge, or the symbolic representation of understanding.
+
+Within an epistemic framework, epistemic illumination can be defined as:
+
+> The systematic process of making information, evidence, relationships, assumptions, uncertainties, and knowledge structures more observable, intelligible, and independently examinable.
+
+This is a proposed organizing definition, not a universally standardized scientific term.
+
+### 02\. Foundational Epistemic Terminology
+
+| Term                      | Technical meaning                                                                        |
+| ------------------------- | ---------------------------------------------------------------------------------------- |
+| Epistemic illumination    | Making the basis and structure of knowledge intelligible.                                |
+| Epistemic transparency    | Visibility of the methods, sources, assumptions, and limitations underlying a claim.     |
+| Epistemic visibility      | The degree to which relevant knowledge and evidence can be observed.                     |
+| Epistemic clarity         | The absence or reduction of avoidable ambiguity in knowledge representation.             |
+| Epistemic resolution      | The level of analytical detail at which information can be distinguished.                |
+| Epistemic legibility      | The extent to which knowledge can be interpreted by an intended observer.                |
+| Epistemic disclosure      | Making relevant information available for examination.                                   |
+| Epistemic traceability    | The ability to follow a claim back to its supporting sources.                            |
+| Epistemic accessibility   | The ability to obtain, understand, and evaluate knowledge.                               |
+| Epistemic observability   | The capacity to infer a system's internal state from available outputs and measurements. |
+| Epistemic differentiation | Separating facts, interpretations, assumptions, and hypotheses.                          |
+| Epistemic calibration     | Aligning confidence in a claim with the strength of available evidence.                  |
+
+### 03\. Optical and Photonic Terminology
+
+These are established physical and engineering concepts relevant to literal illumination.
+
+| Term                  | Technical meaning                                                          |
+| --------------------- | -------------------------------------------------------------------------- |
+| Illumination          | Incident light falling on a surface or region.                             |
+| Luminous flux         | Total visible-light output, measured in lumens.                            |
+| Luminous intensity    | Luminous flux emitted per unit solid angle, measured in candela.           |
+| Illuminance           | Luminous flux incident per unit area, measured in lux.                     |
+| Luminance             | Photometric measure of light emitted or reflected in a given direction.    |
+| Radiometry            | Measurement of electromagnetic radiation energy.                           |
+| Photometry            | Measurement of visible light weighted by human visual sensitivity.         |
+| Reflectance           | Ratio of reflected radiant or luminous power to incident power.            |
+| Transmittance         | Ratio of transmitted power to incident power.                              |
+| Refraction            | Change in propagation direction caused by a change in wave velocity.       |
+| Diffraction           | Wave spreading and interference associated with apertures or obstacles.    |
+| Scattering            | Redirection of electromagnetic radiation through interactions with matter. |
+| Spectral distribution | Distribution of radiant power across wavelengths.                          |
+| Optical resolution    | Ability of an optical system to distinguish closely spaced details.        |
+| Photonic propagation  | Transmission of optical signals through a medium or system.                |
+| Waveguide             | Structure that confines and directs electromagnetic waves.                 |
+| Photodetection        | Conversion of incident optical radiation into a measurable signal.         |
+
+Important distinction: Illuminance, luminance, and luminous intensity are different photometric quantities. They should not be used interchangeably.
+
+### 04\. Cognitive and Neurolinguistic Illumination
+
+This section addresses the relationship between information presentation, perception, cognition, and understanding.
+
+| Term                         | Technical meaning                                                         |
+| ---------------------------- | ------------------------------------------------------------------------- |
+| Cognitive clarity            | Organization of information in a way that supports comprehension.         |
+| Attentional salience         | The degree to which a stimulus attracts attention.                        |
+| Selective attention          | Prioritization of particular stimuli or information.                      |
+| Perceptual organization      | Structuring sensory information into recognizable patterns.               |
+| Pattern recognition          | Identification of recurring structures or relationships.                  |
+| Cognitive accessibility      | Presentation that accommodates differences in cognitive processing.       |
+| Semantic transparency        | How readily meaning can be inferred from an expression or representation. |
+| Conceptual mapping           | Representation of relationships between concepts.                         |
+| Metacognitive awareness      | Awareness of one's own cognitive processes.                               |
+| Cognitive load               | Mental processing demands imposed by a task.                              |
+| Information processing       | Acquisition, transformation, storage, and retrieval of information.       |
+| Disambiguation               | Resolution of competing meanings or interpretations.                      |
+| Graphemic clarity            | Legibility and consistency of written symbols and characters.             |
+| Articulatory intelligibility | Clarity with which language or information is expressed and understood.   |
+| Neurolinguistic processing   | Cognitive and neural processes involved in language.                      |
+
+### Articulatory illumination
+
+A proposed classification for the clarification of language through:
+
+* Terminological precision.
+
+* Graphemic consistency.
+
+* Semantic correspondence.
+
+* Syntactic organization.
+
+* Contextual interpretation.
+
+* Descriptive intelligibility.
+
+* Documentary traceability.
+
+### 05\. Scientific and Research Illumination
+
+| Term                        | Technical meaning                                                                             |
+| --------------------------- | --------------------------------------------------------------------------------------------- |
+| Evidence disclosure         | Presentation of the evidence supporting a conclusion.                                         |
+| Data visualization          | Graphical representation of data.                                                             |
+| Scientific reproducibility  | Ability to obtain consistent results using the same data, methods, and analytical procedures. |
+| Replicability               | Ability to obtain consistent findings through independent studies using new data.             |
+| Observability               | Ability to infer internal system states from measurable outputs.                              |
+| Measurement transparency    | Disclosure of measurement methods, instruments, and limitations.                              |
+| Methodological transparency | Disclosure of research design and analytical procedures.                                      |
+| Uncertainty quantification  | Numerical characterization of uncertainty.                                                    |
+| Sensitivity analysis        | Examination of how results change under variations in assumptions or inputs.                  |
+| Causal inference            | Estimation of causal relationships under specified assumptions.                               |
+| Provenance analysis         | Examination of the origin and history of information or data.                                 |
+| Independent verification    | Evaluation of a claim through an independent process.                                         |
+| Evidence stratification     | Organization of evidence according to source, quality, relevance, and confidence.             |
+| Analytical resolution       | The granularity at which a phenomenon is examined.                                            |
+
+### 06\. Information and Computational Illumination
+
+| Term                     | Technical meaning                                                                |
+| ------------------------ | -------------------------------------------------------------------------------- |
+| Information transparency | Visibility into information flows and transformations.                           |
+| Data lineage             | Record of data origins and transformations.                                      |
+| Metadata                 | Information describing other data.                                               |
+| Telemetry                | Automated collection and transmission of measurements from a system.             |
+| Observability pipeline   | Collection and analysis of logs, metrics, traces, and related signals.           |
+| System instrumentation   | Integration of measurement mechanisms into a system.                             |
+| Distributed tracing      | Tracking operations across distributed services.                                 |
+| Signal-to-noise ratio    | Ratio of meaningful signal power to noise power.                                 |
+| Information entropy      | Quantification of uncertainty in an information source.                          |
+| Information fidelity     | Degree to which information is preserved through transmission or transformation. |
+| Data integrity           | Preservation of data accuracy and consistency.                                   |
+| Provenance metadata      | Metadata documenting the origin and transformation history of information.       |
+| Audit trail              | Chronological record of relevant actions and changes.                            |
+| Explainability           | Capacity to provide understandable accounts of system outputs or behavior.       |
+| Interpretability         | Degree to which a model or system can be understood by humans.                   |
+| Algorithmic transparency | Disclosure of relevant information about algorithmic operation and governance.   |
+
+Technical distinction: Transparency does not automatically establish explainability, and explainability does not automatically establish correctness.
+
+### 07\. Institutional and Governance Illumination
+
+| Term                            | Technical meaning                                                             |
+| ------------------------------- | ----------------------------------------------------------------------------- |
+| Institutional transparency      | Visibility into organizational structures, decisions, and operations.         |
+| Accountability                  | Obligation to explain and answer for decisions or conduct.                    |
+| Fiduciary transparency          | Disclosure relevant to duties, conflicts, decisions, and entrusted interests. |
+| Procedural transparency         | Visibility into the steps and rules governing a process.                      |
+| Decision traceability           | Ability to reconstruct how a decision was reached.                            |
+| Conflict-of-interest disclosure | Identification of interests that may compromise impartiality.                 |
+| Public-record accessibility     | Ability to obtain records subject to applicable access rules.                 |
+| Governance observability        | Ability to examine governance activity through documented evidence.           |
+| Oversight visibility            | Availability of information necessary for meaningful supervision.             |
+| Institutional auditability      | Capacity to examine institutional activity against defined criteria.          |
+| Procedural legibility           | Ability to understand the structure and requirements of a procedure.          |
+| Regulatory disclosure           | Information reporting required by applicable regulatory frameworks.           |
+
+### 08\. Illuminated Diagnostic Variables
+
+A proposed diagnostic framework can examine whether a system makes relevant information sufficiently visible.
+
+| Variable        | Diagnostic question                                   |
+| --------------- | ----------------------------------------------------- |
+| Visibility      | Can the relevant information be observed?             |
+| Resolution      | Is sufficient detail available?                       |
+| Fidelity        | Has the information been preserved accurately?        |
+| Provenance      | Can its origin be established?                        |
+| Chronology      | Can its sequence be reconstructed?                    |
+| Accessibility   | Can authorized observers obtain it?                   |
+| Intelligibility | Can the information be understood?                    |
+| Reproducibility | Can the analytical process be repeated?               |
+| Independence    | Can the finding be independently evaluated?           |
+| Uncertainty     | Are limitations and unknowns disclosed?               |
+| Continuity      | Does the information remain available over time?      |
+| Integrity       | Can unauthorized or undocumented changes be detected? |
+
+### 09\. STRATIFORM Integration
+
+| STRATIFORM dimension        | Illuminated function                                                          |
+| --------------------------- | ----------------------------------------------------------------------------- |
+| Omniscale Dire Stratus      | Visibility across multiple analytical scales.                                 |
+| Fault-Tolerant Superstratum | Preservation of visibility during failure, disruption, or degraded operation. |
+| Continuity Stratification   | Chronological continuity and historical traceability.                         |
+| Articulacy Substrate        | Linguistic, semantic, graphemic, and documentary intelligibility.             |
+| Epistemic Stratification    | Separation of evidence, interpretation, inference, and uncertainty.           |
+
+These are proposed functional correspondences within the STRATIFORM architecture.
+
+### 10\. SCOUT · SCION · SECRETARY Integration
+
+| Function                      | Illumination responsibility                                                              | Output                      |
+| ----------------------------- | ---------------------------------------------------------------------------------------- | --------------------------- |
+| SCOUT I — EPISTEMIC           | Identifies evidence, origins, provenance, uncertainty, and knowledge classifications.    | Evidence visibility         |
+| SCION II — SCIENTIFIC         | Examines structures, measurements, relationships, hypotheses, and validation.            | Analytical visibility       |
+| SECRETARY I\|I — ARTICULATORY | Clarifies terminology, graphemes, semantic correspondence, and documentary presentation. | Descriptive intelligibility |
+
+The three functions can operate independently or in coordinated equilibrium.
+
+### 11\. Proposed Epistemic Illumination Registry
+
+The following numerical classifications are project-specific organizational labels, not established scientific standards.
+
+| Classification | Proposed designation              |
+| -------------- | --------------------------------- |
+| EI-00          | Unilluminated / Unexamined        |
+| EI-01          | Initial Observation               |
+| EI-02          | Source Identification             |
+| EI-03          | Provenance Disclosure             |
+| EI-04          | Structural Visibility             |
+| EI-05          | Analytical Resolution             |
+| EI-06          | Semantic Clarification            |
+| EI-07          | Independent Verification          |
+| EI-08          | Continuity and Auditability       |
+| EI-09          | Integrated Epistemic Illumination |
+
+A classification should describe the demonstrated state of a record or process, not imply that every underlying claim is true.
+
+### 12\. Operational Sequence
+
+Observation → Identification → Disclosure → Measurement → Differentiation → Analysis → Articulation → Verification → Audit → Continuity
+
+Each stage should preserve the distinction between:
+
+* Observed information.
+
+* Established evidence.
+
+* Analytical interpretation.
+
+* Inferred relationships.
+
+* Hypothetical explanations.
+
+* Unresolved uncertainty.
+
+* Contradictory evidence.
+
+* Unverifiable assertions.
+
+### 13\. Foundational Principle
+
+Epistemic illumination is not the manufacture of certainty. It is the systematic reduction of avoidable obscurity while preserving uncertainty wherever the evidence remains incomplete.
+
+Its central objective is to make information:
+
+* Visible without distortion.
+
+* Accessible without unnecessary obstruction.
+
+* Intelligible without semantic manipulation.
+
+* Traceable without undocumented alteration.
+
+* Measurable without false precision.
+
+* Independently examinable without forced agreement.
+
+* Continuously auditable without silent overwriting.
+
+Evidence establishes what is supported. Science examines how it is supported. Articulacy makes the result intelligible. Illumination makes the entire process observable.
