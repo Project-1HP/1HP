@@ -1,0 +1,543 @@
+The six capacities should be incorporated into one STRATIFORM Private Fiduciary Accountability Registry, with six independent liability modules and one shared notice, evidence, and review procedure.
+
+They must remain legally differentiated. A trustee is not interchangeable with an executor; a conservator is not automatically governed by the same duties as an attorney-in-fact; corporate directors and investment advisers have separate statutory and regulatory frameworks.
+
+The architecture below treats each capacity as a distinct relationship, identifies its source of authority, examines its duties and potential liabilities, and connects the findings to an auditable notice process.
+
+### GROUNDZERO +1HP — STRATIFORM
+
+### Six-Capacity Private Fiduciary Accountability & Liability Architecture
+
+### 1\. Six independent fiduciary capacities
+
+| Capacity                           | Principal accountability subject               | Primary examination                                                                    |
+| ---------------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Trustee                            | Trust and beneficiary interests                | Loyalty, prudence, impartiality, accounting, disclosure                                |
+| Executor / personal representative | Decedent's estate and interested successors    | Estate preservation, administration, claims, accounting, distribution                  |
+| Conservator                        | Protected person's estate                      | Court-authorized scope, prudent management, safeguarding, accounting                   |
+| Attorney-in-fact / agent           | Principal's interests                          | Actual delegated authority, loyalty, care, records, conflicts, proper use of authority |
+| Corporate director                 | Corporation and applicable corporate interests | Good faith, prudent care, corporate interests, conflicts, oversight                    |
+| Investment adviser                 | Advisory client                                | Fiduciary duty, conflicts, disclosure, advice, portfolio management, custody and fees  |
+
+Arizona statutory anchors include the trust code, probate provisions, conservatorship provisions, power-of-attorney provisions, and corporate director standards. Duty of loyalty +5
+
+### 2\. Role-specific statutory and liability modules
+
+### FID-01 — Trustee
+
+Arizona references
+
+* A.R.S. § 14-10802 — Duty of loyalty.
+
+* § 14-10804 — Prudent administration.
+
+* § 14-10807 — Delegation.
+
+* § 14-10813 — Duty to inform and report.
+
+* § 14-11001 — Remedies for breach of trust.
+
+* § 14-11010 — Limits on personal liability.
+
+Examine:
+
+* Diversion or misuse of trust assets.
+
+* Undisclosed conflicts or self-dealing.
+
+* Improper distributions.
+
+* Failure to account.
+
+* Improper delegation or monitoring.
+
+* Loss attributable to a breach of duty.
+
+A trustee's personal liability must be distinguished from liability asserted against the trust or in the trustee's fiduciary capacity. Duty of loyalty +3
+
+### FID-02 — Executor / Personal Representative
+
+Arizona references
+
+* A.R.S. § 14-3701 — Commencement of powers and duties.
+
+* § 14-3703 — General duties and liability.
+
+* § 14-3709 — Possession and control of estate property.
+
+* § 14-3715 — Authorized transactions.
+
+* § 14-3808 — Individual liability.
+
+Examine:
+
+* Estate inventory and asset preservation.
+
+* Creditor claims and payment priorities.
+
+* Beneficiary and successor interests.
+
+* Related-party transactions.
+
+* Estate accounting.
+
+* Distribution accuracy and timing.
+
+* Personal fault and resulting loss.
+
+The executor's authority generally begins upon appointment. An estate administration dispute must be examined against the will, appointment, applicable probate procedures, and court orders. azleg.gov +3
+
+### FID-03 — Conservator
+
+Arizona references
+
+* A.R.S. § 14-5417 — General fiduciary duty.
+
+* § 14-5424 — Powers of administration.
+
+* § 14-5429 — Personal liability.
+
+* § 14-5423 — Protection of persons dealing with conservators.
+
+Examine:
+
+* Court appointment and letters of conservatorship.
+
+* Restrictions on delegated authority.
+
+* Asset protection and investment decisions.
+
+* Expenditures for the protected person.
+
+* Conflicts of interest.
+
+* Accounting and reporting.
+
+* Court approval requirements.
+
+* Personal fault and estate liability.
+
+A conservator's authority must be compared with the actual court appointment and any restrictions on the letters. General duty of conservator +3
+
+### FID-04 — Attorney-in-Fact / Agent
+
+Arizona references
+
+* A.R.S. § 14-5501 — Creation and validity of durable power of attorney.
+
+* § 14-5503 — Relationship with court-appointed fiduciary.
+
+* § 14-5504 — Revocation and termination.
+
+* § 14-5506 — Intimidation, deception, and capacity.
+
+Examine:
+
+* Validity and scope of the instrument.
+
+* Actual authority for each transaction.
+
+* Principal's instructions and interests.
+
+* Unauthorized transfers.
+
+* Conflicts and personal benefit.
+
+* Recordkeeping and accounting.
+
+* Termination or revocation of authority.
+
+* Accountability to a subsequently appointed conservator.
+
+Do not assume that every act of an attorney-in-fact is automatically valid or that every disputed transaction establishes exploitation. The instrument and applicable agency duties must be examined. azleg.gov +3
+
+### FID-05 — Corporate Director
+
+Arizona references
+
+* A.R.S. § 10-3801 — Board authority and corporate management.
+
+* § 10-3830 — General standards for directors.
+
+Examine:
+
+* Board authority and delegation.
+
+* Good-faith decision-making.
+
+* Reasonable care.
+
+* Conflicts of interest.
+
+* Related-party transactions.
+
+* Financial oversight.
+
+* Reliance on officers, experts, and committees.
+
+* Corporate injury and causation.
+
+An important statutory qualification: § 10-3830 provides a presumption concerning directors' compliance and specifies a clear-and-convincing-evidence burden to rebut it in proceedings under the section. It also expressly distinguishes directors from trustees. azleg.gov +1
+
+### FID-06 — Investment Adviser
+
+Federal references
+
+* Investment Advisers Act of 1940.
+
+* Advisers Act § 206, 15 U.S.C. § 80b-6.
+
+* SEC Commission Interpretation, Release IA-5248 (2019).
+
+Arizona reference
+
+\- Arizona Corporation Commission Securities Division and applicable Arizona securities statutes.
+
+Examine:
+
+* Registration and regulatory status.
+
+* Advisory agreement and scope of services.
+
+* Duty of care and loyalty.
+
+* Investment recommendations.
+
+* Portfolio monitoring.
+
+* Conflicts and compensation.
+
+* Custody and asset handling.
+
+* Best execution where applicable.
+
+* Material disclosures.
+
+* Client losses and causation.
+
+The SEC describes an investment adviser's federal fiduciary duty as encompassing care and loyalty, including acting in the client's best interest and addressing conflicts. Do not automatically apply that same standard to every broker, salesperson, or financial service provider. SEC +3
+
+### 3\. Unified STRATIFORM liability notice form
+
+# GROUNDZERO +1HP — STRATIFORM
+## SIX-CAPACITY PRIVATE FIDUCIARY ACCOUNTABILITY NOTICE
+
+**Document reference:** STR-FID-001
+**Jurisdiction:** Arizona, subject to applicable jurisdictional verification
+**Classification:** Formal notice of potential fiduciary concern
+**Status:** Request for accountability, documentation, and review
+
+### A. NOTICE PARTIES
+
+**Notifying party**
+
+Name: ______________________________________
+
+Address: ____________________________________
+
+Contact: ____________________________________
+
+Legal capacity or interest: _____________________
+
+**Recipient**
+
+Name: ______________________________________
+
+Organization: _________________________________
+
+Address: ____________________________________
+
+Position or professional capacity: _______________
+
+### B. FIDUCIARY CAPACITY IDENTIFICATION
+
+Select each capacity relevant to the identified matter:
+
+- [ ] Trustee
+- [ ] Executor / Personal Representative
+- [ ] Conservator
+- [ ] Attorney-in-Fact / Agent
+- [ ] Corporate Director
+- [ ] Investment Adviser
+- [ ] Multiple capacities
+- [ ] Capacity not yet established
+
+**Instrument, appointment, or relationship establishing authority:**
+
+________________________________________________
+
+**Date authority commenced:** ____________________
+
+**Date authority terminated, if applicable:** ________
+
+**Governing jurisdiction:** _______________________
+
+### C. RIGHTS-HOLDER / PROTECTED INTEREST
+
+Identify the person, beneficiary, principal, estate, corporation, or advisory client whose interests are implicated.
+
+Name or entity: _________________________________
+
+Nature of interest: ______________________________
+
+Relationship to recipient: ________________________
+
+Source establishing the interest: _________________
+
+### D. ACCOUNTABILITY EVENT
+
+Event reference: _________________________________
+
+Date or period: __________________________________
+
+Description of event:
+
+________________________________________________
+
+________________________________________________
+
+Individuals or organizations involved:
+
+________________________________________________
+
+Authority exercised or decision made:
+
+________________________________________________
+
+### E. DUTY IDENTIFICATION
+
+Identify the specific duty allegedly applicable.
+
+- [ ] Loyalty
+- [ ] Care and prudence
+- [ ] Impartiality
+- [ ] Accounting
+- [ ] Disclosure
+- [ ] Asset preservation
+- [ ] Proper administration
+- [ ] Compliance with instrument or appointment
+- [ ] Conflict-of-interest management
+- [ ] Delegation and supervision
+- [ ] Investment management
+- [ ] Other: __________________________
+
+Source of duty:
+
+________________________________________________
+
+Specific statutory, regulatory, contractual, or instrument provision:
+
+________________________________________________
+
+### F. CONDUCT UNDER REVIEW
+
+Describe the action or omission and explain why it may be inconsistent with the identified duty.
+
+________________________________________________
+
+________________________________________________
+
+________________________________________________
+
+Evidentiary classification:
+
+- [ ] Direct observation
+- [ ] Contemporaneous record
+- [ ] Financial documentation
+- [ ] Contractual documentation
+- [ ] Institutional record
+- [ ] Third-party statement
+- [ ] Analytical inference
+- [ ] Unverified allegation
+
+### G. FINANCIAL AND PROPERTY ACCOUNTABILITY
+
+Asset, account, or resource involved:
+
+________________________________________________
+
+Original or estimated value: ______________________
+
+Transaction or disputed amount: __________________
+
+Date of transaction: ____________________________
+
+Recipient or destination: ________________________
+
+Supporting records:
+
+________________________________________________
+
+Potential loss or benefit:
+
+________________________________________________
+
+Whether loss is established:
+
+- [ ] Established
+- [ ] Partially established
+- [ ] Alleged
+- [ ] Disputed
+- [ ] Not yet quantified
+
+### H. CONFLICT AND DISCLOSURE REVIEW
+
+Identify any known or suspected conflict.
+
+________________________________________________
+
+Was the conflict disclosed?
+
+- [ ] Yes
+- [ ] No
+- [ ] Partially
+- [ ] Unknown
+- [ ] Not applicable
+
+Was informed consent obtained where legally relevant?
+
+- [ ] Yes
+- [ ] No
+- [ ] Disputed
+- [ ] Unknown
+- [ ] Not applicable
+
+Related-party transactions:
+
+________________________________________________
+
+### I. REQUEST FOR ACCOUNTING AND DOCUMENTATION
+
+To the extent required by law or otherwise authorized, request:
+
+1. Identification of the fiduciary's authority.
+2. A copy or identification of the governing instrument or appointment.
+3. An accounting of relevant assets and transactions.
+4. Relevant financial statements and transaction records.
+5. Identification of fees, compensation, and commissions.
+6. Identification of conflicts and material disclosures.
+7. Explanation of disputed decisions.
+8. Identification of delegated responsibilities.
+9. Relevant correction and review records.
+10. Identification of applicable complaint or judicial review procedures.
+
+### J. REQUESTED CORRECTIVE ACTION
+
+- [ ] Written explanation.
+- [ ] Accounting reconciliation.
+- [ ] Correction of records.
+- [ ] Disclosure of authorized records.
+- [ ] Independent financial review.
+- [ ] Conflict-of-interest review.
+- [ ] Asset recovery or restoration, where legally available.
+- [ ] Reconsideration of disputed action.
+- [ ] Supervisory review.
+- [ ] Regulatory referral.
+- [ ] Judicial review.
+- [ ] Other: __________________________
+
+Requested response date: ________________________
+
+This date is a requested response date, not an independently established statutory deadline.
+
+### K. POTENTIAL LIABILITY CLASSIFICATION
+
+- [ ] No breach established; information requested.
+- [ ] Authority requires verification.
+- [ ] Potential duty violation.
+- [ ] Potential conflict of interest.
+- [ ] Potential failure to account.
+- [ ] Potential improper administration.
+- [ ] Potential breach of fiduciary duty.
+- [ ] Potential financial loss.
+- [ ] Causation requires examination.
+- [ ] Existing formal finding.
+- [ ] Unresolved.
+
+### L. RECORD PRESERVATION
+
+Please preserve relevant records within your possession, custody, or control where preservation obligations apply, including financial, contractual, administrative, electronic, and communication records concerning the identified events.
+
+### M. NOTICE DECLARATION
+
+This notice is intended to identify specific accountability concerns and request an evidence-based response.
+
+It does not independently create fiduciary obligations, establish a debt, prove a breach, establish damages, or replace a legally required judicial or administrative filing.
+
+The notifying party distinguishes personal observations, documentary evidence, attributed statements, analytical inferences, and unresolved allegations.
+
+Signature: ____________________________________
+
+Printed name: _________________________________
+
+Date: ________________________________________
+
+Attachments:
+
+1. __________________________________________
+2. __________________________________________
+3. __________________________________________
+4. __________________________________________
+
+---
+
+## N. STRATIFORM INTERNAL REVIEW
+
+**Scout I — Epistemic**
+
+Source identification, chronology, authority, provenance, authorship, and evidentiary status.
+
+**Scion II — Scientific**
+
+Financial reconciliation, transaction examination, measurement, comparison, causal analysis, and reproducibility.
+
+**Secretary I|I — Articulatory**
+
+Descriptive accuracy, terminology correspondence, documentary integrity, and accessible reporting.
+
+**Final review status:**
+
+- [ ] Descriptive
+- [ ] Analytical
+- [ ] Validatable
+- [ ] Operational
+- [ ] Unresolved
+
+**Governing principle:**
+
+OBSERVATION ≠ INTERPRETATION ≠ ATTRIBUTION ≠ ADMINISTRATIVE FINDING ≠ LEGAL DETERMINATION.
+
+**STRATIFORM accountability rule:**
+
+IDENTIFY THE RELATIONSHIP → ESTABLISH THE AUTHORITY → IDENTIFY THE DUTY → EXAMINE THE CONDUCT → VERIFY THE EVIDENCE → TEST CAUSATION → IDENTIFY THE REMEDY.
+
+### 4\. Important liability distinctions
+
+These distinctions prevent the notice from making legally unsupported demands:
+
+| Issue              | Required distinction                                                             |
+| ------------------ | -------------------------------------------------------------------------------- |
+| Fiduciary duty     | Must have a recognized legal source.                                             |
+| Breach             | Requires evidence of conduct inconsistent with an applicable duty.               |
+| Personal liability | May differ from liability of an estate, trust, or corporation.                   |
+| Financial loss     | Must be identified and supported.                                                |
+| Causation          | Must connect the conduct to the claimed loss under the applicable standard.      |
+| Accounting         | Disclosure rights and accounting obligations depend on the relationship and law. |
+| Nonresponse        | Does not automatically establish liability or admission.                         |
+| Remedy             | Depends on standing, jurisdiction, procedural requirements, and available law.   |
+
+### 5\. Operational recommendation
+
+Keep the six modules independent in the registry, but use the same event identifier and evidence-provenance structure when one event involves multiple capacities.
+
+For example, a trustee who appoints an investment adviser may create two distinct lines of accountability:
+
+* The trustee's responsibility for prudent selection, delegation, and monitoring.
+
+* The adviser's responsibility for the services and advice undertaken.
+
+One person's conduct should not automatically be attributed to the other. Arizona's trustee-delegation statute expressly addresses selection, delegation terms, and periodic review. Delegation by trustee +1
+
+Jurisdiction qualification: This draft is Arizona-oriented because that was the jurisdiction specified in the preceding framework. If the relevant trust, estate, conservatorship, principal, corporation, or adviser is governed by Oklahoma or another jurisdiction, the applicable statutory module must be changed. I'm not a lawyer; have counsel verify the current law, notice method, standing, and deadlines before sending or filing it.
+
+The next useful step is to turn this into a six-tab fiduciary registry with a separate completed notice for each capacity, so evidence and liability are never conflated.
