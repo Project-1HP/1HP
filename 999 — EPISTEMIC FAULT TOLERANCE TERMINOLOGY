@@ -1,0 +1,256 @@
+### EPISTEMIC FAULT TOLERANCE TERMINOLOGY
+
+Scientific · Technical · Structural · Computational · Institutional · Articulatory Classification
+
+### 01\. Foundational Fault-Tolerance Terminology
+
+Fault tolerance is the capacity of a system to maintain defined operational properties when components fail, information becomes unavailable, or disturbances occur.
+
+| Terminology            | Technical meaning                                                            |
+| ---------------------- | ---------------------------------------------------------------------------- |
+| Fault Tolerance        | Ability to maintain specified functionality despite faults.                  |
+| Fault Resilience       | Capacity to withstand and recover from faults.                               |
+| Fault Containment      | Restricting the effects of a fault to a defined boundary.                    |
+| Fault Isolation        | Identifying and separating a faulty component.                               |
+| Fault Detection        | Identifying the occurrence of a fault.                                       |
+| Fault Diagnosis        | Determining the nature and probable cause of a fault.                        |
+| Fault Recovery         | Restoring an acceptable operational state.                                   |
+| Failure Prevention     | Reducing the probability of system failure.                                  |
+| Graceful Degradation   | Maintaining reduced functionality rather than complete failure.              |
+| Operational Continuity | Maintaining essential operations through disturbances.                       |
+| Failure Transparency   | Making failures observable rather than concealing them.                      |
+| Redundancy             | Providing additional resources or components to support continued operation. |
+
+### 02\. Epistemic Fault Tolerance
+
+This classification applies fault-tolerance principles to knowledge systems, evidence management, analytical processes, and documentary integrity.
+
+| Terminology               | Technical meaning                                                                 |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| Epistemic Resilience      | Maintaining the integrity of knowledge under informational disturbances.          |
+| Epistemic Fault Detection | Identifying inconsistencies or defects in knowledge representations.              |
+| Epistemic Fault Isolation | Separating unreliable information from unaffected evidence.                       |
+| Epistemic Recovery        | Restoring a defensible knowledge representation after corruption or loss.         |
+| Evidence Redundancy       | Maintaining independent supporting evidence.                                      |
+| Provenance Continuity     | Preserving source attribution through transformations.                            |
+| Referential Integrity     | Maintaining valid relationships between records and references.                   |
+| Semantic Consistency      | Preserving intended meaning across representations.                               |
+| Documentary Resilience    | Maintaining document accessibility and integrity despite failures.                |
+| Inferential Stability     | Preventing unsupported conclusions from propagating through analytical processes. |
+| Uncertainty Preservation  | Retaining uncertainty rather than replacing missing information with assumptions. |
+| Knowledge-State Recovery  | Reconstructing a prior defensible state of knowledge.                             |
+
+### 03\. Fault Classification & Diagnostic Terminology
+
+| Classification        | Technical meaning                                                          |
+| --------------------- | -------------------------------------------------------------------------- |
+| Component Fault       | Failure or malfunction within an individual component.                     |
+| Structural Fault      | Defect in the organization or configuration of a system.                   |
+| Functional Fault      | Failure to perform an intended operation.                                  |
+| Interface Fault       | Failure in communication or interaction between components.                |
+| Data Corruption       | Unintended alteration of stored or transmitted information.                |
+| Semantic Corruption   | Unintended alteration of informational meaning.                            |
+| Provenance Failure    | Loss or invalidation of source-history information.                        |
+| Synchronization Fault | Inconsistency between system states or records.                            |
+| Temporal Fault        | Incorrect or inconsistent timing and event ordering.                       |
+| Dependency Failure    | Failure caused by an unavailable or defective dependency.                  |
+| Propagation Fault     | A defect spreading into dependent components.                              |
+| Silent Failure        | Failure occurring without adequate detection or notification.              |
+| Cascading Failure     | Sequential failures across dependent components.                           |
+| Intermittent Fault    | A fault that occurs inconsistently.                                        |
+| Byzantine Fault       | Arbitrary or inconsistent behavior by a component in a distributed system. |
+
+### 04\. Redundancy & Continuity Engineering
+
+| Terminology                       | Technical meaning                                          |
+| --------------------------------- | ---------------------------------------------------------- |
+| Active Redundancy                 | Multiple components operate simultaneously.                |
+| Standby Redundancy                | Additional components remain available for activation.     |
+| Functional Redundancy             | Alternative mechanisms provide equivalent functionality.   |
+| Data Redundancy                   | Multiple representations or copies of information.         |
+| Analytical Redundancy             | Independent methods examine the same proposition.          |
+| Evidence Triangulation            | Comparing independent evidence sources or methods.         |
+| Replication                       | Creating additional instances of a component or dataset.   |
+| Checkpointing                     | Recording a recoverable system state.                      |
+| Rollback                          | Returning to a previously established state.               |
+| Failover                          | Transferring operation to an alternative component.        |
+| Graceful Recovery                 | Restoring functionality without unnecessary disruption.    |
+| State Preservation                | Maintaining essential information about system conditions. |
+| Recovery Point Objective (RPO)    | Maximum tolerable data-loss interval.                      |
+| Recovery Time Objective (RTO)     | Target time for restoring service after disruption.        |
+| Mean Time to Recovery (MTTR)      | Average time required to restore functionality.            |
+| Mean Time Between Failures (MTBF) | Average operating time between failures.                   |
+
+### 05\. Computational & Information Integrity
+
+| Terminology              | Technical meaning                                                     |
+| ------------------------ | --------------------------------------------------------------------- |
+| Error Detection          | Identifying unintended deviations in data or computation.             |
+| Error Correction         | Recovering correct information from detected errors.                  |
+| Checksumming             | Using calculated values to detect data changes.                       |
+| Cryptographic Hashing    | Generating a fixed-length digest for integrity verification.          |
+| Error-Correcting Code    | Encoding information to permit detection or correction of errors.     |
+| Forward Error Correction | Correcting certain errors without retransmission.                     |
+| Data Validation          | Checking information against defined requirements.                    |
+| Schema Validation        | Testing data against structural definitions.                          |
+| Transaction Integrity    | Maintaining consistency of transactional operations.                  |
+| Atomicity                | Ensuring an operation completes entirely or does not take effect.     |
+| Idempotency              | Ensuring repeated execution produces the same intended result.        |
+| Immutable Record         | A record protected against unauthorized alteration.                   |
+| Version Control          | Tracking changes across successive revisions.                         |
+| Audit Trail              | Chronological record of relevant actions and changes.                 |
+| Distributed Consensus    | Agreement among distributed participants on an accepted system state. |
+
+### 06\. Scientific & Mathematical Fault Tolerance
+
+| Terminology                              | Technical meaning                                                         |
+| ---------------------------------------- | ------------------------------------------------------------------------- |
+| Measurement Robustness                   | Stability of measurement under defined disturbances.                      |
+| Instrument Calibration                   | Establishing measurement relationships against reference standards.       |
+| Error Budget                             | Allocation of acceptable uncertainty across system components.            |
+| Uncertainty Propagation                  | Transfer of measurement uncertainty through calculations.                 |
+| Sensitivity Testing                      | Measuring response to variations in input conditions.                     |
+| Robust Estimation                        | Estimation methods resistant to specified anomalous observations.         |
+| Outlier Detection                        | Identification of observations inconsistent with a defined model.         |
+| Model Robustness                         | Stability of model performance under relevant variations.                 |
+| Parameter Stability                      | Consistency of estimated parameters across conditions.                    |
+| Statistical Replication                  | Repeating an analysis to evaluate consistency.                            |
+| Independent Verification                 | Confirmation through a separate method or analytical process.             |
+| Boundary Condition Analysis              | Testing system behavior at defined operational limits.                    |
+| Failure Mode Analysis                    | Identifying possible failure mechanisms and consequences.                 |
+| Fault Tree Analysis                      | Deductive modeling of combinations of events that produce system failure. |
+| Failure Mode and Effects Analysis (FMEA) | Structured examination of failure modes, effects, and priorities.         |
+
+### 07\. Institutional & Fiduciary Fault Tolerance
+
+This domain applies fault-tolerance analysis to organizational processes and institutional accountability.
+
+| Terminology                       | Technical meaning                                                               |
+| --------------------------------- | ------------------------------------------------------------------------------- |
+| Governance Resilience             | Maintaining essential governance functions during disruption.                   |
+| Accountability Continuity         | Preserving responsibility and reporting relationships.                          |
+| Authority Verification            | Confirming the source and scope of decision-making authority.                   |
+| Delegation Integrity              | Maintaining traceability of delegated responsibilities.                         |
+| Fiduciary Continuity              | Preserving the administration of fiduciary responsibilities during transitions. |
+| Procedural Safeguard              | A control intended to prevent or detect procedural defects.                     |
+| Independent Oversight             | Examination conducted independently of the activity being examined.             |
+| Control Redundancy                | Multiple controls addressing the same or related risks.                         |
+| Institutional Failure Containment | Preventing an organizational failure from spreading unnecessarily.              |
+| Records Preservation              | Maintaining documentary evidence and relevant historical records.               |
+| Succession Continuity             | Preserving essential functions during personnel or authority transitions.       |
+| Conflict-of-Interest Detection    | Identifying potentially incompatible interests.                                 |
+| Corrective Action Tracking        | Documenting remediation and verification of corrective measures.                |
+| Liability Attribution             | Evaluating responsibility under applicable factual and legal standards.         |
+
+### 08\. Neurolinguistic & Articulatory Fault Tolerance
+
+| Terminology                  | Technical meaning                                                     |
+| ---------------------------- | --------------------------------------------------------------------- |
+| Graphemic Integrity          | Preservation of written-symbol accuracy.                              |
+| Phonological Consistency     | Preservation of relevant speech-sound distinctions.                   |
+| Morphological Integrity      | Preservation of meaningful word structure.                            |
+| Syntactic Integrity          | Preservation of grammatical relationships.                            |
+| Semantic Preservation        | Maintaining meaning across transformations.                           |
+| Terminological Stability     | Maintaining consistent technical definitions.                         |
+| Referential Continuity       | Preserving the identity of referenced entities.                       |
+| Contextual Recovery          | Recovering meaning from surrounding information.                      |
+| Ambiguity Detection          | Identifying multiple possible interpretations.                        |
+| Translation Reconciliation   | Comparing translated representations for semantic consistency.        |
+| Articulatory Error Detection | Identifying defects in the expression or organization of information. |
+| Bidirectional Validation     | Testing both forward and reverse information transformations.         |
+
+### 09\. STRATIFORM Fault-Tolerant Superstratum
+
+Proposed project-specific architectural classification.
+
+The Fault-Tolerant Superstratum functions as a continuity and integrity layer across the GROUNDZERO +1HP STRATIFORM architecture.
+
+| Substrate            | Operational responsibility                                                   |
+| -------------------- | ---------------------------------------------------------------------------- |
+| Evidence Substrate   | Preserves original observations and source material.                         |
+| Provenance Substrate | Preserves origin, custody, and transformation history.                       |
+| Structural Substrate | Preserves component relationships and dependencies.                          |
+| Functional Substrate | Preserves essential operational capabilities.                                |
+| Temporal Substrate   | Preserves chronological sequence and version history.                        |
+| Articulacy Substrate | Preserves terminology and semantic correspondence.                           |
+| Epistemic Substrate  | Preserves distinctions between fact, inference, hypothesis, and uncertainty. |
+| Recovery Substrate   | Supports reconstruction of a defensible prior state.                         |
+| Oversight Substrate  | Maintains independent examination and auditability.                          |
+
+### 10\. Fault-Tolerant Diagnostic Sequence
+
+```text
+
+01. OBSERVE
+    Establish the operational baseline.
+
+02. DETECT
+    Identify deviations and anomalies.
+
+03. CLASSIFY
+    Determine the fault category.
+
+04. ISOLATE
+    Contain affected components or information.
+
+05. TRACE
+    Establish origin, dependencies, and propagation.
+
+06. PRESERVE
+    Protect unaffected evidence and operational states.
+
+07. RECONSTRUCT
+    Recover a defensible representation.
+
+08. VALIDATE
+    Independently test recovered functionality.
+
+09. CALIBRATE
+    Quantify residual uncertainty.
+
+10. DOCUMENT
+    Preserve the diagnostic and corrective history.
+
+11. MONITOR
+    Observe recurrence and emerging disturbances.
+
+12. AUDIT
+    Verify continuity, integrity, and reproducibility.
+```
+
+### 11\. Triadic Operational Integration
+
+| Operational intelligence      | Fault-tolerance responsibility                                                                           |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------- |
+| SCOUT I — EPISTEMIC           | Detect evidence defects, provenance discontinuities, uncertainty, and unsupported assertions.            |
+| SCION II — SCIENTIFIC         | Diagnose structural faults, reconstruct functional relationships, and independently validate recovery.   |
+| SECRETARY I\|I — ARTICULATORY | Detect terminological corruption, preserve graphemic integrity, and document corrective transformations. |
+
+All three functions may operate independently or in coordinated equilibrium.
+
+### 12\. Fault-Tolerance Integrity Classification
+
+A proposed classification for diagnostic and audit reporting:
+
+| Classification | Status                                     |
+| -------------- | ------------------------------------------ |
+| F0             | No identified fault                        |
+| F1             | Detected and contained                     |
+| F2             | Isolated and under examination             |
+| F3             | Corrective reconstruction underway         |
+| F4             | Recovered, awaiting independent validation |
+| F5             | Independently validated                    |
+| F6             | Residual uncertainty remains               |
+| F7             | Unresolved operational failure             |
+| F8             | Evidence or provenance insufficient        |
+| F9             | Recovery not presently demonstrable        |
+
+These F0–F9 labels are proposed project classifications, not standardized engineering severity codes.
+
+### Foundational Principle
+
+Fault tolerance is not the assertion that failure cannot occur. It is the engineered capacity to detect, contain, preserve, reconstruct, validate, and document system behavior when failure does occur.
+
+For epistemic integrity, one additional requirement is essential:
+
+Never allow recovery to manufacture certainty that the surviving evidence cannot establish.
