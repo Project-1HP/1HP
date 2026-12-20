@@ -1,0 +1,218 @@
+### EPISTEMIC TECHNICAL TERMINOLOGY
+
+Technical Classification · Engineering Precision · Operational Integrity · Scientific Intelligibility
+
+### 01\. Epistemic Foundations & Technical Knowledge
+
+| Term                       | Technical definition                                                            |
+| -------------------------- | ------------------------------------------------------------------------------- |
+| Epistemic Architecture     | Structured organization of knowledge, evidence, and validation.                 |
+| Technical Epistemology     | Examination of how technical knowledge is established, justified, and verified. |
+| Knowledge Representation   | Formal encoding of information into interpretable structures.                   |
+| Epistemic Calibration      | Alignment of confidence, evidence, and established accuracy.                    |
+| Knowledge Provenance       | Traceable origin and transformation history of information.                     |
+| Ontological Classification | Formal categorization of entities, properties, and relationships.               |
+| Semantic Integrity         | Preservation of meaning across technical representations.                       |
+| Conceptual Precision       | Accurate differentiation of related technical concepts.                         |
+| Epistemic Consistency      | Compatibility of knowledge claims across a defined system.                      |
+| Evidentiary Sufficiency    | Adequacy of available evidence to support a conclusion.                         |
+
+### 02\. Technical Engineering & Architecture
+
+| Term                    | Technical definition                                                                |
+| ----------------------- | ----------------------------------------------------------------------------------- |
+| Systems Architecture    | Organization of system components, interfaces, and dependencies.                    |
+| Structural Engineering  | Design and evaluation of structures under specified constraints.                    |
+| Modular Architecture    | Organization of independently identifiable functional components.                   |
+| Substrate               | Foundational material, medium, or computational layer supporting another structure. |
+| Superstrate             | Layer positioned above and supported by an underlying substrate.                    |
+| Stratification          | Organization into distinguishable structural or functional layers.                  |
+| Interoperability        | Ability of separate systems to exchange and use information.                        |
+| Abstraction             | Representation of complex functionality through simplified interfaces.              |
+| Encapsulation           | Containment of internal implementation behind defined interfaces.                   |
+| Dependency Mapping      | Identification of relationships and reliance between components.                    |
+| Architectural Invariant | Property required to remain true across permitted system transformations.           |
+| Fault Domain            | Defined area within which a failure may propagate.                                  |
+| Technical Debt          | Accumulated future maintenance cost arising from implementation shortcuts.          |
+| Design Constraint       | Condition limiting acceptable design or implementation choices.                     |
+| Reference Architecture  | Reusable structural model for designing systems.                                    |
+
+### 03\. Computational & Information Science
+
+| Term                     | Technical definition                                                                       |
+| ------------------------ | ------------------------------------------------------------------------------------------ |
+| Algorithm                | Finite, defined procedure for solving a computational problem.                             |
+| Data Structure           | Organized representation of data for storage and processing.                               |
+| Computational Complexity | Analysis of computational resource requirements.                                           |
+| Deterministic Processing | Processing that produces consistent outputs under identical defined inputs and conditions. |
+| State Transition         | Change from one defined system state to another.                                           |
+| State Machine            | Computational model consisting of states and transition rules.                             |
+| Data Serialization       | Conversion of structured data into a transmissible or storable representation.             |
+| Data Normalization       | Organization of data to reduce redundancy and structural anomalies.                        |
+| Schema                   | Formal specification of data organization and constraints.                                 |
+| Type System              | Rules governing the classification and permissible operations of data.                     |
+| Computational Provenance | Traceability of computational inputs, processes, and outputs.                              |
+| Version Control          | Systematic management of changes to digital artifacts.                                     |
+| Reproducibility          | Ability to repeat a process and obtain sufficiently consistent results.                    |
+| Observability            | Capacity to infer internal system conditions from external outputs.                        |
+| Telemetry                | Collection and transmission of measurements concerning system operation.                   |
+
+### 04\. Technical Measurement & Metrology
+
+| Term                    | Technical definition                                                                     |
+| ----------------------- | ---------------------------------------------------------------------------------------- |
+| Metrology               | Science of measurement and its application.                                              |
+| Measurement Resolution  | Smallest distinguishable change represented by a measuring system.                       |
+| Measurement Precision   | Degree of agreement among repeated measurements.                                         |
+| Measurement Accuracy    | Closeness of a measured value to an accepted reference value.                            |
+| Measurement Uncertainty | Quantified doubt associated with a measurement result.                                   |
+| Calibration             | Establishment of a relationship between measurement indications and reference standards. |
+| Tolerance               | Permissible variation from a specified value.                                            |
+| Threshold               | Defined boundary used to trigger classification or action.                               |
+| Sampling Frequency      | Number of samples collected per unit of time.                                            |
+| Temporal Resolution     | Smallest distinguishable interval in a time-dependent observation.                       |
+| Signal-to-Noise Ratio   | Relationship between meaningful signal and background noise.                             |
+| Quantification          | Assignment of numerical values to measurable properties.                                 |
+
+### 05\. Technical Integrity & Validation
+
+| Term                     | Technical definition                                                            |
+| ------------------------ | ------------------------------------------------------------------------------- |
+| Data Integrity           | Preservation of data accuracy, consistency, and completeness.                   |
+| Referential Integrity    | Maintenance of valid relationships between related data records.                |
+| Structural Integrity     | Preservation of required organizational or physical properties.                 |
+| Cryptographic Integrity  | Verification that protected information has not been altered without detection. |
+| Input Validation         | Examination of incoming data against defined requirements.                      |
+| Output Validation        | Verification that generated results satisfy specified requirements.             |
+| Verification             | Determination that requirements have been correctly implemented.                |
+| Validation               | Determination that an implemented system meets its intended purpose.            |
+| Conformance              | Demonstrated adherence to a defined specification or standard.                  |
+| Regression Testing       | Testing to identify unintended effects of subsequent modifications.             |
+| Exception Handling       | Defined processing of unexpected conditions or failures.                        |
+| Integrity Constraint     | Rule restricting unacceptable data or system states.                            |
+| Audit Trail              | Chronological record of relevant activities and changes.                        |
+| Immutable Record         | Record designed to prevent or detect subsequent alteration.                     |
+| Independent Verification | Evaluation performed independently of the original implementation or claim.     |
+
+### 06\. Technical Reliability & Continuity
+
+| Term                           | Technical definition                                                   |
+| ------------------------------ | ---------------------------------------------------------------------- |
+| Reliability Engineering        | Discipline concerned with dependable system operation.                 |
+| Fault Tolerance                | Capacity to continue specified operations despite defined failures.    |
+| Resilience                     | Capacity to withstand, adapt to, and recover from disruption.          |
+| Redundancy                     | Provision of additional resources or components to support continuity. |
+| Failover                       | Transfer of operations to an alternative component or system.          |
+| Recovery Point Objective (RPO) | Maximum targeted data-loss interval following disruption.              |
+| Recovery Time Objective (RTO)  | Targeted maximum recovery duration.                                    |
+| Business Continuity            | Maintenance of essential organizational functions during disruption.   |
+| System Availability            | Proportion of time a system is operational and accessible.             |
+| Maintainability                | Ease with which a system can be repaired or modified.                  |
+| Degradation                    | Reduction in system performance or capability.                         |
+| Failure Mode                   | Specific manner in which a component or system can fail.               |
+| Root Cause Analysis            | Systematic investigation of underlying failure causes.                 |
+| Continuity Architecture        | Structural organization supporting ongoing operations.                 |
+
+### 07\. Technical Security & Cybersecurity
+
+| Term                     | Technical definition                                                                       |
+| ------------------------ | ------------------------------------------------------------------------------------------ |
+| Attack Surface           | Collection of points through which a system may be exposed to attack.                      |
+| Threat Modeling          | Structured identification and analysis of potential security threats.                      |
+| Vulnerability Assessment | Identification and evaluation of system weaknesses.                                        |
+| Access Control           | Mechanisms governing permissions to resources.                                             |
+| Authentication           | Verification of an asserted identity.                                                      |
+| Authorization            | Determination of permitted actions or resource access.                                     |
+| Least Privilege          | Restriction of permissions to the minimum necessary.                                       |
+| Cryptographic Hash       | Fixed-length digest generated from input data.                                             |
+| Digital Signature        | Cryptographic mechanism supporting authenticity and integrity verification.                |
+| Encryption               | Transformation of information to prevent unauthorized interpretation.                      |
+| Key Management           | Administration and protection of cryptographic keys.                                       |
+| Security Boundary        | Defined separation between security domains.                                               |
+| Supply Chain Security    | Protection of components, dependencies, and processes throughout acquisition and delivery. |
+| Security Provenance      | Traceable history of security-relevant components and activities.                          |
+
+### 08\. Technical Communication & Linguistical Articulacy
+
+| Term                     | Technical definition                                                       |
+| ------------------------ | -------------------------------------------------------------------------- |
+| Technical Articulacy     | Capacity to express technical concepts with precision and intelligibility. |
+| Terminological Integrity | Consistent use of technical terminology.                                   |
+| Semantic Mapping         | Identification of relationships between terms and their meanings.          |
+| Lexical Classification   | Systematic categorization of words and expressions.                        |
+| Graphemic Integrity      | Preservation of written symbols and their intended distinctions.           |
+| Syntax Validation        | Examination of structural correctness in a formal language.                |
+| Semantic Validation      | Examination of meaning and contextual consistency.                         |
+| Formal Specification     | Precise description of system requirements and behavior.                   |
+| Controlled Vocabulary    | Standardized collection of approved terms.                                 |
+| Taxonomy                 | Hierarchical classification of concepts or entities.                       |
+| Ontology                 | Formal representation of concepts and their relationships within a domain. |
+| Disambiguation           | Resolution of multiple possible interpretations.                           |
+| Traceable Terminology    | Terms linked to definitions, sources, and classification histories.        |
+| Bidirectional Mapping    | Correspondence established between two representations in both directions. |
+
+### 09\. Technical Diagnostics & Operational Intelligence
+
+| Term                      | Technical definition                                                     |
+| ------------------------- | ------------------------------------------------------------------------ |
+| Diagnostic Framework      | Structured methodology for identifying and evaluating system conditions. |
+| Operational State         | Defined condition of a system during operation.                          |
+| Baseline                  | Reference condition used for comparison.                                 |
+| Anomaly Detection         | Identification of observations deviating from expected behavior.         |
+| Performance Benchmarking  | Comparison against defined performance references.                       |
+| Root Cause Identification | Determination of the underlying source of an observed problem.           |
+| Dependency Analysis       | Examination of relationships affecting system behavior.                  |
+| Impact Assessment         | Evaluation of consequences resulting from an event or change.            |
+| Risk Quantification       | Numerical characterization of identified risks.                          |
+| Operational Telemetry     | Measurements describing actual operational behavior.                     |
+| Diagnostic Resolution     | Degree of specificity with which a condition can be identified.          |
+| Decision Traceability     | Ability to reconstruct the evidence and reasoning behind a decision.     |
+
+### 10\. Epistemic Technical Implementation — Foundational Registry
+
+This section establishes an implementation-oriented classification suitable for your GROUNDZERO +1HP / STRATIFORM documentation.
+
+| Classification | Technical function                                              |
+| -------------- | --------------------------------------------------------------- |
+| Artifact       | Identifiable technical or documentary object.                   |
+| Attribute      | Defined property associated with an artifact.                   |
+| Parameter      | Variable controlling or describing a process.                   |
+| Determinant    | Factor influencing an observed condition or outcome.            |
+| Invariant      | Property required to remain consistent.                         |
+| Metric         | Quantitative measure of a defined property.                     |
+| Binding        | Explicit association between components, values, or references. |
+| Interface      | Defined point of interaction between components.                |
+| Substrate      | Foundational supporting layer.                                  |
+| Stratification | Ordered differentiation of structural layers.                   |
+| Provenance     | Origin and transformation history.                              |
+| Calibration    | Alignment against a defined reference.                          |
+| Validation     | Confirmation of fitness against intended requirements.          |
+| Telemetry      | Operational measurement collection.                             |
+| Audit          | Systematic examination against defined criteria.                |
+| Continuity     | Preservation of specified functions or relationships over time. |
+| Equilibrium    | Defined balance among interacting conditions.                   |
+| Convergence    | Movement toward a shared state, representation, or outcome.     |
+| Divergence     | Increasing difference between states or representations.        |
+| Reconciliation | Resolution of identified discrepancies.                         |
+
+### 11\. Epistemic Technical Classification — Scientific Distinctions
+
+For terminology integrity, these distinctions should remain explicit:
+
+| Concept        | Distinction                                                        |
+| -------------- | ------------------------------------------------------------------ |
+| Evidence       | Information supporting or challenging a proposition.               |
+| Data           | Recorded observations or representations.                          |
+| Information    | Data interpreted within a meaningful context.                      |
+| Knowledge      | Information integrated with understanding and justification.       |
+| Hypothesis     | Testable proposed explanation.                                     |
+| Theory         | Explanatory framework supported by substantial evidence.           |
+| Model          | Representation of a system or phenomenon.                          |
+| Methodology    | Systematic principles governing an investigation.                  |
+| Method         | Specific procedure used to perform an investigation.               |
+| Specification  | Defined requirements or expected behavior.                         |
+| Implementation | Actual realization of a design or specification.                   |
+| Performance    | Measured behavior under defined conditions.                        |
+| Efficacy       | Capacity to produce an intended result under specified conditions. |
+| Efficiency     | Relationship between achieved output and resources consumed.       |
+| Effectiveness  | De
