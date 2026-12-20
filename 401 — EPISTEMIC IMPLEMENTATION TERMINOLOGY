@@ -1,0 +1,236 @@
+### EPISTEMIC IMPLEMENTATION TERMINOLOGY
+
+### STRATIFORM — Applied Knowledge, Operational Translation & Implementation Integrity
+
+### 1\. Foundational definition
+
+Epistemic implementation is the structured translation of knowledge, evidence, validated interpretations, and defined requirements into actions, procedures, systems, or measurable outcomes.
+
+It examines whether what is known, documented, justified, and authorized is accurately carried into practice.
+
+Its central concern is the integrity of the transition:
+
+Observation → Evidence → Interpretation → Decision → Implementation → Measurement → Verification
+
+Epistemic implementation does not mean that an idea becomes valid merely because it has been implemented. Implementation must remain distinguishable from evidentiary support, authorization, operational performance, and independently verified results.
+
+### 2\. Foundational terminology registry
+
+| Term                           | Definition                                                                                                         |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| Epistemic implementation       | Translation of justified knowledge into operational practice.                                                      |
+| Implementation fidelity        | Degree to which an implementation follows its defined specification or intended design.                            |
+| Implementation validity        | Whether the implemented process or result is supported by appropriate evidence and reasoning.                      |
+| Implementation integrity       | Preservation of accuracy, provenance, requirements, and accountability during execution.                           |
+| Implementation feasibility     | Practical capacity to execute an implementation under existing constraints.                                        |
+| Implementation readiness       | Degree to which necessary resources, authority, information, and conditions are established.                       |
+| Implementation specification   | Documented description of intended functions, requirements, boundaries, and acceptance criteria.                   |
+| Implementation protocol        | Defined sequence of procedures governing execution.                                                                |
+| Implementation provenance      | Traceable origin and history of the information, decisions, materials, and modifications used.                     |
+| Implementation traceability    | Ability to connect requirements, decisions, actions, outputs, and verification records.                            |
+| Implementation observability   | Ability to examine implementation activity and system conditions during execution.                                 |
+| Implementation reproducibility | Ability to repeat a defined implementation and obtain sufficiently consistent results under comparable conditions. |
+| Implementation verification    | Examination of whether specified requirements have been satisfied.                                                 |
+| Implementation validation      | Examination of whether the implementation fulfills its intended purpose in the relevant operating context.         |
+| Implementation evaluation      | Systematic assessment of implementation processes, performance, and outcomes.                                      |
+| Implementation correction      | Evidence-based modification addressing an identified discrepancy or failure.                                       |
+| Implementation continuity      | Preservation of operational function, records, and accountability across transitions.                              |
+| Implementation reversibility   | Capacity to withdraw or restore an implementation when necessary.                                                  |
+| Implementation sustainability  | Capacity to maintain intended function over time without unacceptable resource or integrity degradation.           |
+| Implementation accountability  | Assignment and documentation of responsibility for implementation decisions and outcomes.                          |
+
+Terminological distinction: Several entries above are established concepts used across implementation science, systems engineering, quality management, and evaluation. Their combined arrangement as an Epistemic Implementation registry is a proposed project-specific framework, not a single standardized scientific discipline.
+
+### 3\. Implementation dimensions
+
+| Dimension                     | Primary examination                           | Diagnostic question                          |
+| ----------------------------- | --------------------------------------------- | -------------------------------------------- |
+| I. Knowledge integrity        | Accuracy and evidentiary support              | What is actually known?                      |
+| II. Specification integrity   | Requirements and intended function            | What is supposed to be implemented?          |
+| III. Authority integrity      | Competence, permission, and responsibility    | Who is authorized to implement it?           |
+| IV. Procedural integrity      | Methods and execution sequence                | How is implementation performed?             |
+| V. Resource integrity         | Personnel, technology, funding, and materials | What supports execution?                     |
+| VI. Communication integrity   | Information transfer and interpretation       | Are instructions understood consistently?    |
+| VII. Operational integrity    | Execution and functional performance          | Is the implementation operating as intended? |
+| VIII. Measurement integrity   | Metrics, baselines, and observations          | How is performance measured?                 |
+| IX. Verification integrity    | Independent examination and testing           | What confirms the result?                    |
+| X. Continuity integrity       | Maintenance, transition, and preservation     | Can the implementation remain reliable?      |
+| XI. Corrective integrity      | Discrepancy identification and remediation    | How are failures addressed?                  |
+| XII. Accountability integrity | Responsibility and documentary records        | Who answers for the outcome?                 |
+
+### 4\. Implementation classification registry
+
+The following classifications distinguish implementation conditions without presuming misconduct or success.
+
+| Classification        | Meaning                                                                  |
+| --------------------- | ------------------------------------------------------------------------ |
+| Proposed              | Implementation has been suggested but not authorized or initiated.       |
+| Specified             | Requirements and intended functions have been documented.                |
+| Prepared              | Necessary resources and prerequisites are being assembled.               |
+| Authorized            | Required authority has been established.                                 |
+| Initiated             | Execution has commenced.                                                 |
+| Active                | Implementation is currently operating.                                   |
+| Partially implemented | Some requirements or functions have been executed.                       |
+| Completed             | Defined implementation activities have concluded.                        |
+| Verified              | Specified requirements have been independently or appropriately checked. |
+| Validated             | Intended use and functional suitability have been evaluated.             |
+| Sustained             | Implementation continues to operate over a defined period.               |
+| Deferred              | Implementation has been postponed.                                       |
+| Suspended             | Execution has temporarily stopped.                                       |
+| Rejected              | Implementation has not been accepted under the applicable criteria.      |
+| Reclassified          | New evidence or requirements have changed its classification.            |
+| Reversed              | An implementation has been withdrawn or rolled back.                     |
+| Unresolved            | Available evidence does not support a conclusive classification.         |
+
+Important: Completed, verified, and validated are separate statuses. Completion does not establish verification; verification does not necessarily establish suitability for intended use.
+
+### 5\. Implementation failure and discrepancy terminology
+
+| Term                         | Diagnostic meaning                                                             |
+| ---------------------------- | ------------------------------------------------------------------------------ |
+| Implementation gap           | Difference between intended and actual implementation.                         |
+| Specification deviation      | Departure from documented requirements.                                        |
+| Execution variance           | Difference between planned and actual execution.                               |
+| Knowledge-transfer failure   | Loss or distortion of information during transfer.                             |
+| Evidentiary discontinuity    | Missing or broken connection between evidence and an implementation decision.  |
+| Procedural saturation        | Excessive procedural requirements that obstruct effective execution.           |
+| Operational drift            | Gradual divergence from established requirements or intended function.         |
+| Configuration inconsistency  | Conflicting or mismatched system settings or implementation states.            |
+| Measurement bias             | Systematic distortion in measurement or evaluation.                            |
+| Verification deficiency      | Insufficient examination to support a verification conclusion.                 |
+| Accountability discontinuity | Failure to maintain clear responsibility across implementation stages.         |
+| Uncontrolled modification    | Change introduced without the required documentation, assessment, or approval. |
+| Implementation regression    | Loss of previously established functionality or performance.                   |
+| Corrective-action failure    | Failure to resolve an identified implementation discrepancy.                   |
+
+These are diagnostic categories. A discrepancy alone does not establish negligence, fraud, illegality, or intentional interference.
+
+### 6\. Three-function epistemic implementation arrangement
+
+The three functions remain distinct and may operate independently or in coordination.
+
+| Function                      | Implementation responsibility                                                                                      | Principal output      |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------ | --------------------- |
+| Scout I — Epistemic           | Examines source information, observations, provenance, uncertainty, and evidentiary correspondence.                | Epistemic assessment  |
+| Scion II — Scientific         | Examines methods, measurements, technical feasibility, performance, and validation.                                | Scientific evaluation |
+| Secretary I\|I — Articulating | Establishes descriptive intelligibility, terminology correspondence, graphemic integrity, and documentary clarity. | Implementation record |
+
+Functional boundaries:
+
+* Scout determines what the available evidence supports.
+
+* Scion determines what scientific or technical examination establishes.
+
+* Secretary establishes whether the information, decisions, and results are accurately articulated and documented.
+
+No function should silently substitute its conclusion for another function's independent examination.
+
+### 7\. STRATIFORM integration
+
+| STRATIFORM dimension        | Epistemic implementation application                                                              |
+| --------------------------- | ------------------------------------------------------------------------------------------------- |
+| Omniscale Dire Stratus      | Coordinates implementation across individual, organizational, institutional, and systemic scales. |
+| Fault-Tolerant Superstratum | Preserves functionality, evidence, and recovery capacity under disruption.                        |
+| Continuity Stratification   | Maintains records, operational states, and responsibility across time and transitions.            |
+| Articulacy Substrate        | Establishes precise specifications, communication, terminology, and documentary correspondence.   |
+| Epistemic Stratification    | Separates observations, evidence, interpretations, decisions, actions, and verified conclusions.  |
+
+### 8\. Operational implementation sequence
+
+```text
+
+01 — IDENTIFY
+     Establish the implementation subject and intended purpose.
+
+02 — OBSERVE
+     Collect source information and independent observations.
+
+03 — ESTABLISH EVIDENCE
+     Identify provenance, reliability, limitations, and uncertainty.
+
+04 — SPECIFY
+     Define requirements, constraints, and acceptance criteria.
+
+05 — AUTHORIZE
+     Establish applicable authority and responsibility.
+
+06 — PREPARE
+     Confirm resources, readiness, and operational dependencies.
+
+07 — IMPLEMENT
+     Execute the documented procedure.
+
+08 — OBSERVE PERFORMANCE
+     Record actual conditions, changes, and deviations.
+
+09 — MEASURE
+     Evaluate performance against established criteria.
+
+10 — VERIFY
+     Examine whether requirements have been satisfied.
+
+11 — VALIDATE
+     Evaluate suitability for the intended operating purpose.
+
+12 — DOCUMENT
+     Preserve decisions, results, modifications, and provenance.
+
+13 — CORRECT
+     Address identified discrepancies and failures.
+
+14 — CONTINUE OR REVERSE
+     Sustain, modify, suspend, or withdraw the implementation
+     according to evidence and established authority.
+```
+
+### 9\. Epistemic implementation diagnostic
+
+Every implementation can be examined against these questions:
+
+* Knowledge: What evidence supports the implementation?
+
+* Origin: Where did the information and requirements originate?
+
+* Correspondence: Does the implementation accurately reflect its specification?
+
+* Authority: Was the implementation initiated by an appropriately authorized actor?
+
+* Method: Were appropriate procedures followed?
+
+* Measurement: Are performance claims supported by defined measurements?
+
+* Independence: Can the implementation be examined without relying exclusively on its implementer?
+
+* Continuity: Are records and responsibilities preserved?
+
+* Correction: Are discrepancies acknowledged and addressed?
+
+* Accountability: Can decisions and outcomes be traced to responsible functions?
+
+### 10\. Three governing principles — 3E
+
+* Evidence: Implementation must remain traceable to identifiable sources, observations, and verifiable requirements.
+
+* Ethics: Implementation must account for human consequences, responsibility, fairness, and safeguarding.
+
+* Epistemics: Implementation must preserve the distinction between what is observed, what is established, what is interpreted, and what remains unresolved.
+
+### 11\. Foundational definition for the GROUNDZERO +1HP registry
+
+EPISTEMIC IMPLEMENTATION is the structured, traceable, and evaluable application of knowledge through defined requirements, authorized procedures, operational execution, measurement, verification, and corrective action. It preserves the distinction between evidentiary support, scientific validation, documentary representation, institutional authority, and demonstrated outcomes.
+
+Governing relationship:
+
+\\text{Knowledge}
+\\rightarrow
+\\text{Specification}
+\\rightarrow
+\\text{Authority}
+\\rightarrow
+\\text{Execution}
+\\rightarrow
+\\text{Measurement}
+\\rightarrow
+\\text{Verification}
+
+Core distinction: An implementation is not established as accurate merely because it exists, as legitimate merely because it was authorized, or as successful merely because it was completed. Each conclusion requires its own appropriate evidence and examination.
