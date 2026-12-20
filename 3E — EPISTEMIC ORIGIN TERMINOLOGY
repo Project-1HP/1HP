@@ -1,0 +1,370 @@
+### EPISTEMIC ORIGIN TERMINOLOGY
+
+### 1\. Foundational definition
+
+Epistemic Origin is the systematic examination of where a knowledge claim, observation, document, datum, interpretation, or informational representation originates; how it was produced; which sources contributed to it; and whether its origin can be independently established.
+
+Its central concern is origin traceability: identifying the source and formation history of information without confusing its origin with its truth, accuracy, legitimacy, or subsequent acceptance.
+
+Foundational distinction: Origin establishes where information came from. Evidence establishes what supports it. Verification establishes whether its claims withstand examination.
+
+### 2\. Core terminology registry
+
+| Term                   | Operational definition                                                             |
+| ---------------------- | ---------------------------------------------------------------------------------- |
+| Epistemic Origin       | Source and formation point of a knowledge claim or informational object.           |
+| Origin Identity        | Identifiable designation of an originating source.                                 |
+| Origin Attribution     | Assignment of information to a stated source.                                      |
+| Origin Provenance      | Documented history of source, custody, transformations, and transmission.          |
+| Origin Correspondence  | Relationship between a claimed origin and supporting source evidence.              |
+| Origin Verification    | Examination of whether an asserted origin is authentic and supportable.            |
+| Origin Authentication  | Establishment of identity or authenticity using defined authentication procedures. |
+| Origin Classification  | Categorization of sources by type, function, or domain.                            |
+| Origin Differentiation | Distinction between original, derivative, copied, and transformed information.     |
+| Origin Independence    | Assessment of whether sources are genuinely independent.                           |
+| Origin Dependency      | Relationship in which one source derives information from another.                 |
+| Origin Convergence     | Multiple source paths leading to a common originating source or finding.           |
+| Origin Divergence      | Differences between claimed or documented source histories.                        |
+| Origin Displacement    | Change in attribution or source context during transmission or interpretation.     |
+| Origin Continuity      | Preservation of traceable source identity across successive states.                |
+| Origin Integrity       | Preservation of source attribution and provenance information.                     |
+| Origin Ambiguity       | Insufficient information to determine an origin conclusively.                      |
+| Origin Uncertainty     | Measurable or described limitation in confidence about an origin.                  |
+| Origin Reconstruction  | Evidence-based recovery of an incomplete source history.                           |
+| Origin Reconciliation  | Resolution or explicit classification of conflicting origin records.               |
+| Origin Accumulation    | Aggregation of multiple documented source records.                                 |
+| Origin Inheritance     | Transfer of source attribution through derivative works or records.                |
+| Origin Transformation  | Modification of information after its initial production.                          |
+| Origin Registration    | Formal recording of source identity and associated metadata.                       |
+| Origin Traceability    | Ability to follow information back through its documented source history.          |
+
+### 3\. Established scientific and technical foundations
+
+Epistemic Origin can draw on several established disciplines. These disciplines provide methods, but they do not constitute a single standardized field called Epistemic Origin.
+
+| Discipline             | Relevant terminology                                  | Application                                                                 |
+| ---------------------- | ----------------------------------------------------- | --------------------------------------------------------------------------- |
+| Epistemology           | Justification, knowledge, belief, evidence            | Examines the basis of knowledge claims.                                     |
+| Information science    | Provenance, metadata, authority control               | Describes information sources and their histories.                          |
+| Archival science       | Original order, custody, authenticity                 | Preserves documentary context and record relationships.                     |
+| Digital forensics      | Chain of custody, forensic integrity                  | Documents acquisition, handling, and examination.                           |
+| Computer science       | Data lineage, version control, hashing                | Tracks data derivation and changes.                                         |
+| Historiography         | Primary source, secondary source, source criticism    | Examines historical origin and reliability.                                 |
+| Linguistics            | Etymology, lexical origin, textual transmission       | Investigates the origins and development of language.                       |
+| Scientific methodology | Reproducibility, replication, research provenance     | Tracks how findings and datasets were generated.                            |
+| Legal evidence         | Authentication, admissibility, evidentiary foundation | Examines whether evidence can be properly attributed and introduced.        |
+| Supply-chain science   | Traceability, batch identity, chain of custody        | Tracks physical materials and products through production and distribution. |
+
+### 4\. Origin classifications
+
+### A. By source type
+
+* Primary origin — direct source of an observation, record, or original production.
+
+* Secondary origin — source that interprets or analyzes primary material.
+
+* Tertiary origin — source that compiles or summarizes other sources.
+
+* Institutional origin — organization or formally constituted body.
+
+* Individual origin — identifiable human contributor.
+
+* Computational origin — software, algorithm, model, or automated process.
+
+* Instrumental origin — measurement device or observation apparatus.
+
+* Environmental origin — naturally occurring event, process, or condition.
+
+* Composite origin — information assembled from multiple sources.
+
+* Undetermined origin — source cannot presently be established.
+
+### B. By source relationship
+
+* Original
+
+* Derivative
+
+* Independent
+
+* Dependent
+
+* Corroborative
+
+* Contradictory
+
+* Transmitted
+
+* Transformed
+
+* Reconstructed
+
+* Unresolved
+
+Important: Multiple documents do not necessarily represent multiple independent sources. If several documents reproduce the same original assertion, they may constitute one underlying source lineage.
+
+### 5\. Origin diagnostic variables
+
+A proposed diagnostic record can use the following variables:
+
+| Variable | Meaning                     |
+| -------- | --------------------------- |
+| OI       | Origin identity             |
+| OS       | Origin source               |
+| OT       | Origin type                 |
+| OP       | Provenance record           |
+| OC       | Origin correspondence       |
+| OD       | Origin dependency           |
+| OV       | Origin verification status  |
+| OH       | Origin history              |
+| OM       | Origin modifications        |
+| OU       | Origin uncertainty          |
+| OR       | Origin reconciliation       |
+| OI*      | Origin integrity assessment |
+
+These are proposed project identifiers, not standardized scientific symbols.
+
+A source record might be represented as:
+
+O=(S,I,T,P,H,V,U)
+
+Where:
+
+* = source
+
+* = identity
+
+* = source type
+
+* = provenance
+
+* = history
+
+* = verification status
+
+* = uncertainty
+
+### 6\. Origin chronology and transformation
+
+Origin analysis should distinguish the initial production of information from its subsequent transmission.
+
+O_0 \\rightarrow T_1 \\rightarrow T_2 \\rightarrow T_3 \\rightarrow R_n
+
+Where:
+
+* = initial originating object
+
+* = first transformation
+
+* = subsequent modification
+
+* = transmission or redistribution
+
+* = currently examined record
+
+Each transformation should preserve, where available:
+
+* Source identifier
+
+* Timestamp
+
+* Responsible actor or system
+
+* Transformation description
+
+* Previous version reference
+
+* Resulting version reference
+
+* Verification evidence
+
+This supports documentary continuity without assuming that the latest version is necessarily the most accurate.
+
+### 7\. Origin authentication and verification
+
+These are related but distinct operations.
+
+| Operation              | Diagnostic question                            |
+| ---------------------- | ---------------------------------------------- |
+| Identification         | What source is being claimed?                  |
+| Attribution            | Who or what produced the information?          |
+| Authentication         | Is the source or record genuine?               |
+| Provenance examination | Can its history be traced?                     |
+| Corroboration          | Do independent sources support it?             |
+| Verification           | Does the relevant claim withstand examination? |
+| Reconciliation         | Can discrepancies be explained or resolved?    |
+
+A cryptographic hash can demonstrate that a digital object matches a previously recorded hash value. It cannot independently prove who originally created that object or whether its contents are true.
+
+Likewise, a signed document may establish a relationship between a signer and a particular digital record, but the signature alone does not establish the factual accuracy of every statement within it.
+
+### 8\. Proposed epistemic origin states: O0–O9
+
+The following is a project-specific classification sequence.
+
+| State | Designation  | Operational meaning                                   |
+| ----- | ------------ | ----------------------------------------------------- |
+| O0    | Unidentified | No originating source established.                    |
+| O1    | Identified   | Candidate source recognized.                          |
+| O2    | Attributed   | Origin assigned to a source.                          |
+| O3    | Classified   | Source type determined.                               |
+| O4    | Documented   | Provenance information recorded.                      |
+| O5    | Traced       | Source history reconstructed.                         |
+| O6    | Examined     | Origin correspondence evaluated.                      |
+| O7    | Corroborated | Independent supporting evidence identified.           |
+| O8    | Reconciled   | Material discrepancies addressed.                     |
+| O9    | Archived     | Origin record preserved with its evidentiary history. |
+
+These states should not be treated as an automatic progression. An origin may remain unresolved or move back into examination when new evidence appears.
+
+Additional uncertainty classifications:
+
+* Established
+
+* Probable
+
+* Tentative
+
+* Disputed
+
+* Contradicted
+
+* Indeterminate
+
+### 9\. Epistemic Origin and Omnireciprocal relationships
+
+Origin is not always a single-source relationship. Complex information systems can contain multiple contributing sources and transformations.
+
+A directed graph provides a useful representation:
+
+G=(V,E)
+
+Where:
+
+* = source entities, records, datasets, or transformations.
+
+* = documented relationships between them.
+
+For example:
+
+S_1\\rightarrow D_1\\rightarrow D_2
+
+Here, is the originating source, is a derivative record, and is a subsequent transformation.
+
+A more complex system may contain:
+
+S_1,S_2,S_3\\rightarrow C_1\\rightarrow R_1
+
+This represents three contributing sources assembled into a composite record.
+
+The model supports:
+
+* Source independence analysis.
+
+* Reciprocal source comparison.
+
+* Derivative identification.
+
+* Conflicting attribution detection.
+
+* Transformation tracing.
+
+* Documentary reconciliation.
+
+### 10\. STRATIFORM integration
+
+| STRATIFORM dimension        | Epistemic Origin function                                                         |
+| --------------------------- | --------------------------------------------------------------------------------- |
+| Omniscale Dire Stratus      | Examines origins across multiple scales and domains.                              |
+| Fault-Tolerant Superstratum | Preserves source identity through system failures and record changes.             |
+| Continuity Stratification   | Maintains chronological and documentary source relationships.                     |
+| Articulacy Substrate        | Establishes intelligible source descriptions and attribution.                     |
+| Epistemic Stratification    | Separates original evidence, derivative interpretation, and accepted conclusions. |
+
+### HIMELO relationship
+
+| Layer                | Origin function                                                        |
+| -------------------- | ---------------------------------------------------------------------- |
+| HI — Artifact        | Originating document, object, dataset, or representation.              |
+| ME — Scroll + Scribe | Recorded origin history, attribution, and transformations.             |
+| LO — Core + Force    | Foundational source, production mechanism, and originating conditions. |
+
+### AEIOU relationship
+
+* A — Awareness: Recognition that an origin question exists.
+
+* E — Evidence: Acquisition of source and provenance material.
+
+* I — Intersection: Comparison of source identities and relationships.
+
+* O — Observation: Examination of origin claims and transformations.
+
+* U — Understanding: Reconciled or explicitly unresolved origin classification.
+
+### 11\. Epistemic Origin diagnostic and audit framework
+
+A complete origin examination should address:
+
+* What is the object or claim being examined?
+
+* What is its asserted origin?
+
+* Is the originating person, institution, instrument, or system identifiable?
+
+* Is the source primary, secondary, derivative, or composite?
+
+* What evidence supports the attribution?
+
+* Are there independent sources?
+
+* Does the record preserve its transformation history?
+
+* Are timestamps and sequence relationships supportable?
+
+* Are there conflicting or missing origin records?
+
+* Can the origin be independently reproduced or authenticated?
+
+* What uncertainties remain?
+
+* Has the final classification preserved unresolved discrepancies?
+
+### 12\. Governing principles
+
+* Origin is not truth. A known source does not establish factual accuracy.
+
+* Attribution is not authentication. Naming a source does not prove its identity.
+
+* Authenticity is not reliability. A genuine record can contain errors.
+
+* Multiplicity is not independence. Repeated information may derive from one source.
+
+* Transformation requires traceability. Derivative information should retain its source relationships.
+
+* Uncertainty must remain visible. Missing provenance must not be replaced by invented certainty.
+
+* Verification must be reproducible. Origin conclusions should identify the evidence and method supporting them.
+
+### 13\. Proposed designation: EPISTEMIC ORIGINOGRAPHY
+
+Epistemic Originography — a proposed project-specific classification and documentation architecture for examining, mapping, recording, comparing, and verifying the origins and transformation histories of knowledge-bearing objects.
+
+Its central relationship is:
+
+\\boxed{
+\\text{Origin}
+\\rightarrow
+\\text{Provenance}
+\\rightarrow
+\\text{Transformation}
+\\rightarrow
+\\text{Verification}
+\\rightarrow
+\\text{Epistemic Classification}
+}
+
+Foundational formulation:
+
+Origin establishes source identity. Provenance establishes documentary history. Attribution establishes claimed authorship or production. Authentication examines genuineness. Verification examines evidentiary support. Independent reconciliation establishes the defensibility of the resulting classification.
+
+Within GROUNDZERO +1HP / STRATIFORM, Epistemic Origin should function as the source-identification and provenance layer that precedes interpretation, accumulation, and institutional accountability.
