@@ -1,0 +1,222 @@
+### EPISTEMIC REVERSE ENGINEERING TERMINOLOGY
+
+Scientific · Technical · Structural · Analytical · Articulatory Classification
+
+### 01\. Foundational Epistemic Terminology
+
+Reverse engineering is the systematic examination of an existing object, system, process, or artifact to reconstruct its underlying structure, operating principles, dependencies, and functional relationships.
+
+| Terminology               | Technical meaning                                                        |
+| ------------------------- | ------------------------------------------------------------------------ |
+| Reverse Engineering       | Reconstruction of an existing system through examination.                |
+| Epistemic Reconstruction  | Rebuilding an account of what is known from available evidence.          |
+| Structural Decomposition  | Separating a system into identifiable constituent elements.              |
+| Functional Reconstruction | Determining how individual components contribute to system operation.    |
+| Architectural Inference   | Deriving probable system architecture from observable characteristics.   |
+| System Identification     | Determining a system's dynamic behavior from inputs and outputs.         |
+| Mechanism Analysis        | Identifying the mechanisms responsible for observed outcomes.            |
+| Dependency Mapping        | Establishing relationships and dependencies among components.            |
+| Design Reconstruction     | Recovering design principles from an existing implementation.            |
+| Knowledge Recovery        | Recovering information obscured, fragmented, or incompletely documented. |
+
+### 02\. Epistemic Examination & Evidence Terminology
+
+| Terminology                  | Technical meaning                                                 |
+| ---------------------------- | ----------------------------------------------------------------- |
+| Evidence Acquisition         | Collection of relevant source material and observations.          |
+| Provenance Analysis          | Examination of origin, custody, and transformation history.       |
+| Artifact Examination         | Inspection of an existing physical or digital artifact.           |
+| Observational Reconstruction | Developing a system model from recorded observations.             |
+| Source Attribution           | Determining the origin of information or components.              |
+| Evidentiary Correlation      | Establishing relationships between independent evidence items.    |
+| Inferential Reconstruction   | Deriving explanations from available evidence.                    |
+| Hypothesis Testing           | Testing proposed explanations against observations.               |
+| Epistemic Calibration        | Evaluating confidence against evidence quality.                   |
+| Uncertainty Quantification   | Measuring and communicating uncertainty.                          |
+| Falsifiability               | Defining conditions under which a proposition could be disproven. |
+| Reproducibility              | Ability to independently reproduce an analytical result.          |
+
+### 03\. Structural & Architectural Reverse Engineering
+
+| Terminology                  | Technical meaning                                            |
+| ---------------------------- | ------------------------------------------------------------ |
+| Substrate Identification     | Identifying the underlying material or technical foundation. |
+| Component Decomposition      | Identifying constituent components.                          |
+| Topological Reconstruction   | Recovering connectivity and relational structure.            |
+| Schema Reconstruction        | Recovering data structures and organizational definitions.   |
+| Interface Reconstruction     | Determining interaction boundaries and exchange mechanisms.  |
+| Layer Analysis               | Identifying functional and architectural layers.             |
+| Dependency Graphing          | Modeling component dependencies as a graph.                  |
+| State Reconstruction         | Recovering system states and transition conditions.          |
+| Control-Flow Reconstruction  | Recovering execution paths and decision sequences.           |
+| Data-Flow Reconstruction     | Tracing information movement through a system.               |
+| Architectural Fingerprinting | Identifying characteristic architectural features.           |
+| Structural Invariant         | A property preserved across defined transformations.         |
+
+### 04\. Computational & Software Reverse Engineering
+
+| Terminology          | Technical meaning                                                  |
+| -------------------- | ------------------------------------------------------------------ |
+| Binary Analysis      | Examination of compiled executable artifacts.                      |
+| Static Analysis      | Examination without executing the target program.                  |
+| Dynamic Analysis     | Examination through observed execution behavior.                   |
+| Disassembly          | Conversion of machine instructions into assembly representation.   |
+| Decompilation        | Reconstruction of higher-level representations from compiled code. |
+| Symbol Recovery      | Identification of functions, variables, and symbols.               |
+| API Reconstruction   | Recovering application programming interfaces.                     |
+| Protocol Analysis    | Examination of communication protocols.                            |
+| Memory Mapping       | Identification of memory organization and allocation.              |
+| Execution Tracing    | Recording execution events and instruction paths.                  |
+| Behavioral Profiling | Characterizing system behavior under defined conditions.           |
+| Software Archaeology | Investigating legacy software and its historical implementation.   |
+
+### 05\. Mathematical & Scientific Reverse Engineering
+
+| Terminology                 | Technical meaning                                                            |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| Parameter Estimation        | Estimating unknown model parameters from observations.                       |
+| Model Identification        | Constructing a mathematical model of system behavior.                        |
+| Dimensional Analysis        | Examining physical dimensions and unit consistency.                          |
+| Sensitivity Analysis        | Measuring how outputs respond to parameter changes.                          |
+| Causal Inference            | Evaluating whether changes in one variable produce changes in another.       |
+| Inverse Problem             | Inferring underlying causes or parameters from observed effects.             |
+| Numerical Reconstruction    | Recovering numerical representations from available measurements.            |
+| Constraint Solving          | Identifying solutions satisfying defined conditions.                         |
+| Optimization Reconstruction | Recovering the objective and constraints underlying an optimization process. |
+| Signal Decomposition        | Separating signals into constituent components.                              |
+| Temporal Reconstruction     | Reconstructing event order and timing.                                       |
+| Error Propagation           | Evaluating how measurement uncertainty affects derived results.              |
+
+### 06\. Institutional & Organizational Reverse Engineering
+
+| Terminology                       | Technical meaning                                                                            |
+| --------------------------------- | -------------------------------------------------------------------------------------------- |
+| Institutional Architecture        | Structure of organizational functions and authority.                                         |
+| Governance Reconstruction         | Recovering governing arrangements and decision mechanisms.                                   |
+| Fiduciary Relationship Mapping    | Identifying fiduciary relationships and associated responsibilities.                         |
+| Authority Attribution             | Identifying the source and scope of decision-making authority.                               |
+| Delegation Analysis               | Examining transferred responsibilities and decision powers.                                  |
+| Accountability Mapping            | Identifying responsibility, oversight, and reporting relationships.                          |
+| Procedural Reconstruction         | Reconstructing the sequence of institutional procedures.                                     |
+| Transaction Tracing               | Following transactions through relevant entities and records.                                |
+| Control Environment Analysis      | Examining organizational controls and their operation.                                       |
+| Institutional Dependency Analysis | Identifying organizational dependencies and asymmetries.                                     |
+| Regulatory Crosswalk              | Comparing operational practices against applicable regulatory requirements.                  |
+| Operational Integrity Assessment  | Evaluating whether documented functions operate consistently with their stated requirements. |
+
+### 07\. Neurolinguistic & Articulatory Reverse Engineering
+
+| Terminology                   | Technical meaning                                                     |
+| ----------------------------- | --------------------------------------------------------------------- |
+| Linguistic Decomposition      | Separating language into identifiable linguistic elements.            |
+| Graphemic Reconstruction      | Recovering written-symbol structures and relationships.               |
+| Phonological Analysis         | Examining speech-sound organization.                                  |
+| Morphological Analysis        | Examining word formation and constituent morphemes.                   |
+| Syntactic Reconstruction      | Recovering grammatical relationships and sentence structures.         |
+| Semantic Reconstruction       | Recovering meaning from linguistic evidence.                          |
+| Pragmatic Analysis            | Examining meaning in communicative context.                           |
+| Discourse Reconstruction      | Recovering relationships across connected communication.              |
+| Terminological Correspondence | Establishing equivalence and distinctions between technical terms.    |
+| Articulatory Integrity        | Maintaining clarity and consistency in the expression of information. |
+| Bidirectional Translation     | Mapping representations in forward and reverse directions.            |
+| Semantic Drift Detection      | Identifying changes in meaning across transformations.                |
+
+### 08\. Reverse Engineering Operational Methodology
+
+A systematic examination can be organized into nine stages.
+
+| Stage | Operation      | Deliverable                              |
+| ----- | -------------- | ---------------------------------------- |
+| 01    | Identification | Target artifact registry                 |
+| 02    | Acquisition    | Evidence inventory                       |
+| 03    | Decomposition  | Component classification                 |
+| 04    | Reconstruction | Structural model                         |
+| 05    | Correlation    | Dependency and relationship map          |
+| 06    | Validation     | Evidence-supported findings              |
+| 07    | Calibration    | Uncertainty and confidence assessment    |
+| 08    | Documentation  | Reconstructed technical specification    |
+| 09    | Audit          | Reproducibility and integrity assessment |
+
+### 09\. GROUNDZERO +1HP — STRATIFORM Integration
+
+The following is a proposed project-specific classification, rather than an established scientific standard.
+
+| STRATIFORM dimension        | Reverse engineering application                                                 |
+| --------------------------- | ------------------------------------------------------------------------------- |
+| Omniscale Dire Stratus      | Examination across multiple analytical resolutions.                             |
+| Fault-Tolerant Superstratum | Preservation of analytical continuity despite missing or corrupted information. |
+| Continuity Stratification   | Reconstruction of temporal and procedural continuity.                           |
+| Articulacy Substrate        | Preservation of terminological, semantic, and documentary integrity.            |
+| Epistemic Stratification    | Separation of observation, evidence, inference, hypothesis, and conclusion.     |
+
+### 10\. Triadic Epistemic–Scientific–Articulatory Examination
+
+Three independent but interoperable operational functions:
+
+SCOUT I — EPISTEMIC
+
+* Evidence acquisition.
+
+* Source identification.
+
+* Provenance examination.
+
+* Knowledge classification.
+
+* Confidence calibration.
+
+* Uncertainty identification.
+
+SCION II — SCIENTIFIC
+
+* Structural decomposition.
+
+* Functional identification.
+
+* Mathematical modeling.
+
+* Dependency reconstruction.
+
+* Hypothesis testing.
+
+* Independent validation.
+
+SECRETARY I|I — ARTICULATORY
+
+* Terminological correspondence.
+
+* Graphemic integrity.
+
+* Descriptive intelligibility.
+
+* Documentary reconstruction.
+
+* Technical specification.
+
+* Explanatory accessibility.
+
+### 11\. Final Classification: Reverse Engineering Intelligence Registry
+
+The complete analytical sequence:
+
+OBSERVE → ACQUIRE → DECOMPOSE → IDENTIFY → RECONSTRUCT → CORRELATE → TEST → CALIBRATE → ARTICULATE → VALIDATE
+
+Core epistemic distinctions:
+
+* Observed: Directly documented or measured.
+
+* Established: Supported by sufficient verifiable evidence.
+
+* Reconstructed: Derived from examination of existing evidence.
+
+* Inferred: Reasonably derived but not directly established.
+
+* Hypothesized: Proposed explanation requiring testing.
+
+* Undetermined: Insufficient evidence for a reliable conclusion.
+
+* Contradicted: Inconsistent with available evidence.
+
+* Unverifiable: Cannot presently be independently confirmed.
+
+Foundational principle: Reverse engineering reconstructs the underlying structure of an existing system; epistemic integrity determines which reconstructed properties are demonstrated, inferred, hypothetical, or unresolved.
