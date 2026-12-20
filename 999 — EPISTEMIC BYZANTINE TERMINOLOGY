@@ -1,0 +1,272 @@
+### EPISTEMIC BYZANTINE TERMINOLOGY
+
+Distributed Systems · Fault Tolerance · Consensus · Information Integrity · Institutional Architecture · Epistemic Reconstruction
+
+Terminological clarification: The established technical adjective is Byzantine, as in Byzantine Fault Tolerance (BFT). If “Byzantion” is intended as a proprietary architectural designation, it can remain a separate project term. Byzantine derives historically from Byzantium, the ancient name associated with Constantinople.
+
+### 01\. Foundational Byzantine Terminology
+
+| Terminology                     | Technical meaning                                                                                  |
+| ------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Byzantine System                | A distributed system in which components may exhibit arbitrary or inconsistent behavior.           |
+| Byzantine Fault                 | A fault involving arbitrary, potentially contradictory component behavior.                         |
+| Byzantine Failure               | A failure in which a component produces inconsistent or misleading behavior.                       |
+| Byzantine Fault Tolerance (BFT) | A system's ability to maintain specified correctness despite Byzantine faults.                     |
+| Byzantine Resilience            | Capacity to preserve essential system properties under Byzantine disturbances.                     |
+| Byzantine Agreement             | Agreement among distributed participants despite specified faulty behavior.                        |
+| Byzantine Generals Problem      | A foundational problem concerning agreement among participants when some may behave arbitrarily.   |
+| Byzantine Node                  | A participant in a distributed system that may exhibit arbitrary behavior.                         |
+| Byzantine Adversary             | A theoretical adversarial model capable of arbitrary protocol behavior within defined assumptions. |
+| Byzantine Behavior              | Behavior that cannot be assumed to follow the prescribed protocol.                                 |
+| Byzantine Consensus             | Distributed agreement achieved under a Byzantine fault model.                                      |
+| Byzantine Quorum                | A sufficiently large participant set required to establish agreement under a specified protocol.   |
+
+### 02\. Distributed Consensus & Agreement
+
+| Terminology               | Technical meaning                                                                        |
+| ------------------------- | ---------------------------------------------------------------------------------------- |
+| Consensus Protocol        | Rules governing agreement among distributed participants.                                |
+| Agreement Property        | Correct participants reach the same decision.                                            |
+| Validity Property         | An accepted decision satisfies the protocol's validity requirements.                     |
+| Termination Property      | Correct participants eventually reach a decision under stated assumptions.               |
+| Quorum                    | Minimum participant set required for a protocol operation.                               |
+| Quorum Intersection       | Shared membership between qualifying quorums.                                            |
+| Threshold Agreement       | Agreement requiring a specified number of participants or attestations.                  |
+| Message Authentication    | Verification of message origin and integrity.                                            |
+| Digital Signature         | Cryptographic evidence binding a signing key to a message.                               |
+| State Machine Replication | Maintaining equivalent replicated state through ordered operations.                      |
+| Total Order Broadcast     | Delivering messages in a consistent global order.                                        |
+| Leader Election           | Selecting a coordinating participant.                                                    |
+| View Change               | Transitioning to a new protocol leadership or configuration.                             |
+| Commit Certificate        | Evidence that a protocol-defined commitment condition has been satisfied.                |
+| Finality                  | A protocol-defined point beyond which a committed result is not expected to be reversed. |
+
+### 03\. Byzantine Fault-Tolerant Engineering
+
+| Terminology              | Technical meaning                                                        |
+| ------------------------ | ------------------------------------------------------------------------ |
+| Fault Model              | Formal specification of possible component failures.                     |
+| Adversarial Model        | Specification of an adversary's permitted capabilities.                  |
+| Fault Threshold          | Maximum number of faults a system is designed to tolerate.               |
+| Fault Bound              | Mathematical limit on tolerated failures.                                |
+| Replica Independence     | Separation of replicated components to reduce common-mode failures.      |
+| Redundant Validation     | Multiple independent checks of an operation or result.                   |
+| Fault Containment        | Restriction of a fault's effects.                                        |
+| Fault Attribution        | Identification of the component or process associated with a failure.    |
+| Equivocation Detection   | Identification of contradictory statements made by the same participant. |
+| Double-Signing Detection | Identification of conflicting signed statements.                         |
+| Replay Protection        | Prevention of previously valid messages being reused improperly.         |
+| Protocol Verification    | Examination of whether a protocol satisfies its formal requirements.     |
+| Safety Property          | Guarantee that prohibited outcomes do not occur.                         |
+| Liveness Property        | Guarantee that progress remains possible under specified conditions.     |
+| Common-Mode Failure      | Failure of multiple components from the same underlying cause.           |
+
+### 04\. Mathematical Byzantine Thresholds
+
+A foundational result in classical Byzantine agreement concerns the relationship between the number of participants and the number of Byzantine faults.
+
+For a conventional partially synchronous or synchronous Byzantine replication model with authenticated assumptions appropriate to the protocol, the familiar classical bound is:
+
+n \\geq 3f+1
+
+Where:
+
+* = total number of participating replicas.
+
+* = maximum number of Byzantine faulty replicas.
+
+The corresponding maximum tolerable fault count is:
+
+f \\leq \\left\\lfloor\\frac{n-1}{3}\\right\\rfloor
+
+For example:
+
+| Total replicas (n) | Maximum Byzantine faults (f) |
+| ------------------ | ---------------------------- |
+| 4                  | 1                            |
+| 7                  | 2                            |
+| 10                 | 3                            |
+| 13                 | 4                            |
+| 16                 | 5                            |
+| 19                 | 6                            |
+
+A conventional quorum under this model is:
+
+q=2f+1
+
+These expressions are not universal guarantees. Exact requirements depend on synchrony assumptions, authentication, protocol design, network behavior, and the required safety and liveness properties.
+
+### 05\. Epistemic Byzantine Terminology
+
+This section applies distributed-systems concepts to knowledge integrity. These are proposed analytical extensions, not standardized Byzantine terminology.
+
+| Terminology               | Proposed epistemic meaning                                                                                   |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Epistemic Byzantine Fault | A failure in which an information-producing participant supplies arbitrary or contradictory representations. |
+| Epistemic Equivocation    | Presenting inconsistent claims to different recipients or contexts.                                          |
+| Epistemic Consensus       | Agreement on an accepted knowledge state under defined evidence requirements.                                |
+| Epistemic Quorum          | A minimum collection of qualifying independent evidence or attestations.                                     |
+| Epistemic Fault Threshold | Defined tolerance for unreliable information sources.                                                        |
+| Epistemic State Machine   | A model tracking transitions between knowledge classifications.                                              |
+| Epistemic Safety          | Prevention of unsupported or contradictory conclusions from being accepted as established.                   |
+| Epistemic Liveness        | Continued ability to investigate, evaluate, and resolve outstanding questions.                               |
+| Epistemic Provenance      | Traceability of information to its source and transformations.                                               |
+| Epistemic Independence    | Separation of evidence-generation processes to reduce shared-source dependence.                              |
+| Epistemic Validation      | Examination of whether a claim satisfies established evidentiary requirements.                               |
+| Epistemic Finality        | A defined acceptance state subject to explicit revision conditions.                                          |
+
+### 06\. Byzantine Information Integrity
+
+| Terminology             | Technical meaning                                                          |
+| ----------------------- | -------------------------------------------------------------------------- |
+| Data Equivocation       | Distribution of conflicting data representations.                          |
+| Source Contradiction    | Inconsistency between source statements.                                   |
+| Provenance Divergence   | Inconsistent source histories or attribution records.                      |
+| Identity Spoofing       | Misrepresentation of a participant's identity.                             |
+| Message Tampering       | Unauthorized modification of transmitted information.                      |
+| Collusion               | Coordinated action among multiple participants.                            |
+| Sybil Attack            | Creation of multiple identities to influence a system.                     |
+| Censorship Resistance   | Ability to resist selective suppression of valid transactions or messages. |
+| Data Availability       | Ability to retrieve the data required to verify an operation.              |
+| Integrity Verification  | Examination of whether information remains unaltered.                      |
+| Independent Attestation | Confirmation by a separate authorized participant.                         |
+| Conflict Resolution     | Protocol-governed treatment of inconsistent information.                   |
+
+### 07\. Institutional & Governance Applications
+
+The Byzantine fault model can provide an analytical framework for examining distributed institutional relationships.
+
+| Terminology                     | Institutional application                                             |
+| ------------------------------- | --------------------------------------------------------------------- |
+| Distributed Authority           | Authority allocated among multiple participants.                      |
+| Independent Verification        | Separate examination of institutional claims or decisions.            |
+| Authority Equivocation          | Conflicting representations of authority or authorization.            |
+| Governance Consensus            | Agreement under defined governance procedures.                        |
+| Quorum-Based Authorization      | Authorization requiring a specified participant threshold.            |
+| Institutional Fault Containment | Limiting the impact of a defective institutional process.             |
+| Delegation Verification         | Confirming the legitimacy and scope of delegated authority.           |
+| Accountability Provenance       | Traceability of decisions to responsible actors and records.          |
+| Oversight Independence          | Separation between operational execution and independent examination. |
+| Procedural Consistency          | Conformity with established procedural requirements.                  |
+| Conflict-of-Interest Detection  | Identification of potentially incompatible interests.                 |
+| Institutional Resilience        | Preservation of essential institutional functions during disruption.  |
+
+Importantly, Byzantine behavior is a technical failure classification. It does not, by itself, establish misconduct, fraud, conspiracy, or legal liability.
+
+### 08\. Neurolinguistic & Articulatory Byzantine Analysis
+
+| Terminology                  | Proposed analytical meaning                                        |
+| ---------------------------- | ------------------------------------------------------------------ |
+| Semantic Equivocation        | Using the same expression with inconsistent meanings.              |
+| Terminological Divergence    | Uncontrolled differences in technical definitions.                 |
+| Referential Equivocation     | Inconsistent identification of the same referenced subject.        |
+| Contextual Inconsistency     | Conflicting representations across communication contexts.         |
+| Graphemic Divergence         | Differences in written representation.                             |
+| Translation Equivocation     | Inconsistent meaning across translated versions.                   |
+| Semantic Fault Propagation   | Spread of a meaning defect through dependent documents.            |
+| Bidirectional Reconciliation | Comparing forward and reverse representations.                     |
+| Articulatory Consensus       | Agreement on a defined terminology and descriptive representation. |
+
+### 09\. GROUNDZERO +1HP — BYZANTINE FAULT-TOLERANT SUPERSTRATUM
+
+Proposed integration into STRATIFORM:
+
+| Architectural dimension     | Function                                                     |
+| --------------------------- | ------------------------------------------------------------ |
+| Omniscale Dire Stratus      | Examine distributed information across analytical scales.    |
+| Fault-Tolerant Superstratum | Contain faults and preserve recoverable states.              |
+| Continuity Stratification   | Maintain temporal and historical continuity.                 |
+| Articulacy Substrate        | Detect semantic and terminological equivocation.             |
+| Epistemic Stratification    | Separate established evidence from disputed representations. |
+
+### Proposed Byzantine diagnostic sequence
+
+```text
+
+01. IDENTIFY
+    Register participating sources and authorities.
+
+02. AUTHENTICATE
+    Establish identity and source provenance.
+
+03. ACQUIRE
+    Preserve original statements and records.
+
+04. COMPARE
+    Examine independent representations.
+
+05. DETECT
+    Identify equivocation and inconsistencies.
+
+06. CLASSIFY
+    Determine the nature of each discrepancy.
+
+07. ISOLATE
+    Contain affected information pathways.
+
+08. CORRELATE
+    Examine independent supporting evidence.
+
+09. RECONCILE
+    Apply defined conflict-resolution procedures.
+
+10. VALIDATE
+    Independently examine accepted representations.
+
+11. RECORD
+    Preserve decisions, dissent, and unresolved issues.
+
+12. MONITOR
+    Track recurrence and subsequent changes.
+```
+
+### 10\. Triadic Operational Integration
+
+| Function                      | Byzantine analytical responsibility                                                   |
+| ----------------------------- | ------------------------------------------------------------------------------------- |
+| SCOUT I — EPISTEMIC           | Source authentication, provenance, evidence independence, equivocation detection.     |
+| SCION II — SCIENTIFIC         | Fault modeling, mathematical thresholds, consensus validation, system reconstruction. |
+| SECRETARY I\|I — ARTICULATORY | Terminological consistency, semantic reconciliation, documentary traceability.        |
+
+All three functions can operate independently or in coordinated equilibrium.
+
+### 11\. Byzantine Integrity Classification
+
+Proposed project-specific diagnostic statuses:
+
+| Code | Classification                                 |
+| ---- | ---------------------------------------------- |
+| B0   | No identified Byzantine inconsistency          |
+| B1   | Source discrepancy detected                    |
+| B2   | Conflicting representations identified         |
+| B3   | Equivocation suspected                         |
+| B4   | Source authentication unresolved               |
+| B5   | Fault isolated                                 |
+| B6   | Independent corroboration obtained             |
+| B7   | Consensus achieved under defined criteria      |
+| B8   | Consensus unavailable or evidence insufficient |
+| B9   | Byzantine fault unresolved                     |
+
+These are analytical labels, not established engineering severity classifications.
+
+### 12\. Foundational Epistemic Principle
+
+Byzantine fault tolerance does not require every participant to be trustworthy. It requires a system whose correctness does not depend on universal participant reliability.
+
+For epistemic implementation, this becomes:
+
+* Do not assume every source is accurate.
+
+* Do not equate repeated claims with independent corroboration.
+
+* Do not confuse consensus with truth.
+
+* Do not discard dissent merely because a majority disagrees.
+
+* Preserve conflicting evidence and its provenance.
+
+* Establish acceptance criteria before declaring consensus.
+
+* Maintain a documented route for correcting previously accepted conclusions.
+
+The central distinction: Consensus establishes agreement; evidence establishes what that agreement can legitimately support.
