@@ -1,0 +1,195 @@
+### EPISTEMIC TECHNOLOGY TERMINOLOGY
+
+Technological Sciences · Digital Infrastructure · Computing Systems · Intelligent Technologies · Technological Integrity
+
+A structured terminology registry distinguishing established technology concepts, scientific terminology, engineering classifications, and operational implementation vocabulary.
+
+### 01\. Technology Foundations & Classification
+
+| Terminology                    | Definition                                                                       |
+| ------------------------------ | -------------------------------------------------------------------------------- |
+| Technology                     | Application of scientific and technical knowledge to practical purposes.         |
+| Technological Architecture     | Organization of technologies, components, interfaces, and dependencies.          |
+| Technology Stack               | Collection of technological layers used to deliver a system.                     |
+| Technology Ecosystem           | Interconnected technologies, platforms, services, and stakeholders.              |
+| Technological Infrastructure   | Foundational resources supporting technological operations.                      |
+| Technology Convergence         | Integration of previously distinct technological capabilities.                   |
+| Technological Interoperability | Ability of technologies to exchange and use information.                         |
+| Technology Lifecycle           | Progression from conception through deployment, maintenance, and retirement.     |
+| Technology Maturity            | Degree of development and demonstrated operational readiness.                    |
+| Technology Transfer            | Movement of technological knowledge or capabilities between entities.            |
+| Technological Modernization    | Updating technological systems, processes, or infrastructure.                    |
+| Technology Governance          | Structures and processes governing technological decisions and responsibilities. |
+
+### 02\. Computing & Computational Technology
+
+| Terminology                | Definition                                                                    |
+| -------------------------- | ----------------------------------------------------------------------------- |
+| Computing                  | Processing information through computational systems.                         |
+| Computer Architecture      | Design and organization of computer hardware and software components.         |
+| Microarchitecture          | Internal implementation of a processor's instruction-set architecture.        |
+| Operating System           | Software managing hardware resources and application execution.               |
+| Kernel                     | Core operating-system component managing fundamental system operations.       |
+| Firmware                   | Software embedded in or closely associated with hardware.                     |
+| Middleware                 | Software facilitating communication between applications or services.         |
+| Runtime Environment        | Environment in which software executes.                                       |
+| Virtualization             | Creation of virtual representations of computing resources.                   |
+| Containerization           | Packaging applications and dependencies into isolated execution environments. |
+| Hypervisor                 | Software or firmware managing virtual machines.                               |
+| Parallel Computing         | Simultaneous execution of computational operations.                           |
+| Distributed Computing      | Computational processing across interconnected systems.                       |
+| Edge Computing             | Processing data near its source or point of use.                              |
+| High-Performance Computing | Computing designed for demanding computational workloads.                     |
+
+### 03\. Hardware & Electronic Technologies
+
+| Terminology                          | Definition                                                                     |
+| ------------------------------------ | ------------------------------------------------------------------------------ |
+| Semiconductor                        | Material with controllable electrical conductivity.                            |
+| Integrated Circuit                   | Electronic circuit fabricated on a semiconductor substrate.                    |
+| Microprocessor                       | Programmable processing unit implemented as an integrated circuit.             |
+| Microcontroller                      | Integrated computing device containing a processor and supporting peripherals. |
+| System-on-Chip (SoC)                 | Integrated circuit combining multiple system components.                       |
+| Central Processing Unit (CPU)        | General-purpose computational processing component.                            |
+| Graphics Processing Unit (GPU)       | Processor designed for parallel graphics and computational workloads.          |
+| Field-Programmable Gate Array (FPGA) | Reconfigurable integrated circuit.                                             |
+| Random Access Memory (RAM)           | Volatile working memory.                                                       |
+| Read-Only Memory (ROM)               | Nonvolatile memory designed primarily for reading.                             |
+| Nonvolatile Memory                   | Storage retaining information without continuous power.                        |
+| Bus Architecture                     | Communication pathways connecting computational components.                    |
+| Peripheral Interface                 | Connection enabling communication with external devices.                       |
+| Hardware Abstraction Layer           | Software layer separating applications from hardware-specific implementation.  |
+| Embedded Systems                     | Computing systems integrated into larger devices or equipment.                 |
+
+### 04\. Software Engineering & Development
+
+| Terminology                              | Definition                                                                         |
+| ---------------------------------------- | ---------------------------------------------------------------------------------- |
+| Software Engineering                     | Systematic design, development, testing, and maintenance of software.              |
+| Source Code                              | Human-readable instructions defining software behavior.                            |
+| Compilation                              | Translation of source code into another executable or intermediate representation. |
+| Interpretation                           | Execution of instructions through an interpreter.                                  |
+| Application Programming Interface (API)  | Defined interface through which software components interact.                      |
+| Software Development Kit (SDK)           | Collection of tools and resources for software development.                        |
+| Integrated Development Environment (IDE) | Application combining software development tools.                                  |
+| Repository                               | Managed storage location for digital project artifacts.                            |
+| Build System                             | Tools and procedures for producing software artifacts.                             |
+| Continuous Integration                   | Automated integration and testing of software changes.                             |
+| Continuous Deployment                    | Automated release of software changes into deployment environments.                |
+| Dependency Management                    | Identification and administration of required software components.                 |
+| Refactoring                              | Restructuring code without intentionally changing its external behavior.           |
+| Software Testing                         | Evaluation of software against expected behavior and requirements.                 |
+| Release Engineering                      | Processes governing software packaging and distribution.                           |
+
+### 05\. Artificial Intelligence & Machine Intelligence
+
+| Terminology                          | Definition                                                                   |
+| ------------------------------------ | ---------------------------------------------------------------------------- |
+| Artificial Intelligence (AI)         | Computational systems performing tasks associated with intelligent behavior. |
+| Machine Learning (ML)                | Computational methods that learn patterns from data.                         |
+| Deep Learning                        | Machine learning using multilayer neural networks.                           |
+| Neural Network                       | Computational model composed of interconnected processing units.             |
+| Large Language Model (LLM)           | Model trained to process and generate language.                              |
+| Natural Language Processing (NLP)    | Computational processing and analysis of human language.                     |
+| Natural Language Understanding (NLU) | Computational interpretation of linguistic meaning.                          |
+| Natural Language Generation (NLG)    | Computational production of natural-language output.                         |
+| Computer Vision                      | Computational interpretation of visual information.                          |
+| Multimodal AI                        | AI systems processing or generating multiple information modalities.         |
+| Generative AI                        | AI systems producing new content from learned patterns.                      |
+| Inference                            | Application of a trained model to produce outputs from inputs.               |
+| Model Training                       | Computational adjustment of model parameters using training data.            |
+| Fine-Tuning                          | Additional model training to adapt an existing model.                        |
+| Retrieval-Augmented Generation (RAG) | Generation supported by retrieving external information.                     |
+| Model Evaluation                     | Measurement of model performance against defined criteria.                   |
+| Explainability                       | Degree to which system behavior or outputs can be understood.                |
+| AI Observability                     | Monitoring and examination of AI system behavior.                            |
+| Human-in-the-Loop                    | Operational arrangement incorporating human review or intervention.          |
+| Agentic Computing                    | Systems capable of pursuing defined objectives through sequential actions.   |
+
+### 06\. Data Technology & Information Systems
+
+| Terminology                       | Definition                                                             |
+| --------------------------------- | ---------------------------------------------------------------------- |
+| Data Architecture                 | Organization of data assets, flows, and storage systems.               |
+| Database                          | Organized collection of electronically stored information.             |
+| Database Management System (DBMS) | Software for managing database operations.                             |
+| Data Warehouse                    | Structured repository for analytical data.                             |
+| Data Lake                         | Repository storing data in its original or minimally transformed form. |
+| Data Lakehouse                    | Architecture combining characteristics of data lakes and warehouses.   |
+| Data Pipeline                     | Sequence of processes moving or transforming data.                     |
+| Extract, Transform, Load (ETL)    | Process of extracting, transforming, and loading data.                 |
+| Extract, Load, Transform (ELT)    | Process of extracting and loading data before transformation.          |
+| Metadata                          | Information describing other data.                                     |
+| Data Lineage                      | Traceable history of data movement and transformation.                 |
+| Data Governance                   | Management of data ownership, quality, access, and accountability.     |
+| Data Integrity                    | Preservation of accuracy, consistency, and completeness.               |
+| Data Interoperability             | Ability to exchange and interpret data across systems.                 |
+| Master Data Management            | Management of authoritative shared organizational data.                |
+| Data Provenance                   | Origin and processing history of a dataset.                            |
+| Data Observability                | Monitoring data health, freshness, quality, and reliability.           |
+
+### 07\. Networking & Telecommunications
+
+| Terminology                         | Definition                                                         |
+| ----------------------------------- | ------------------------------------------------------------------ |
+| Computer Network                    | Interconnected computing devices exchanging information.           |
+| Network Topology                    | Physical or logical arrangement of network components.             |
+| Internet Protocol (IP)              | Protocol governing addressing and packet routing.                  |
+| Transmission Control Protocol (TCP) | Reliable, connection-oriented transport protocol.                  |
+| User Datagram Protocol (UDP)        | Connectionless transport protocol.                                 |
+| Domain Name System (DNS)            | System translating domain names into network information.          |
+| Routing                             | Selection of paths for transmitting network traffic.               |
+| Switching                           | Forwarding data between network interfaces.                        |
+| Bandwidth                           | Maximum or specified data-carrying capacity.                       |
+| Latency                             | Time delay associated with communication or processing.            |
+| Throughput                          | Actual rate of successful data transfer or processing.             |
+| Network Virtualization              | Abstraction of network resources into logical networks.            |
+| Software-Defined Networking (SDN)   | Network architecture separating control and forwarding functions.  |
+| Wireless Communication              | Transmission of information without physical communication cables. |
+| Telecommunications                  | Transmission of information over distance.                         |
+| Network Telemetry                   | Collection of operational network measurements.                    |
+
+### 08\. Cloud, Platform & Infrastructure Technology
+
+| Terminology                        | Definition                                                                       |
+| ---------------------------------- | -------------------------------------------------------------------------------- |
+| Cloud Computing                    | On-demand access to configurable computing resources.                            |
+| Infrastructure as a Service (IaaS) | Delivery of virtualized computing infrastructure.                                |
+| Platform as a Service (PaaS)       | Managed platform for application development and deployment.                     |
+| Software as a Service (SaaS)       | Delivery of software through a service model.                                    |
+| Function as a Service (FaaS)       | Execution of individual functions through managed infrastructure.                |
+| Serverless Computing               | Cloud execution model abstracting server management from application developers. |
+| Hybrid Cloud                       | Combination of private and public cloud environments.                            |
+| Multi-Cloud                        | Use of multiple cloud service providers.                                         |
+| Private Cloud                      | Cloud infrastructure dedicated to a single organization.                         |
+| Public Cloud                       | Cloud resources offered to multiple customers.                                   |
+| Infrastructure as Code (IaC)       | Management of infrastructure through machine-readable definitions.               |
+| Orchestration                      | Coordinated management of multiple technological components.                     |
+| Load Balancing                     | Distribution of workloads across available resources.                            |
+| Auto-Scaling                       | Automatic adjustment of computational resources according to demand.             |
+| Deployment Pipeline                | Defined sequence of processes for releasing software.                            |
+
+### 09\. Cybersecurity & Technological Protection
+
+| Terminology                                      | Definition                                                                            |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------- |
+| Cybersecurity                                    | Protection of digital systems, networks, and information.                             |
+| Information Security                             | Protection of information against unauthorized access, modification, or disruption.   |
+| Confidentiality                                  | Restriction of information access to authorized parties.                              |
+| Integrity                                        | Preservation of information accuracy and completeness.                                |
+| Availability                                     | Accessibility of information and systems when required.                               |
+| Identity Management                              | Administration of digital identities.                                                 |
+| Access Management                                | Administration of permissions and resource access.                                    |
+| Multi-Factor Authentication                      | Authentication using multiple independent factor categories.                          |
+| Public-Key Cryptography                          | Cryptographic system using related public and private keys.                           |
+| End-to-End Encryption                            | Encryption protecting information between communicating endpoints.                    |
+| Zero Trust Architecture                          | Security model requiring explicit verification of access.                             |
+| Security Information and Event Management (SIEM) | Technology for aggregating and analyzing security events.                             |
+| Endpoint Detection and Response (EDR)            | Technology for monitoring and responding to endpoint threats.                         |
+| Vulnerability Management                         | Identification, prioritization, and remediation of security weaknesses.               |
+| Digital Forensics                                | Examination of digital evidence using systematic investigative methods.               |
+| Supply Chain Security                            | Protection of technology components and their development and distribution processes. |
+
+### 10\. Emerging & Advanced Technologies
+
+| Terminology           
