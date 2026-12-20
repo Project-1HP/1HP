@@ -1,0 +1,374 @@
+### EPISTEMIC RESEARCH TERMINOLOGY
+
+Comprehensive scientific, methodological, evidentiary, analytical, documentary, and institutional terminology registry
+
+Epistemic research examines how knowledge claims originate, how evidence is acquired, how methods justify conclusions, how uncertainty is evaluated, and how findings remain traceable and open to independent examination.
+
+The registry distinguishes established scientific terminology from project-defined STRATIFORM terminology.
+
+### 01\. Epistemology and knowledge foundations
+
+| Term                     | Definition                                                                            |
+| ------------------------ | ------------------------------------------------------------------------------------- |
+| Epistemology             | Philosophical study of knowledge, justification, and belief.                          |
+| Epistemic                | Relating to knowledge or its justification.                                           |
+| Epistemic agency         | Capacity to participate in the formation, evaluation, and communication of knowledge. |
+| Epistemic authority      | Recognized authority concerning knowledge within a defined context.                   |
+| Epistemic warrant        | Justification supporting acceptance of a claim.                                       |
+| Epistemic uncertainty    | Uncertainty concerning the status or justification of knowledge.                      |
+| Epistemic injustice      | Unfair disadvantage experienced in one's capacity as a knower.                        |
+| Epistemic responsibility | Responsibility for the quality, justification, and communication of knowledge claims. |
+| Epistemic transparency   | Visibility of the basis, limitations, and reasoning behind a knowledge claim.         |
+| Epistemic reliability    | Dependability of a process used to produce or evaluate knowledge.                     |
+| Ontology                 | Study of being, existence, and categories of entities.                                |
+| Axiology                 | Study of values and valuation.                                                        |
+| Noesis                   | Intellectual or cognitive apprehension; usage varies by philosophical tradition.      |
+| Cognition                | Processes involved in acquiring, processing, and using information.                   |
+| Metacognition            | Monitoring and evaluation of one's own cognitive processes.                           |
+| Fallibilism              | Position that knowledge claims may be mistaken or revised.                            |
+| Skepticism               | Critical examination of claims and their justification.                               |
+| Intersubjectivity        | Shared or mutually accessible understanding among individuals.                        |
+
+### 02\. Research design and methodology
+
+| Term                     | Definition                                                                                             |
+| ------------------------ | ------------------------------------------------------------------------------------------------------ |
+| Research methodology     | Systematic framework governing how research is designed and conducted.                                 |
+| Research method          | Specific procedure used to collect, analyze, or interpret information.                                 |
+| Research design          | Structural plan connecting research questions, data, methods, and conclusions.                         |
+| Research question        | Defined question that an investigation seeks to answer.                                                |
+| Research objective       | Specific purpose or intended result of a study.                                                        |
+| Research protocol        | Documented procedures governing a research investigation.                                              |
+| Research paradigm        | Foundational assumptions about knowledge, reality, and inquiry.                                        |
+| Operationalization       | Conversion of an abstract concept into an observable or measurable form.                               |
+| Conceptual framework     | Organized set of concepts and proposed relationships guiding an investigation.                         |
+| Theoretical framework    | Established theories used to explain or interpret a research problem.                                  |
+| Exploratory research     | Investigation intended to develop understanding of a poorly characterized subject.                     |
+| Descriptive research     | Research that characterizes phenomena, populations, or conditions.                                     |
+| Explanatory research     | Research examining why or how a phenomenon occurs.                                                     |
+| Comparative research     | Examination of similarities and differences between defined cases or groups.                           |
+| Experimental research    | Investigation involving controlled manipulation of one or more variables.                              |
+| Observational research   | Investigation in which researchers observe without assigning the exposure or intervention under study. |
+| Longitudinal research    | Investigation examining observations across multiple time points.                                      |
+| Cross-sectional research | Investigation examining a population or phenomenon at a particular time or defined period.             |
+| Mixed-methods research   | Integration of qualitative and quantitative methods within one investigation.                          |
+| Systematic review        | Structured synthesis of research using predefined methods.                                             |
+| Meta-analysis            | Statistical synthesis of results from multiple studies.                                                |
+
+### 03\. Scientific reasoning and inference
+
+| Term                     | Definition                                                                                                |
+| ------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Empiricism               | Approach emphasizing experience and observation as sources of knowledge.                                  |
+| Rationalism              | Approach emphasizing reason in the formation of knowledge.                                                |
+| Induction                | Reasoning from particular observations toward broader generalizations.                                    |
+| Deduction                | Reasoning from premises toward logically derived conclusions.                                             |
+| Abduction                | Inference toward a plausible explanation of observations.                                                 |
+| Hypothesis               | Testable proposed explanation or prediction.                                                              |
+| Null hypothesis          | Statistical hypothesis commonly representing no specified effect or relationship.                         |
+| Alternative hypothesis   | Hypothesis representing an effect or relationship contrary to the null hypothesis.                        |
+| Falsifiability           | Capacity for a claim to be tested in a way that could demonstrate it to be false.                         |
+| Refutability             | Capacity for a proposition to be challenged by counterevidence or argument.                               |
+| Scientific theory        | Well-substantiated explanatory framework supported by multiple lines of evidence.                         |
+| Scientific model         | Simplified representation used to describe, explain, or predict a system.                                 |
+| Causal inference         | Process of estimating causal relationships from evidence and assumptions.                                 |
+| Counterfactual reasoning | Examination of what would have happened under an alternative condition.                                   |
+| Bayesian inference       | Updating probability estimates in light of new evidence.                                                  |
+| Likelihood               | Probability of observed data under a specified model or hypothesis.                                       |
+| Parsimony                | Preference for explanations that avoid unnecessary assumptions, where explanatory adequacy is maintained. |
+| Triangulation            | Use of multiple methods, sources, investigators, or theoretical perspectives to examine a question.       |
+| Negative evidence        | Evidence whose absence or form weighs against a specified proposition.                                    |
+| Alternative explanation  | Competing account that could explain the observed evidence.                                               |
+
+### 04\. Evidence, provenance, and documentary integrity
+
+| Term                    | Definition                                                                                    |
+| ----------------------- | --------------------------------------------------------------------------------------------- |
+| Evidence                | Information relevant to evaluating a proposition or question.                                 |
+| Observation             | Recorded perception or detection of an event, condition, or phenomenon.                       |
+| Provenance              | Origin and history of an information object or record.                                        |
+| Attribution             | Assignment of a statement, action, or record to a source or actor.                            |
+| Authentication          | Examination of whether an item is genuine or originates from its represented source.          |
+| Verification            | Checking whether a claim, record, or result is supported by specified evidence or procedures. |
+| Validation              | Evaluation of whether a method, instrument, or result is fit for its intended purpose.        |
+| Corroboration           | Additional evidence supporting an existing account or proposition.                            |
+| Chain of custody        | Documented control and transfer history of evidence.                                          |
+| Documentary genealogy   | Reconstruction of the creation, revision, transmission, and relationship of documents.        |
+| Data lineage            | Traceable history of data movement and transformation.                                        |
+| Record integrity        | Preservation of a record's accuracy, completeness, and history.                               |
+| Evidentiary sufficiency | Adequacy of evidence for a specified decision or conclusion.                                  |
+| Evidentiary weight      | Relative strength or probative value of evidence in context.                                  |
+| Contradictory evidence  | Evidence inconsistent with another claim or evidentiary account.                              |
+| Missing data            | Expected or relevant information that is unavailable.                                         |
+| Data completeness       | Degree to which required information is present.                                              |
+| Auditability            | Capacity for a process or result to be independently examined.                                |
+| Traceability            | Ability to follow information, decisions, and transformations back to their sources.          |
+| Reconstructability      | Capacity to reproduce the history or derivation of a record, process, or conclusion.          |
+
+### 05\. Measurement, metrology, and quantitative analysis
+
+| Term                     | Definition                                                                                 |
+| ------------------------ | ------------------------------------------------------------------------------------------ |
+| Metrology                | Science of measurement.                                                                    |
+| Measurand                | Quantity intended to be measured.                                                          |
+| Measurement procedure    | Defined method used to obtain a measurement.                                               |
+| Calibration              | Establishing a relationship between measurement indications and reference standards.       |
+| Accuracy                 | Closeness of a measured value to a relevant reference value.                               |
+| Precision                | Closeness among repeated measurements.                                                     |
+| Resolution               | Smallest change in a quantity that a measurement system can distinguish.                   |
+| Measurement uncertainty  | Quantified doubt associated with a measurement result.                                     |
+| Repeatability            | Measurement consistency under specified conditions over a short period.                    |
+| Reproducibility          | Consistency under changed conditions, such as different laboratories or operators.         |
+| Reliability              | Consistency or dependability of a measurement or process.                                  |
+| Validity                 | Degree to which a method or inference supports its intended interpretation.                |
+| Sensitivity analysis     | Examination of how results change when assumptions or inputs change.                       |
+| Statistical significance | Assessment of observed data relative to a statistical null model and specified threshold.  |
+| Effect size              | Quantitative magnitude of an observed relationship or difference.                          |
+| Confidence interval      | Interval generated by a statistical procedure with specified long-run coverage properties. |
+| Standard deviation       | Measure of dispersion around a mean.                                                       |
+| Variance                 | Expected squared deviation from a mean or estimated mean.                                  |
+| Regression analysis      | Statistical modeling of relationships between an outcome and explanatory variables.        |
+| Multicollinearity        | Strong linear association among explanatory variables in a regression model.               |
+
+### 06\. Research validity, reliability, and reproducibility
+
+| Term                            | Definition                                                                                     |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Internal validity               | Degree to which a study supports its conclusions within its design and conditions.             |
+| External validity               | Degree to which findings can reasonably generalize beyond the study setting.                   |
+| Construct validity              | Degree to which a measure represents the intended theoretical construct.                       |
+| Content validity                | Degree to which an instrument adequately represents the relevant content domain.               |
+| Criterion validity              | Agreement between a measure and an appropriate external criterion.                             |
+| Face validity                   | Whether a measure appears appropriate for its intended purpose.                                |
+| Statistical conclusion validity | Adequacy of statistical reasoning supporting conclusions about relationships or effects.       |
+| Reliability testing             | Examination of measurement consistency.                                                        |
+| Replication                     | Repetition of an investigation to assess whether findings recur.                               |
+| Reproducible analysis           | Analysis that can be rerun using documented data, code, and procedures.                        |
+| Robustness                      | Stability of a result under reasonable alternative assumptions or analytical choices.          |
+| Sensitivity                     | Degree to which results respond to changes in specified conditions.                            |
+| Generalizability                | Applicability of findings to other populations, settings, or circumstances.                    |
+| Overfitting                     | Modeling a dataset too closely, reducing performance on new data.                              |
+| Publication bias                | Distortion in the available research literature due to selective publication.                  |
+| P-hacking                       | Analytical flexibility or selective testing used to obtain statistically significant results.  |
+| HARKing                         | Formulating hypotheses after results are known and presenting them as if specified beforehand. |
+| Preregistration                 | Publicly documenting research questions and methods before conducting specified analyses.      |
+| Open science                    | Practices that increase transparency, accessibility, and reproducibility of research.          |
+
+### 07\. Variables, relationships, and causal structure
+
+| Term                 | Definition                                                                                            |
+| -------------------- | ----------------------------------------------------------------------------------------------------- |
+| Variable             | Characteristic that can take different values.                                                        |
+| Independent variable | Variable treated as a predictor, exposure, or manipulated factor in a defined analysis.               |
+| Dependent variable   | Outcome variable being examined.                                                                      |
+| Covariate            | Additional variable included in an analytical model.                                                  |
+| Confounder           | Variable that can distort an estimated relationship between an exposure and outcome.                  |
+| Mediator             | Variable through which some or all of a causal effect may operate.                                    |
+| Moderator            | Variable that changes the strength or direction of a relationship.                                    |
+| Latent variable      | Variable not directly observed but inferred from indicators.                                          |
+| Proxy variable       | Observable variable used to approximate another characteristic.                                       |
+| Causal pathway       | Proposed sequence of mechanisms connecting a cause to an outcome.                                     |
+| Correlation          | Statistical association between variables.                                                            |
+| Causation            | Relationship in which a change in one factor produces a change in another under specified conditions. |
+| Reverse causality    | Situation in which the presumed outcome may influence the presumed cause.                             |
+| Selection bias       | Distortion arising from how observations or participants enter a study.                               |
+| Measurement bias     | Systematic distortion introduced by measurement procedures or instruments.                            |
+| Survivorship bias    | Distortion arising from examining only cases that remain observable or included.                      |
+| Collider bias        | Distortion arising from conditioning on a variable influenced by two other variables.                 |
+| Effect modification  | Variation in an effect across levels of another variable.                                             |
+
+### 08\. Qualitative research and interpretive methods
+
+| Term                 | Definition                                                                                                                    |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Qualitative research | Investigation of meaning, experience, context, and social processes using non-quantitative methods.                           |
+| Thematic analysis    | Identification and interpretation of patterns or themes within qualitative data.                                              |
+| Content analysis     | Systematic examination of communication or documentary content.                                                               |
+| Discourse analysis   | Examination of language use and its social, institutional, or contextual functions.                                           |
+| Grounded theory      | Methodology for developing theory through systematic analysis of collected data.                                              |
+| Phenomenology        | Study of lived experience and the structures of experience.                                                                   |
+| Ethnography          | Study of cultural and social practices through contextualized observation and engagement.                                     |
+| Hermeneutics         | Theory and practice of interpretation.                                                                                        |
+| Reflexivity          | Critical examination of the researcher's influence and assumptions.                                                           |
+| Positionality        | Researcher's social, institutional, and intellectual position in relation to the research.                                    |
+| Coding               | Assignment of analytical labels to segments of qualitative information.                                                       |
+| Intercoder agreement | Degree of agreement between individuals coding the same material.                                                             |
+| Saturation           | Point at which additional data no longer contribute meaningfully to a defined analytical category or theoretical development. |
+| Member checking      | Seeking participant feedback on interpretations or representations of their contributions.                                    |
+| Thick description    | Detailed contextual description supporting interpretation of social phenomena.                                                |
+
+### 09\. Information science and computational research
+
+| Term                          | Definition                                                                               |
+| ----------------------------- | ---------------------------------------------------------------------------------------- |
+| Information science           | Study of information organization, retrieval, representation, and use.                   |
+| Data science                  | Discipline applying computational, statistical, and analytical methods to data.          |
+| Computational research        | Research using computational methods, simulations, or models.                            |
+| Algorithm                     | Defined procedure for solving a problem or performing a computation.                     |
+| Algorithmic transparency      | Availability of information about an algorithm's design, operation, and limitations.     |
+| Model provenance              | Traceable history of a model's development, data, modifications, and deployment.         |
+| Dataset documentation         | Structured description of a dataset's contents, origin, limitations, and intended uses.  |
+| Data transformation           | Operation that changes data representation or structure.                                 |
+| Serialization                 | Conversion of structured information into a format suitable for storage or transmission. |
+| Semantic interoperability     | Ability of systems to exchange information while preserving meaning.                     |
+| Information entropy           | Measure of uncertainty or information content within a probability distribution.         |
+| Information asymmetry         | Unequal distribution of relevant information between parties.                            |
+| Computational reproducibility | Ability to reproduce computational results using documented data, code, and environment. |
+| Model drift                   | Change in model performance or behavior over time.                                       |
+| Dataset shift                 | Change in the statistical properties of data between development and deployment.         |
+| Provenance metadata           | Metadata describing origin, authorship, processing, and lineage.                         |
+
+### 10\. Research ethics and governance
+
+| Term                       | Definition                                                                                                  |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Research integrity         | Responsible conduct and trustworthy reporting of research.                                                  |
+| Research ethics            | Principles governing acceptable research conduct.                                                           |
+| Informed consent           | Voluntary agreement based on adequate information and understanding.                                        |
+| Confidentiality            | Protection against unauthorized disclosure of information.                                                  |
+| Privacy                    | Appropriate control over access to and use of personal information.                                         |
+| Human-subject protection   | Safeguards for individuals participating in research.                                                       |
+| Institutional Review Board | Committee reviewing covered human-subject research under applicable requirements.                           |
+| Conflict of interest       | Circumstance in which secondary interests may improperly influence judgment or responsibilities.            |
+| Research misconduct        | Fabrication, falsification, or plagiarism under applicable definitions.                                     |
+| Fabrication                | Making up data or results and recording or reporting them.                                                  |
+| Falsification              | Manipulating research materials, equipment, processes, data, or results inappropriately.                    |
+| Plagiarism                 | Appropriation of another person's ideas, processes, results, or words without appropriate attribution.      |
+| Data stewardship           | Responsible management and preservation of data.                                                            |
+| Research governance        | Structures and processes overseeing research conduct and accountability.                                    |
+| Responsible innovation     | Development and application of innovations with attention to foreseeable consequences and responsibilities. |
+| Research transparency      | Disclosure of relevant methods, assumptions, data limitations, and analytical decisions.                    |
+
+### 11\. Institutional and economic research epistemology
+
+| Term                          | Definition                                                                                                                        |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Institutional epistemology    | Study of how institutions produce, organize, authorize, and communicate knowledge.                                                |
+| Epistemic governance          | Structures governing the production, validation, classification, and distribution of knowledge.                                   |
+| Interpretive authority        | Authority to assign meaning or significance within a defined process.                                                             |
+| Administrative classification | Institutional assignment of information or events to defined categories.                                                          |
+| Institutional determination   | Formal conclusion reached by an institution exercising a defined authority.                                                       |
+| Procedural transparency       | Visibility and explainability of institutional processes.                                                                         |
+| Accountability                | Obligation to explain and answer for decisions, actions, and outcomes.                                                            |
+| Audit integrity               | Reliability and independence of examination and reporting processes.                                                              |
+| Regulatory capture            | Situation in which regulatory processes become unduly influenced by regulated interests.                                          |
+| Principal-agent problem       | Conflict arising when an agent's interests or actions diverge from those of a principal.                                          |
+| Fiduciary duty                | Legally recognized duty arising from a qualifying fiduciary relationship.                                                         |
+| Information monopoly          | Concentration of control over information or its distribution.                                                                    |
+| Market concentration          | Degree to which economic activity is concentrated among a limited number of participants.                                         |
+| Procurement concentration     | Concentration of procurement activity among a limited number of suppliers or entities.                                            |
+| Economic perpetuation         | Project-defined term for recurring economic processes that may sustain an existing arrangement.                                   |
+| Planned obsolescence          | Design or commercial strategy involving reduced product useful life or accelerated replacement; specific claims require evidence. |
+| Procedural saturation         | Project-defined term for excessive or repetitive procedures that may impair operational efficiency or access.                     |
+
+### 12\. Epistemic classification of research claims
+
+This proposed classification separates the status of a claim from its substantive truth.
+
+| Classification                   | Meaning                                                                  |
+| -------------------------------- | ------------------------------------------------------------------------ |
+| E-0 — Unexamined                 | No substantive examination has been completed.                           |
+| E-1 — Reported                   | A claim has been communicated by a source.                               |
+| E-2 — Observed                   | A relevant phenomenon or event has been observed and recorded.           |
+| E-3 — Documented                 | Supporting records or data are available.                                |
+| E-4 — Corroborated               | Additional evidence supports the claim.                                  |
+| E-5 — Analytically Evaluated     | Methods, assumptions, alternatives, and evidence have been examined.     |
+| E-6 — Methodologically Supported | The research design and analytical methods support the stated inference. |
+| E-7 — Scientifically Supported   | The conclusion has adequate scientific support within its stated scope.  |
+| E-8 — Institutionally Determined | An authorized institution has issued a formal determination.             |
+| E-9 — Unresolved                 | Available evidence does not support a defensible conclusion.             |
+
+These categories are not a universal scientific standard and are not necessarily sequential. An institutional determination does not automatically establish scientific validity.
+
+### 13\. STRATIFORM research terminology
+
+The following terms belong to the user's project architecture.
+
+| Term                            | Project-defined function                                                                                           |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Scout I — Epistemic             | Establishes source, origin, chronology, authorship, provenance, evidence, and uncertainty.                         |
+| Scion II — Scientific           | Examines methods, measurements, models, hypotheses, comparisons, and reproducibility.                              |
+| Secretary I\|I — Articulatory   | Establishes descriptive intelligibility, terminology correspondence, graphemic integrity, and documentary clarity. |
+| Epistemic Stratification        | Organizes knowledge claims by evidentiary and interpretive status.                                                 |
+| Articulacy Substrate            | Foundational structures supporting articulation.                                                                   |
+| Substrate Articulacy            | Capacity of an underlying system to articulate its own state and relationships.                                    |
+| Omniepistemic Equilibrium (OEE) | Project-defined preservation of distinct evidentiary and interpretive states without silent substitution.          |
+| Epistemic Articulacy            | Project-defined integrity of expressing and representing knowledge claims.                                         |
+| Continuity Stratification       | Organization of chronology, dependencies, revisions, and continuity.                                               |
+| Fault-Tolerant Superstratum     | Project-defined higher-level architecture intended to preserve continuity under operational failure.               |
+| Intelligibility Status          | Classification of whether information is descriptive, analytical, validatable, or operationally intelligible.      |
+| Force-Dependent Sequencing      | Project rule under which the selected force determines directional sequence and execution.                         |
+| Documentary Genealogy           | Reconstruction of document origins, transformations, relationships, and authorship.                                |
+
+### 14\. Critical research distinctions
+
+These distinctions should remain explicit throughout research and reporting:
+
+| Do not conflate                                       | Analytical distinction                                                                                            |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Information and knowledge                             | Information is available content; knowledge requires an appropriate basis for acceptance.                         |
+| Observation and interpretation                        | Observation records what was detected; interpretation assigns meaning.                                            |
+| Evidence and proof                                    | Evidence contributes to evaluation; proof depends on the applicable standard and context.                         |
+| Hypothesis and finding                                | A hypothesis is proposed; a finding is an assessed result.                                                        |
+| Measurement and metric                                | Measurement obtains a value; a metric defines or summarizes a quantity for evaluation.                            |
+| Correlation and causation                             | Association alone does not establish causal influence.                                                            |
+| Authentication and validation                         | Authentication examines genuineness; validation examines fitness or correctness for intended use.                 |
+| Accuracy and precision                                | Accuracy concerns closeness to a reference; precision concerns consistency.                                       |
+| Reproducibility and replicability                     | Reproducibility uses the same data and analytical procedures; replicability uses new data or a new investigation. |
+| Attribution and responsibility                        | Identifying a source does not automatically establish fault or legal responsibility.                              |
+| Institutional determination and scientific conclusion | Administrative authority and scientific validity are different forms of assessment.                               |
+| Intelligibility and validity                          | Understandable information is not necessarily accurate or valid.                                                  |
+
+### 15\. Integrated research operating architecture
+
+```mermaid
+
+flowchart TD
+    A["Research Question"] --> B["Scout I — Epistemic Examination"]
+    B --> C["Source, Provenance, Chronology, Evidence"]
+    C --> D["Scion II — Scientific Examination"]
+    D --> E["Methods, Measurement, Analysis, Validation"]
+    E --> F["Secretary I|I — Articulatory Examination"]
+    F --> G["Terminology, Graphemics, Documentation, Intelligibility"]
+    G --> H["Independent Review and Cross-Validation"]
+    H --> I["Research Finding and Confidence Statement"]
+    I --> J["Continuity, Correction, and Reassessment"]
+```
+
+The sequence is an available coordinated workflow, not a mandatory dependency. Scout, Scion, and Secretary may also operate independently when the task requires it.
+
+### 16\. Governing research declaration
+
+Epistemic research integrity requires:
+
+* Identifiable sources and traceable provenance.
+
+* Clear differentiation between observation and interpretation.
+
+* Appropriate research design and methodology.
+
+* Valid measurement and analytical procedures.
+
+* Explicit treatment of uncertainty and alternative explanations.
+
+* Reproducible or independently examinable reasoning.
+
+* Accurate terminology and documentary representation.
+
+* Transparent limitations and conflict disclosures.
+
+* Preservation of original records and subsequent corrections.
+
+* Conclusions proportionate to the evidence.
+
+STRATIFORM governing principle:
+
+* Scout: What is known, where did it originate, and how is it supported?
+
+* Scion: What can be tested, measured, compared, and scientifically established?
+
+* Secretary: Is the resulting knowledge accurately articulated, documented, and reconstructable?
+
+OBSERVATION ≠ INTERPRETATION ≠ ATTRIBUTION ≠ ADMINISTRATIVE FINDING ≠ SCIENTIFIC CONCLUSION.
+
+This registry can serve as the terminology foundation for the broader GROUNDZERO +1HP research architecture.
