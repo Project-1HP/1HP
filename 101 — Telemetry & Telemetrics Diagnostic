@@ -1,0 +1,586 @@
+### STRATIFORM — Telemetry & Telemetrics Diagnostic
+
+The distinction is foundational:
+
+* Telemetry is the measurement and transmission of information about a system's state or behavior.
+
+* Telemetrics concerns the methods, instruments, measurements, metrics, and analytical practices used to obtain and evaluate telemetry.
+
+Within GROUNDZERO +1HP, these should operate as separate but interoperable dimensions: telemetry establishes observable system activity; telemetrics establishes how that activity is measured, qualified, compared, and interpreted.
+
+# GROUNDZERO +1HP — STRATIFORM
+
+# TELEMETRY \& TELEMETRICS DIAGNOSTIC ARCHITECTURE
+
+**Research architecture:** STRATIFORM
+**Principles:** Evidence · Ethics · Epistemics (3E)
+**Operational divisions:** Scout I · Scion II · Secretary I|I
+**Diagnostic scope:** System observability, measurement integrity, signal provenance, temporal continuity, operational performance, and analytical traceability.
+
+---
+
+## 01 — MISSION AND DEFINITION
+
+The Telemetry \& Telemetrics Diagnostic establishes an independent examination framework for observing, recording, transmitting, measuring, and interpreting system activity.
+
+Its purpose is to determine:
+
+1. What activity is observable?
+2. Which system or component produced the observation?
+3. What information was transmitted?
+4. What instruments and measurement methods were used?
+5. Whether the observation retains its original provenance.
+6. Whether measurement conditions are sufficiently documented.
+7. Whether system behavior can be reconstructed over time.
+8. Whether analytical conclusions correspond to measured evidence.
+9. Whether operational disturbances can be detected and localized.
+10. Whether unresolved events remain visible after an operational cycle.
+
+**Foundational distinction:**
+
+TELEMETRY ≠ TELEMETRICS
+OBSERVATION ≠ MEASUREMENT
+MEASUREMENT ≠ INTERPRETATION
+SIGNAL ≠ EVENT
+EVENT ≠ CAUSE
+CORRELATION ≠ CAUSATION
+
+## 02 — TELEMETRY: OBSERVATIONAL DIMENSION
+
+Telemetry examines the acquisition and transmission of information describing a system's condition or activity.
+
+### TLM-01 — Source Identification
+
+Identify:
+
+- Originating system.
+- Component or subsystem.
+- Sensor or observation mechanism.
+- Device identifier.
+- Software or firmware version.
+- Collection interface.
+- Transmission pathway.
+- Receiving endpoint.
+- Responsible operator or service.
+- Collection authority and permissions.
+
+### TLM-02 — Signal Acquisition
+
+Examine:
+
+- Signal origin.
+- Acquisition method.
+- Sampling interval.
+- Observation frequency.
+- Timestamp generation.
+- Clock synchronization.
+- Measurement units.
+- Signal resolution.
+- Missing observations.
+- Collection interruptions.
+
+### TLM-03 — Transmission Integrity
+
+Determine:
+
+- Transmission origin and destination.
+- Communication protocol.
+- Transmission status.
+- Delivery confirmation.
+- Packet or message loss.
+- Duplication.
+- Latency.
+- Sequence integrity.
+- Encryption and authentication status, where applicable.
+- Rejected, delayed, or incomplete transmissions.
+
+A successful transmission does not independently establish that the originating measurement was accurate.
+
+### TLM-04 — Temporal Continuity
+
+Examine:
+
+- Initial observation.
+- Subsequent observations.
+- Event sequence.
+- Collection gaps.
+- System interruptions.
+- Recovery events.
+- Clock drift.
+- Timestamp discrepancies.
+- Reconstructed intervals.
+
+Preserve original timestamps and record any normalization or correction separately.
+
+### TLM-05 — System-State Observability
+
+Possible observable conditions:
+
+- Active.
+- Idle.
+- Standby.
+- Degraded.
+- Interrupted.
+- Unavailable.
+- Recovering.
+- Unknown.
+
+These are project diagnostic classifications, not universal telemetry standards.
+
+---
+
+## 03 — TELEMETRICS: MEASUREMENT DIMENSION
+
+Telemetrics examines the technical and analytical practices used to measure system behavior.
+
+### TMC-01 — Measurement Definition
+
+Every measurement requires an identifiable:
+
+- Measurand: quantity intended to be measured.
+- Measurement method.
+- Instrument or sensor.
+- Measurement unit.
+- Measurement range.
+- Resolution.
+- Sampling method.
+- Calibration status.
+- Measurement uncertainty.
+- Environmental or operating conditions.
+
+### TMC-02 — Instrument Integrity
+
+Examine:
+
+- Instrument identity.
+- Manufacturer and model, where relevant.
+- Serial or asset identifier.
+- Calibration certificate.
+- Calibration date.
+- Calibration traceability.
+- Maintenance history.
+- Sensor drift.
+- Known instrument limitations.
+- Instrument failure or replacement.
+
+### TMC-03 — Metrological Integrity
+
+Examine whether:
+
+- The measured quantity is clearly defined.
+- The measurement method is appropriate.
+- Units are consistent.
+- Calibration is documented.
+- Measurement uncertainty is considered.
+- Precision is distinguished from accuracy.
+- Repeatability is examined.
+- Reproducibility is examined.
+- Corrections are traceable.
+
+**Technical distinction:**
+
+Accuracy concerns closeness to the true or reference value. Precision concerns the agreement among repeated measurements. Neither can be inferred solely from the number of decimal places displayed.
+
+### TMC-04 — Metric Construction
+
+A metric is a defined quantitative representation used to assess a specified characteristic.
+
+Each metric should document:
+
+- Metric name.
+- Definition.
+- Intended interpretation.
+- Numerator and denominator, where applicable.
+- Units.
+- Aggregation method.
+- Observation window.
+- Inclusion and exclusion criteria.
+- Data source.
+- Limitations.
+
+Do not compare metrics that use materially different definitions without documenting the differences.
+
+### TMC-05 — Analytical Integrity
+
+Examine:
+
+- Data completeness.
+- Sampling bias.
+- Missingness.
+- Measurement error.
+- Confounding.
+- Outliers.
+- Aggregation effects.
+- Temporal alignment.
+- Model assumptions.
+- Reproducibility.
+- Alternative explanations.
+
+A metric is not a finding merely because it has been calculated.
+
+---
+
+## 04 — INTEGRATED TELEMETRY-TELEMETRICS INTERFACE
+
+The two dimensions interact through a traceable sequence:
+
+**SOURCE → ACQUISITION → SIGNAL → TRANSMISSION → RECEIPT → MEASUREMENT → VALIDATION → ANALYSIS → INTERPRETATION → OPERATIONAL RESPONSE**
+
+Each stage must remain independently inspectable.
+
+For example:
+
+- Telemetry may establish that a device reported a temperature value.
+- Telemetrics establishes the sensor's measurement range, calibration, uncertainty, and sampling method.
+- Scientific analysis evaluates whether the measured value supports a particular conclusion.
+- Operational oversight determines whether a response was authorized and appropriate.
+
+A failure at one stage must not silently invalidate or authenticate every other stage.
+
+---
+
+## 05 — STRATIFORM DIAGNOSTIC DIMENSIONS
+
+### S01 — Structural Observability
+
+Can the system's components, relationships, and operating boundaries be identified?
+
+### S02 — Signal Provenance
+
+Can each observation be traced to its originating source?
+
+### S03 — Temporal Integrity
+
+Can the event sequence be reconstructed without concealing gaps or timestamp changes?
+
+### S04 — Measurement Integrity
+
+Are instruments, methods, units, calibration, and uncertainty documented?
+
+### S05 — Communication Integrity
+
+Can transmission and reception conditions be independently examined?
+
+### S06 — Operational Continuity
+
+Can system interruptions, degradation, recovery, and unresolved disturbances be identified?
+
+### S07 — Analytical Integrity
+
+Are conclusions supported by suitable measurements and disclosed assumptions?
+
+### S08 — Interpretive Integrity
+
+Can raw observations be distinguished from derived metrics, interpretations, and administrative classifications?
+
+### S09 — Oversight Integrity
+
+Can responsible operators, authorization boundaries, and corrective actions be identified?
+
+### S10 — Recovery Integrity
+
+Can the original event and subsequent correction be reconstructed?
+
+---
+
+## 06 — TELEMETRY RECORD STRUCTURE
+
+### Observation record
+
+- Observation ID:
+- Originating system:
+- Component:
+- Sensor or collection source:
+- Collection interface:
+- Observation timestamp:
+- Receipt timestamp:
+- Original value:
+- Original unit:
+- Transmission status:
+- Sequence identifier:
+- Collection conditions:
+- Source provenance:
+- Missing or incomplete data:
+- Integrity limitations:
+
+### Measurement record
+
+- Measurement ID:
+- Measurand:
+- Instrument:
+- Method:
+- Unit:
+- Measurement range:
+- Resolution:
+- Calibration reference:
+- Calibration date:
+- Measurement uncertainty:
+- Environmental conditions:
+- Validation status:
+- Analyst:
+- Supporting documentation:
+
+### Event record
+
+- Event ID:
+- Start time:
+- End time:
+- Affected system:
+- Observed condition:
+- Relevant telemetry:
+- Relevant measurements:
+- Operational impact:
+- Potential causes:
+- Alternative explanations:
+- Corrective action:
+- Recovery status:
+- Outstanding uncertainty:
+
+---
+
+## 07 — OPERATIONAL DIAGNOSTIC STATES
+
+Project-defined states:
+
+| Code | State | Meaning |
+| --- | --- | --- |
+| TL-0 | Unobserved | No usable observation available |
+| TL-1 | Acquired | Observation collected |
+| TL-2 | Transmitted | Transmission attempted or completed |
+| TL-3 | Received | Information received by destination |
+| TL-4 | Validated | Defined validation checks completed |
+| TL-5 | Analyzed | Analytical examination performed |
+| TL-6 | Operational | Suitable for the specified operational purpose |
+| TL-U | Unknown | State cannot be established |
+| TL-G | Gap | Missing or interrupted observation |
+| TL-C | Conflict | Conflicting observations |
+| TL-R | Recovery | Recovery or reconstruction underway |
+
+A received signal is not necessarily validated. A validated measurement is not necessarily sufficient for a particular operational decision.
+
+---
+
+## 08 — DISTURBANCE AND FAILURE DIAGNOSTICS
+
+### Failure classifications
+
+**Acquisition**
+
+- Sensor unavailable.
+- Sampling interruption.
+- Incorrect configuration.
+- Collection failure.
+
+**Transmission**
+
+- Communication interruption.
+- Packet loss.
+- Message duplication.
+- Latency.
+- Authentication failure.
+
+**Measurement**
+
+- Calibration lapse.
+- Sensor drift.
+- Unit mismatch.
+- Measurement saturation.
+- Uncertainty inadequately characterized.
+
+**Analysis**
+
+- Incorrect aggregation.
+- Sampling bias.
+- Misclassification.
+- Unsupported inference.
+- Model instability.
+
+**Governance**
+
+- Unauthorized access.
+- Undocumented modification.
+- Missing approval.
+- Inadequate audit trail.
+- Unclear responsibility.
+
+A failure classification describes an observed or suspected condition. Root cause requires separate investigation.
+
+---
+
+## 09 — CONTINUITY AND AUDIT
+
+Preserve:
+
+1. Original observation.
+2. Original timestamp.
+3. Original measurement.
+4. Original unit.
+5. Source identity.
+6. Transmission history.
+7. Instrument and calibration records.
+8. Validation results.
+9. Analytical transformations.
+10. Corrections and annotations.
+11. Responsible authorship.
+12. Final operational disposition.
+
+Corrections must not silently overwrite source observations.
+
+The audit record should preserve both the original state and subsequent changes, including who made the change, when, why, and under what authority.
+
+---
+
+## 10 — THREE INDEPENDENT OPERATIONAL DIVISIONS
+
+### Scout I — Epistemic
+
+Examines:
+
+- Origin.
+- Source identity.
+- Provenance.
+- Chronology.
+- Collection history.
+- Transmission history.
+- Evidence completeness.
+- Attribution.
+- Uncertainty.
+
+### Scion II — Scientific
+
+Examines:
+
+- Measurement methodology.
+- Calibration.
+- Metrology.
+- Statistical analysis.
+- Signal characteristics.
+- Performance metrics.
+- Reproducibility.
+- Causal limitations.
+
+### Secretary I|I — Articulatory
+
+Examines:
+
+- Descriptive intelligibility.
+- Measurement terminology.
+- Unit correspondence.
+- Graphemic integrity.
+- Data serialization.
+- Documentation.
+- Interpretive clarity.
+- Audit reconstruction.
+
+The divisions may operate independently, in equilibrium, or through a specifically requested interface.
+
+---
+
+## 11 — APPLICATION DOMAINS
+
+### A. Institutional and Judiciary Telemetry
+
+Potential observations:
+
+- Filing and docket timestamps.
+- Notice and service events.
+- Order issuance.
+- Record-access events.
+- Administrative processing.
+- Procedural status changes.
+
+Limits: A docket timestamp does not establish the substantive correctness of a judicial decision.
+
+### B. Fiduciary and Financial Telemetry
+
+Potential observations:
+
+- Account balances.
+- Transaction timestamps.
+- Transfers.
+- Deposits and withdrawals.
+- Authorization events.
+- Statement generation.
+- Reconciliation records.
+
+Limits: A recorded financial transaction does not independently establish its legal authorization, purpose, or liability consequences.
+
+### C. Scientific Research Telemetry
+
+Potential observations:
+
+- Instrument readings.
+- Sampling events.
+- Experimental conditions.
+- Data acquisition.
+- Sensor performance.
+- Research-system activity.
+
+Limits: Telemetry does not independently establish scientific validity or reproducibility.
+
+### D. Health Research Telemetry
+
+Potential observations:
+
+- Research-device measurements.
+- Wearable sensor observations.
+- Environmental conditions.
+- Research-system events.
+- Participant measurement records.
+
+Limits: Research telemetry is not automatically a clinical diagnosis. Clinical interpretation requires appropriate clinical context, validation, and professional review.
+
+### E. Cybersecurity and Information Systems
+
+Potential observations:
+
+- Authentication events.
+- Access logs.
+- Network activity.
+- System changes.
+- Service availability.
+- Security alerts.
+- Data-transfer events.
+
+Limits: An access log may identify an account or device but does not necessarily identify the human actor or establish intent.
+
+---
+
+## 12 — FINAL GOVERNING RULE
+
+**TELEMETRY ESTABLISHES WHAT A SYSTEM REPORTED.**
+
+**TELEMETRICS ESTABLISHES HOW THAT REPORT WAS MEASURED AND EVALUATED.**
+
+**SCIENTIFIC ANALYSIS EXAMINES WHAT THE MEASUREMENTS SUPPORT.**
+
+**EPISTEMIC REVIEW ESTABLISHES WHAT CAN REASONABLY BE CLAIMED.**
+
+**ARTICULATORY INTEGRITY MAKES THE RESULT RECONSTRUCTABLE AND INTELLIGIBLE.**
+
+The governing distinction remains:
+
+OBSERVATION ≠ MEASUREMENT ≠ INTERPRETATION ≠ ATTRIBUTION ≠ DETERMINATION.
+
+Preserve the signal. Identify the source. Validate the measurement. Expose uncertainty. Reconstruct the sequence. Maintain continuity.
+
+**GROUNDZERO +1HP — STRATIFORM**
+
+**Evidence Builds Trust. Law Is To Be Made Clear.**
+
+### Technical terminology reference
+
+| Term                    | Established technical meaning                                                         |
+| ----------------------- | ------------------------------------------------------------------------------------- |
+| Telemetry               | Remote measurement and transmission of information                                    |
+| Telemetrics             | Measurement methods and metrics associated with telemetry; usage varies by discipline |
+| Metrology               | Science of measurement and its application                                            |
+| Measurand               | Quantity intended to be measured                                                      |
+| Calibration             | Establishing the relationship between instrument indications and reference values     |
+| Measurement uncertainty | Characterization of dispersion of values reasonably attributable to the measurand     |
+| Observability           | Ability to infer internal system states from available outputs                        |
+| Latency                 | Delay between an event and its corresponding observation or receipt                   |
+| Data provenance         | Traceable origin and history of data                                                  |
+| Signal integrity        | Preservation of signal properties during acquisition, processing, and transmission    |
+
+Recommended architectural distinction: Keep telemetry as the observational record, telemetrics as the measurement discipline, and metrology as the formal science of measurement. This prevents a project-defined metric from being mistaken for an established measurement standard.
