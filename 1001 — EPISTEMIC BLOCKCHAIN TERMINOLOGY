@@ -1,0 +1,180 @@
+### EPISTEMIC BLOCKCHAIN TERMINOLOGY
+
+Distributed Ledger Technology · Cryptography · Consensus · Data Provenance · Digital Governance · Economic Integrity · Cybersecurity · Scientific Verification
+
+### 01\. Terminological calibration
+
+Epistemic blockchain terminology concerns the concepts, methods, and technical mechanisms used to establish, preserve, verify, and communicate the provenance and integrity of information recorded or referenced through blockchain and distributed ledger systems.
+
+A blockchain can provide evidence that particular data was committed to a particular ledger state under specified protocol conditions. It does not, by itself, establish that the data was true, lawful, complete, independently verified, or ethically obtained.
+
+### Foundational distinction
+
+| Concept         | What it establishes                                                               |
+| --------------- | --------------------------------------------------------------------------------- |
+| Data integrity  | Whether recorded data has been altered relative to a reference state.             |
+| Data provenance | Where data originated and how it was transformed.                                 |
+| Authenticity    | Whether an object or claim can be attributed to an asserted source.               |
+| Validity        | Whether an object or operation satisfies defined criteria.                        |
+| Consensus       | Agreement among participating nodes under a protocol.                             |
+| Truth           | Whether a proposition accurately represents reality.                              |
+| Finality        | The protocol-defined point at which a transaction or state is treated as settled. |
+| Auditability    | Whether records and operations can be independently examined.                     |
+| Accountability  | Whether responsible actors and decisions can be identified and evaluated.         |
+
+Core principle: Blockchain consensus is not epistemic consensus. A network can agree on an inaccurate record.
+
+### 02\. Foundational blockchain terminology
+
+| Term                 | Technical meaning                                                                                               |
+| -------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Blockchain           | A distributed ledger structure in which blocks are cryptographically linked.                                    |
+| Distributed ledger   | A replicated record maintained across multiple network participants.                                            |
+| Decentralization     | Distribution of control, validation, or decision-making across participants.                                    |
+| Node                 | A participant operating software that communicates with a distributed network.                                  |
+| Validator            | A participant authorized by a protocol to validate or propose ledger state changes.                             |
+| Peer-to-peer network | A network in which participants communicate without requiring a single central intermediary for every exchange. |
+| Transaction          | A structured operation submitted to a ledger.                                                                   |
+| Block                | A data structure containing transactions or other ledger information and linkage metadata.                      |
+| Block header         | Metadata associated with a block, commonly including a previous-block hash and other protocol-specific fields.  |
+| Block height         | The position of a block in a blockchain sequence.                                                               |
+| Genesis block        | The initial block of a blockchain.                                                                              |
+| Ledger state         | The protocol-defined current representation of recorded balances, contracts, or other state.                    |
+| State transition     | A change from one valid ledger state to another.                                                                |
+| Fork                 | A divergence in blockchain history, protocol rules, or software implementation.                                 |
+| Reorganization       | Replacement of a previously preferred chain segment by another under the protocol's fork-choice rules.          |
+| Finality             | The degree or condition under which a transaction or state is considered irreversible under a protocol.         |
+
+### 03\. Cryptographic terminology
+
+| Term                        | Technical meaning                                                                                                |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Cryptography                | Methods for securing information and communications through mathematical techniques.                             |
+| Cryptographic hash function | A function that maps arbitrary input data to a fixed-length digest.                                              |
+| Hash digest                 | The output produced by a hash function.                                                                          |
+| Collision resistance        | Computational difficulty of finding two distinct inputs with the same hash output.                               |
+| Preimage resistance         | Computational difficulty of recovering an input from its hash output.                                            |
+| Second-preimage resistance  | Computational difficulty of finding a different input with the same digest as a given input.                     |
+| Public-key cryptography     | Cryptographic systems using mathematically related public and private keys.                                      |
+| Public key                  | A cryptographic key that can be distributed openly.                                                              |
+| Private key                 | A secret key used for operations such as signing or decryption.                                                  |
+| Digital signature           | A cryptographic mechanism used to authenticate a message or data object under a key.                             |
+| Signature verification      | Checking whether a signature corresponds to a message and public key under a specified scheme.                   |
+| Elliptic-curve cryptography | Cryptographic techniques based on elliptic-curve mathematics.                                                    |
+| Merkle tree                 | A hash-based tree structure that supports efficient verification of data inclusion.                              |
+| Merkle root                 | A root hash summarizing the contents of a Merkle tree.                                                           |
+| Zero-knowledge proof        | A cryptographic proof allowing verification of a statement without revealing all underlying information.         |
+| Commitment scheme           | A cryptographic mechanism for binding a party to a value while potentially concealing it until later disclosure. |
+| Threshold cryptography      | Cryptographic methods distributing authority across multiple key holders or participants.                        |
+| Multi-signature             | A mechanism requiring multiple signatures to authorize an operation.                                             |
+| Key rotation                | Replacement of cryptographic keys according to a defined lifecycle process.                                      |
+| Key revocation              | Withdrawal of trust or authorization associated with a key.                                                      |
+
+Epistemic relevance: Cryptographic verification can support integrity and attribution. It cannot independently verify the factual accuracy of the signed statement.
+
+### 04\. Consensus and distributed agreement
+
+| Term                            | Technical meaning                                                                                                                          |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Consensus mechanism             | Protocol for reaching agreement on accepted network state.                                                                                 |
+| Proof of Work (PoW)             | Consensus approach requiring computational work to propose or validate blocks.                                                             |
+| Proof of Stake (PoS)            | Consensus approach using economically bonded stake in validator selection and protocol security.                                           |
+| Byzantine Fault Tolerance (BFT) | Ability of a distributed system to maintain specified correctness properties despite a defined number of faulty or malicious participants. |
+| Byzantine fault                 | A failure in which a participant may behave arbitrarily or maliciously.                                                                    |
+| Quorum                          | Minimum set or weight of participants required for a specified decision.                                                                   |
+| Validator set                   | Participants eligible to perform protocol-defined validation duties.                                                                       |
+| Fork-choice rule                | Protocol rule for selecting the preferred chain or history.                                                                                |
+| Probabilistic finality          | Finality based on a decreasing probability of reversal as additional blocks are added.                                                     |
+| Deterministic finality          | Protocol-defined finality reached through specified agreement conditions.                                                                  |
+| Slashing                        | Protocol penalty that removes or reduces stake for defined validator misconduct.                                                           |
+| Double spending                 | Attempt to spend the same digital asset more than once.                                                                                    |
+| Sybil attack                    | Attack involving multiple fabricated identities to influence a system.                                                                     |
+| Censorship resistance           | Capacity to resist selective exclusion of valid transactions or participants.                                                              |
+| Liveness                        | Ability of a system to continue making progress.                                                                                           |
+| Safety                          | Guarantee that conflicting invalid outcomes do not both become accepted under the specified model.                                         |
+| Network partition               | Condition in which network participants cannot communicate across separated segments.                                                      |
+| Validator equivocation          | Conflicting protocol messages or votes issued by a validator where prohibited.                                                             |
+
+### Consensus diagnostic distinctions
+
+* Safety: Can the protocol prevent conflicting accepted states?
+
+* Liveness: Can the protocol continue processing?
+
+* Fault tolerance: What failures can it withstand?
+
+* Decentralization: How concentrated is effective control?
+
+* Finality: Under what conditions is a state treated as settled?
+
+* Economic security: What incentives and penalties support protocol behavior?
+
+These properties are related but not interchangeable.
+
+### 05\. Smart contracts and programmable execution
+
+| Term                  | Technical meaning                                                                                             |
+| --------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Smart contract        | Program deployed to a blockchain or distributed ledger and executed according to its platform's rules.        |
+| Contract bytecode     | Machine-readable instructions executed by a virtual machine.                                                  |
+| Virtual machine       | Execution environment that defines how contract instructions operate.                                         |
+| Contract state        | Persistent data maintained by a smart contract.                                                               |
+| Function call         | Invocation of a defined contract operation.                                                                   |
+| Event log             | Structured record emitted during contract execution.                                                          |
+| Gas                   | Metering unit or resource charge used by certain blockchain platforms to measure execution and storage costs. |
+| Gas limit             | Maximum execution resource allocation for a transaction.                                                      |
+| Reentrancy            | A condition in which external execution re-enters a contract before an earlier operation has completed.       |
+| Access control        | Restrictions determining which actors can perform particular operations.                                      |
+| Upgradeability        | Ability to modify or replace contract implementation under defined mechanisms.                                |
+| Proxy contract        | Contract architecture that delegates execution to another implementation.                                     |
+| Contract verification | Comparison of deployed contract bytecode with a claimed source-code build or other verification procedure.    |
+| Formal verification   | Mathematical examination of whether a system satisfies specified formal properties.                           |
+| Static analysis       | Examination of program code without executing it.                                                             |
+| Dynamic analysis      | Examination of program behavior during execution.                                                             |
+| Audit                 | Structured examination of code, architecture, configuration, or operational controls.                         |
+
+Important distinction: An audited smart contract is not necessarily secure. Audit scope, assumptions, implementation changes, dependencies, and operational controls all matter.
+
+### 06\. Tokenization and digital asset terminology
+
+| Term                     | Technical meaning                                                                                      |
+| ------------------------ | ------------------------------------------------------------------------------------------------------ |
+| Token                    | Digital representation of an asset, right, unit, or other protocol-defined object.                     |
+| Fungible token           | Token unit interchangeable with another unit of the same class under its governing rules.              |
+| Non-fungible token (NFT) | Distinct token with an individually identifiable token identity.                                       |
+| Tokenization             | Representation of an asset or interest through digital tokens.                                         |
+| Token standard           | Technical specification defining token behavior and interfaces.                                        |
+| Token contract           | Smart contract implementing token functionality.                                                       |
+| Minting                  | Creation or issuance of tokens.                                                                        |
+| Burning                  | Permanent removal of tokens from circulation under the token's rules.                                  |
+| Supply cap               | Maximum permitted token supply under specified conditions.                                             |
+| Circulating supply       | Tokens considered available in circulation under a stated methodology.                                 |
+| Vesting                  | Gradual release of tokens according to a schedule or conditions.                                       |
+| Lockup                   | Restriction on transfer or use for a defined period or condition.                                      |
+| Transfer restriction     | Rule limiting movement of a token between addresses or entities.                                       |
+| Governance token         | Token providing specified governance participation rights.                                             |
+| Utility token            | Token designed to provide access to a product, service, or platform function.                          |
+| Security token           | Token that may constitute a regulated security depending on its economic and legal characteristics.    |
+| Asset-backed token       | Token associated with an asserted underlying asset or claim.                                           |
+| Redemption               | Exchange of a token for an underlying asset, payment, or specified entitlement under applicable terms. |
+| Tokenomics               | Analysis of token supply, distribution, incentives, demand, and economic design.                       |
+
+A token's label does not determine its legal classification, economic value, ownership rights, or enforceability.
+
+### 07\. Blockchain epistemics and provenance
+
+This section connects distributed ledger mechanics with evidence management and knowledge integrity.
+
+| Term                           | Technical meaning or proposed application                                                                           |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
+| On-chain data                  | Data directly recorded in the blockchain's ledger state or transaction history.                                     |
+| Off-chain data                 | Data stored or processed outside the blockchain.                                                                    |
+| On-chain provenance            | Evidence of origin or transformation recorded directly on-chain.                                                    |
+| Off-chain provenance           | Origin and transformation records maintained outside the ledger.                                                    |
+| Provenance chain               | Linked records documenting an object's origin and history.                                                          |
+| Data anchoring                 | Recording a hash or reference on-chain to establish a commitment to external data.                                  |
+| Timestamping                   | Associating data or an event with a time value.                                                                     |
+| Trusted timestamp              | Timestamp supported by a defined authority or technical mechanism.                                                  |
+| Content addressing             | Identifying data by a representation derived from its content, commonly a cryptographic hash.                       |
+| Integrity proof                | Evidence supporting that data matches a specified reference or commitment.                                          |
+| Inclusion proof                | Evidence that an item is included in a committed data structur
