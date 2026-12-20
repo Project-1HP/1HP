@@ -1,0 +1,662 @@
+### GROUNDZERO +1HP — STRATIFORM
+
+### Conservatorship & Financial Relationship Accountability Architecture
+
+This architecture connects two independently examinable systems:
+
+* Conservatorship integrity — the protected person's legal status, court appointment, scope of authority, asset protection, reporting obligations, and judicial oversight.
+
+* Financial relationship integrity — bank accounts, investments, income, expenditures, transfers, contracts, financial advisers, custodians, and other parties handling or influencing financial resources.
+
+The central diagnostic question is:
+
+Does each financial action have a documented source of authority, a legitimate purpose, an identifiable beneficiary, an accurate accounting, and an appropriate review pathway?
+
+A conservatorship appointment does not automatically authorize every financial transaction. Likewise, access to an account does not independently establish authority to control the protected person's property.
+
+The framework will keep the protected person's interests, conservator's authority, financial institution's responsibilities, and third-party fiduciary duties separate.
+
+### 1\. Oklahoma and Arizona jurisdictional differentiation
+
+Because the preceding framework used Arizona law, but Oklahoma has a separate statutory structure, the registry should preserve both.
+
+| Diagnostic area                 | Oklahoma                                                           | Arizona                   |
+| ------------------------------- | ------------------------------------------------------------------ | ------------------------- |
+| Conservator authority           | 30 O.S. § 3-215                                                    | A.R.S. § 14-5424          |
+| Conservator's fiduciary conduct | Title 30, §§ 3-214–3-216 and applicable guardianship provisions    | A.R.S. § 14-5417          |
+| Inventory                       | 30 O.S. § 4-301, through applicable property-guardian requirements | A.R.S. § 14-5418          |
+| Accounting                      | 30 O.S. § 4-303 and § 3-216                                        | A.R.S. § 14-5419          |
+| Financial management            | Court authority and applicable Title 30 requirements               | A.R.S. §§ 14-5424–14-5425 |
+| Conservator liability           | Examine appointment, applicable fiduciary law, and court orders    | A.R.S. § 14-5429          |
+
+Oklahoma § 3-215 expressly connects conservator powers and duties to those of a guardian or limited guardian of property. The accounting and inventory provisions therefore need to be read together rather than treating the conservatorship provision in isolation. Official Oklahoma Statutes (Unannotated) +3
+
+### 2\. Financial relationship diagnostic
+
+The registry should distinguish five parties:
+
+* Protected person — owner or beneficial holder of the property.
+
+* Conservator — court-appointed person exercising the authority specified by the appointment and applicable law.
+
+* Financial institution — bank, credit union, brokerage, or custodian holding or processing assets.
+
+* Financial professional — adviser, investment adviser representative, accountant, or other service provider.
+
+* Additional authorized person — agent under power of attorney, joint account holder, trustee, or another person with independently established authority.
+
+A financial institution is not automatically a fiduciary merely because it holds an account. Its actual legal relationship, agreements, statutory duties, and conduct must be examined.
+
+### 3\. Complete operational notice and diagnostic form
+
+# GROUNDZERO +1HP — STRATIFORM
+# CONSERVATORSHIP & FINANCIAL RELATIONSHIP ACCOUNTABILITY NOTICE
+
+**Registry:** STR-CFR-001
+**Version:** 1.0
+**Jurisdiction:** Oklahoma / Arizona differentiation
+**Classification:** Conservatorship, financial administration, asset protection, and accountability review
+**Status:** Research and documentation notice; no liability determination implied.
+
+---
+
+## PART I — CONSERVATORSHIP IDENTIFICATION
+
+Protected person's legal name: ______________________
+
+Conservator's legal name: __________________________
+
+Appointing state: __________________________________
+
+County: __________________________________________
+
+Appointing court: __________________________________
+
+Case number: _____________________________________
+
+Appointment date: __________________________________
+
+Letters of conservatorship: __________________________
+
+Bond or security requirement: _______________________
+
+Current court orders: _______________________________
+
+Scope of appointment:
+
+- [ ] Full estate administration
+- [ ] Limited property administration
+- [ ] Restricted financial authority
+- [ ] Specific asset management
+- [ ] Other: __________________________
+
+Current status:
+
+- [ ] Active
+- [ ] Modified
+- [ ] Suspended
+- [ ] Transferred
+- [ ] Terminated
+- [ ] Disputed
+- [ ] Unknown
+
+## PART II — PROTECTED PERSON'S FINANCIAL POSITION
+
+### A. Asset identification
+
+| Asset category | Institution or location | Ownership status | Estimated value |
+|---|---|---|---|
+| Checking accounts | | | |
+| Savings accounts | | | |
+| Certificates of deposit | | | |
+| Brokerage accounts | | | |
+| Retirement accounts | | | |
+| Real property | | | |
+| Personal property | | | |
+| Trust interests | | | |
+| Insurance proceeds | | | |
+| Other assets | | | |
+
+### B. Income identification
+
+- Employment income.
+- Retirement income.
+- Social Security benefits.
+- Veterans benefits.
+- Pension income.
+- Investment income.
+- Trust distributions.
+- Rental income.
+- Other recurring income.
+
+Monthly or annual amount: __________________________
+
+Source documentation: _____________________________
+
+### C. Obligations
+
+- Housing.
+- Utilities.
+- Medical and care expenses.
+- Insurance.
+- Taxes.
+- Debt obligations.
+- Legal and administrative expenses.
+- Conservator compensation.
+- Other expenses.
+
+Identify recurring obligations and supporting documentation:
+
+________________________________________________
+
+## PART III — CONSERVATOR AUTHORITY DIAGNOSTIC
+
+Examine each financial action against the actual appointment and applicable court orders.
+
+| Authority question | Record |
+|---|---|
+| Who appointed the conservator? | |
+| What property is covered? | |
+| What powers were granted? | |
+| What powers were restricted? | |
+| Is court approval required? | |
+| Was approval obtained? | |
+| Was the transaction documented? | |
+| Was the protected person's interest considered? | |
+| Was the action reported to the court? | |
+
+Specific authority concern:
+
+________________________________________________
+
+Relevant court order or statutory provision:
+
+________________________________________________
+
+## PART IV — FINANCIAL ACCOUNT CONTROL
+
+For every account, identify:
+
+Financial institution: ______________________________
+
+Account type: ____________________________________
+
+Account ownership designation: ____________________
+
+Account title: ____________________________________
+
+Account holder: __________________________________
+
+Authorized signatories: ___________________________
+
+Conservator access: ______________________________
+
+Additional authorized persons: ____________________
+
+Beneficiary designations, if relevant: _______________
+
+Account opening date: ____________________________
+
+Restricted account order: [ ] Yes [ ] No [ ] Unknown
+
+### Account-control examination
+
+1. Is the account titled consistently with the court appointment?
+2. Is the protected person's property distinguishable from the conservator's personal property?
+3. Are withdrawals supported by records?
+4. Are deposits traceable to their sources?
+5. Are transfers supported by documented authority?
+6. Are account signatories authorized?
+7. Are beneficiary designations consistent with applicable law and court orders?
+8. Are account restrictions being observed?
+9. Are financial records available for the required accounting?
+10. Are unexplained discrepancies present?
+
+## PART V — TRANSACTION AND TRANSFER REGISTER
+
+| Field | Record |
+|---|---|
+| Transaction ID | |
+| Date | |
+| Amount | |
+| Originating account | |
+| Receiving account | |
+| Initiating person | |
+| Authorized capacity | |
+| Transaction purpose | |
+| Supporting documentation | |
+| Beneficiary | |
+| Court approval, if required | |
+| Reconciliation status | |
+
+Transaction classification:
+
+- [ ] Ordinary authorized expenditure
+- [ ] Protected-person support or care
+- [ ] Investment or reinvestment
+- [ ] Asset transfer
+- [ ] Account closure
+- [ ] Withdrawal
+- [ ] Gift or distribution
+- [ ] Compensation or fee
+- [ ] Related-party transaction
+- [ ] Unexplained transaction
+- [ ] Disputed transaction
+- [ ] Other
+
+## PART VI — FINANCIAL RELATIONSHIP IDENTIFICATION
+
+Identify each additional person or institution participating in the financial relationship.
+
+### Relationship A — Financial institution
+
+Institution: _____________________________________
+
+Account or product: ______________________________
+
+Contractual relationship: _________________________
+
+Authority to act: _________________________________
+
+Records maintained: ______________________________
+
+Applicable regulatory framework: __________________
+
+### Relationship B — Financial adviser or investment professional
+
+Individual: ______________________________________
+
+Firm: ___________________________________________
+
+Registration status: ______________________________
+
+Advisory agreement: ______________________________
+
+Compensation arrangement: ________________________
+
+Investment authority: _____________________________
+
+Custody relationship: ____________________________
+
+### Relationship C — Agent or power-of-attorney holder
+
+Individual: ______________________________________
+
+Instrument: _____________________________________
+
+Execution date: __________________________________
+
+Scope of authority: _______________________________
+
+Current validity: _________________________________
+
+Relationship to conservatorship: ___________________
+
+### Relationship D — Other financial participant
+
+Name: __________________________________________
+
+Role: ___________________________________________
+
+Authority source: _________________________________
+
+Financial interest: _______________________________
+
+## PART VII — ACCOUNTING AND FIDUCIARY INTEGRITY
+
+Examine the following:
+
+**FI-01 — Asset preservation**
+
+Were assets identified, secured, and appropriately maintained?
+
+**FI-02 — Segregation**
+
+Were protected-person assets distinguished from personal and third-party assets?
+
+**FI-03 — Authorization**
+
+Did each transaction fall within the applicable authority?
+
+**FI-04 — Beneficial purpose**
+
+Was the expenditure or transaction directed toward an authorized purpose?
+
+**FI-05 — Prudence**
+
+Were investment and management decisions supported by reasonable evaluation?
+
+**FI-06 — Conflict of interest**
+
+Were personal benefits, related-party transactions, and material conflicts identified?
+
+**FI-07 — Accounting**
+
+Were receipts, disbursements, balances, fees, and transfers accurately recorded?
+
+**FI-08 — Disclosure**
+
+Were legally required reports and disclosures provided?
+
+**FI-09 — Oversight**
+
+Were required court approvals, restrictions, and reporting obligations followed?
+
+**FI-10 — Recovery and correction**
+
+Were discrepancies investigated and appropriate corrective measures considered?
+
+## PART VIII — FINANCIAL DISCREPANCY REGISTER
+
+Discrepancy identifier: ___________________________
+
+Date identified: __________________________________
+
+Account or asset: __________________________________
+
+Amount: _________________________________________
+
+Description:
+
+________________________________________________
+
+Original record:
+
+________________________________________________
+
+Expected financial position:
+
+________________________________________________
+
+Observed financial position:
+
+________________________________________________
+
+Difference:
+
+________________________________________________
+
+Potential explanation:
+
+________________________________________________
+
+Evidence supporting explanation:
+
+________________________________________________
+
+Current classification:
+
+- [ ] Reconciled
+- [ ] Partially reconciled
+- [ ] Unexplained
+- [ ] Disputed
+- [ ] Under investigation
+- [ ] Referred for review
+
+A discrepancy is not automatically evidence of theft, fraud, exploitation, or fiduciary breach. The source, authorization, destination, and purpose must be examined.
+
+## PART IX — REQUEST FOR CONSERVATOR ACCOUNTING
+
+To: ____________________________________________
+
+Court / case number: ____________________________
+
+Protected person: ________________________________
+
+The requesting party seeks examination of the conservatorship's financial administration.
+
+Subject to applicable standing, disclosure rights, court orders, and statutory procedures, the following information is requested:
+
+1. Current inventory of protected-person assets.
+2. Applicable annual or periodic accountings.
+3. Receipts and disbursements.
+4. Financial institution statements.
+5. Investment records.
+6. Fees and compensation.
+7. Asset transfers and distributions.
+8. Documentation of restricted accounts.
+9. Court approvals for transactions requiring authorization.
+10. Reconciliation of identified discrepancies.
+
+Specific accounting period:
+
+From: __________________ To: __________________
+
+Specific records requested:
+
+________________________________________________
+
+## PART X — NOTICE TO FINANCIAL INSTITUTION
+
+To: ____________________________________________
+
+Institution: _____________________________________
+
+Account reference: _______________________________
+
+Protected person: ________________________________
+
+Conservator: ____________________________________
+
+This notice requests review of the identified account relationship and transactions.
+
+Please identify, subject to applicable privacy and disclosure law:
+
+1. The account's legal ownership and title.
+2. Authorized signatories and their documented authority.
+3. The authority documentation relied upon by the institution.
+4. Any restrictions or court orders recorded on the account.
+5. The procedure for handling conservatorship transactions.
+6. Relevant transaction history available to an authorized requester.
+7. Any documented account discrepancies.
+8. Available procedures for reporting suspected financial exploitation.
+9. The institution's designated complaint or supervisory review process.
+
+This request does not assume that the institution is a fiduciary or that it must disclose confidential records to an unauthorized requester.
+
+## PART XI — POTENTIAL LIABILITY AND RESPONSIBILITY
+
+Separate the following potential responsibility categories:
+
+**A. Conservator responsibility**
+
+- Exceeding appointment authority.
+- Failure to preserve or account for assets.
+- Improper administration.
+- Undocumented expenditures.
+- Conflicts of interest.
+- Failure to comply with court orders.
+
+**B. Financial institution responsibility**
+
+- Account-processing errors.
+- Failure to follow applicable account restrictions.
+- Improper execution of authorized or unauthorized instructions.
+- Recordkeeping deficiencies.
+- Failure to follow applicable reporting or protective procedures.
+
+**C. Financial professional responsibility**
+
+- Misrepresentation.
+- Undisclosed conflicts.
+- Unauthorized activity.
+- Improper fees.
+- Breach of applicable advisory or contractual obligations.
+
+**D. Agent responsibility**
+
+- Exceeding power-of-attorney authority.
+- Conflicts of interest.
+- Improper transfers.
+- Failure to maintain transaction records.
+- Conduct inconsistent with applicable agency duties.
+
+Responsibility must be evaluated separately for each party. Participation in the same transaction does not establish identical duties or shared liability.
+
+## PART XII — CORRECTIVE ACTION
+
+- [ ] Account reconciliation.
+- [ ] Updated asset inventory.
+- [ ] Corrected account title.
+- [ ] Verification of authorized signatories.
+- [ ] Court instruction or approval.
+- [ ] Independent accounting review.
+- [ ] Financial institution investigation.
+- [ ] Investment review.
+- [ ] Recovery of misdirected assets, where legally available.
+- [ ] Regulatory referral.
+- [ ] Judicial review.
+- [ ] Other: __________________________
+
+Requested action:
+
+________________________________________________
+
+Supporting documentation:
+
+________________________________________________
+
+## PART XIII — FINAL CLASSIFICATION
+
+Conservatorship authority:
+
+[ ] Verified
+[ ] Partially verified
+[ ] Disputed
+[ ] Unresolved
+
+Financial relationship:
+
+[ ] Verified
+[ ] Partially verified
+[ ] Disputed
+[ ] Unresolved
+
+Accounting:
+
+[ ] Reconciled
+[ ] Partially reconciled
+[ ] Discrepancy identified
+[ ] Not supplied
+
+Potential duty issue:
+
+[ ] Not identified
+[ ] Requires examination
+[ ] Supported by documentation
+[ ] Formally determined
+
+Potential financial consequence:
+
+[ ] None identified
+[ ] Alleged
+[ ] Documented
+[ ] Quantified
+[ ] Disputed
+
+Legal determination:
+
+[ ] None
+[ ] Pending
+[ ] Issued by competent authority
+
+## PART XIV — DECLARATION
+
+The information contained in this record is presented as a structured accountability examination.
+
+Direct observations, documentary evidence, attributed information, analytical conclusions, and unresolved allegations remain separately identified.
+
+This document does not create fiduciary authority, establish financial liability, replace court orders, or independently compel disclosure.
+
+Signature: ____________________________________
+
+Printed name: _________________________________
+
+Date: ________________________________________
+
+Attachments:
+
+1. __________________________________________
+2. __________________________________________
+3. __________________________________________
+4. __________________________________________
+
+---
+
+## STRATIFORM INTERNAL REVIEW
+
+**SCOUT I — EPISTEMIC**
+
+Establishes appointment records, financial-source provenance, account ownership, chronology, transaction origin, authorship, and evidentiary status.
+
+**SCION II — SCIENTIFIC**
+
+Performs financial reconciliation, transaction comparison, asset valuation, discrepancy analysis, and causal examination.
+
+**SECRETARY I|I — ARTICULATORY**
+
+Establishes descriptive clarity, financial terminology correspondence, documentary integrity, and accessible reporting.
+
+**GOVERNING RULE**
+
+PROTECT THE INTEREST → VERIFY THE APPOINTMENT → IDENTIFY THE AUTHORITY → TRACE THE ASSETS → RECONCILE THE TRANSACTIONS → EXAMINE THE DUTIES → PRESERVE THE EVIDENCE → ESTABLISH THE REMEDY.
+
+GROUNDZERO +1HP — STRATIFORM
+
+Evidence · Ethics · Epistemics.
+
+### 4\. Important Oklahoma financial-protection development
+
+There is a particularly relevant new Oklahoma law.
+
+Senate Bill 2067 — 2026 Oklahoma Session Laws, Chapter 212
+
+Effective November 1, 2026, this legislation amends Oklahoma's Financial Privacy Act and establishes procedures concerning suspected financial exploitation of protected adults.
+
+Among its provisions, the law addresses:
+
+* Internal reporting by financial institution employees.
+
+* Reporting suspected exploitation to appropriate agencies.
+
+* Disclosure of financial information for qualifying investigations.
+
+* Potential temporary holds on funds.
+
+* Trusted-contact notifications under specified conditions.
+
+* Record retention and access.
+
+* Good-faith immunity for qualifying institutional conduct.
+
+The bill was approved May 6, 2026. Its effective date has passed as of December 20, 2026. Official Oklahoma Session Laws +3
+
+This is important because financial institution accountability is not limited to the conservator's court accounting. There can also be an independent financial-institution reporting and protective process.
+
+For suspected exploitation, Oklahoma's 21 O.S. § 843.4 also addresses exploitation of elderly persons and disabled adults. Its requirements concern specified conduct and intent; a disputed transaction alone does not establish the offense. Penalties +1
+
+### 5\. Operational pathway
+
+```mermaid
+
+flowchart TD
+    A["Conservatorship appointment"] --> B["Verify court order and authority"]
+    B --> C["Identify protected-person assets"]
+    C --> D["Identify financial institutions and other participants"]
+    D --> E["Collect account and transaction records"]
+    E --> F["Reconcile inventory, income, expenses and transfers"]
+    F --> G{"Discrepancy identified?"}
+    G -->|No| H["Document reconciliation"]
+    G -->|Yes| I["Classify discrepancy and preserve evidence"]
+    I --> J["Identify responsible parties and separate duties"]
+    J --> K["Assess reporting and court-review pathways"]
+    K --> L["Correct, recover, refer or adjudicate as appropriate"]
+    H --> M["Continuity and periodic review"]
+    L --> M
+```
+
+### 6\. One clarification needed to apply this correctly
+
+Is the conservatorship actually established in Oklahoma, Arizona, or another state?
+
+That single fact determines which court's appointment and accounting requirements should anchor the next stage. If it is Oklahoma, the framework should be built around the Oklahoma district court's conservatorship record, with Arizona treated only as an additional jurisdiction if the assets, institutions, or transactions create a relevant connection.
