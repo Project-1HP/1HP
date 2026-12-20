@@ -1,0 +1,208 @@
+### GROUNDZERO +1HP — STRATIFORM
+
+### Epistemic Science Terminology
+
+Epistemic Science examines how knowledge claims are originated, represented, evaluated, justified, communicated, and revised. It draws on established disciplines—including epistemology, philosophy of science, information science, measurement science, logic, statistics, and scientific methodology.
+
+For STRATIFORM, the terminology should distinguish established scientific terminology from project-defined operational terminology.
+
+### 01 — Foundational epistemology
+
+| Term                | Technical meaning                                                                         |
+| ------------------- | ----------------------------------------------------------------------------------------- |
+| Epistemology        | Philosophical study of knowledge, justification, and belief.                              |
+| Epistemic           | Relating to knowledge, knowing, or justification.                                         |
+| Ontology            | Study or formal representation of entities and their relationships.                       |
+| Axiology            | Study of values and value judgments.                                                      |
+| Noesis              | Intellectual or cognitive apprehension.                                                   |
+| Cognition           | Processes involved in acquiring and using knowledge.                                      |
+| Metacognition       | Monitoring and regulation of one's cognitive processes.                                   |
+| Justification       | Reasons or evidence supporting a belief or claim.                                         |
+| Warrant             | Support that qualifies a belief or assertion as justified under a given account.          |
+| Fallibilism         | Recognition that knowledge claims may be mistaken or revised.                             |
+| Skepticism          | Critical examination of knowledge claims and their justification.                         |
+| Intersubjectivity   | Shared understanding or evaluation across different subjects.                             |
+| Epistemic agency    | Capacity to participate in knowledge formation and evaluation.                            |
+| Epistemic authority | Recognized authority concerning knowledge within a defined domain.                        |
+| Epistemic injustice | Unfairness affecting a person's credibility or ability to contribute to shared knowledge. |
+
+### 02 — Scientific reasoning and examination
+
+| Term               | Technical meaning                                                               |
+| ------------------ | ------------------------------------------------------------------------------- |
+| Empiricism         | Emphasis on experience and observation as sources of knowledge.                 |
+| Rationalism        | Emphasis on reason in the acquisition or justification of knowledge.            |
+| Induction          | Reasoning from particular observations toward broader generalizations.          |
+| Deduction          | Deriving conclusions from premises under logical rules.                         |
+| Abduction          | Reasoning toward a plausible explanatory hypothesis.                            |
+| Falsifiability     | Whether a claim can, in principle, be tested in a way that could show it false. |
+| Refutability       | Susceptibility of a proposition to counterevidence or logical rejection.        |
+| Hypothesis         | A proposition proposed for examination.                                         |
+| Theory             | A structured explanatory account supported by evidence.                         |
+| Model              | A simplified representation of a system or phenomenon.                          |
+| Operationalization | Defining how an abstract concept will be observed or measured.                  |
+| Replication        | Repeating a study or analysis to examine the stability of results.              |
+| Reproducibility    | Obtaining consistent computational results using the same data and methods.     |
+| Robustness         | Stability of a result under reasonable changes in assumptions or methods.       |
+| Triangulation      | Examining a question through multiple methods, sources, or perspectives.        |
+| Peer review        | Evaluation of scholarly work by other qualified researchers.                    |
+
+### 03 — Evidence and provenance
+
+| Term                    | Technical meaning                                                                       |
+| ----------------------- | --------------------------------------------------------------------------------------- |
+| Evidence                | Information that supports, challenges, or qualifies a proposition.                      |
+| Observation             | Recorded or perceived occurrence.                                                       |
+| Provenance              | Origin and history of an information object or record.                                  |
+| Attribution             | Assignment of an action, statement, or source to an identified actor.                   |
+| Corroboration           | Independent or additional support for an observation or claim.                          |
+| Verification            | Examination of whether specified requirements or claims are satisfied.                  |
+| Validation              | Evaluation of whether a method, result, or system is suitable for its intended purpose. |
+| Authentication          | Establishment of identity or genuineness under defined procedures.                      |
+| Chain of custody        | Documented control and transfer history of evidence.                                    |
+| Documentary integrity   | Preservation of a document's identity, content, and relevant history.                   |
+| Evidentiary sufficiency | Adequacy of evidence under a specified decision standard.                               |
+| Evidentiary weight      | Relative strength or importance of evidence in a particular assessment.                 |
+| Negative evidence       | Evidence arising from an expected observation not occurring.                            |
+| Missing data            | Data values or observations that are unavailable.                                       |
+| Contradictory evidence  | Evidence that conflicts with another observation or proposition.                        |
+| Uncertainty             | Incomplete knowledge concerning a result, measurement, or proposition.                  |
+
+### 04 — Measurement and analytical science
+
+| Term                     | Technical meaning                                                                      |
+| ------------------------ | -------------------------------------------------------------------------------------- |
+| Metrology                | Science of measurement and its application.                                            |
+| Measurand                | Quantity intended to be measured.                                                      |
+| Calibration              | Establishing relationships between instrument indications and reference values.        |
+| Accuracy                 | Closeness of agreement between a measured value and a reference or true value.         |
+| Precision                | Agreement among repeated measurements.                                                 |
+| Resolution               | Smallest change distinguishable by a measuring system.                                 |
+| Sensitivity              | Degree to which an instrument or method responds to changes in an input.               |
+| Specificity              | Ability to distinguish the intended target from other conditions or signals.           |
+| Measurement uncertainty  | Characterization of dispersion attributable to a measurement result.                   |
+| Repeatability            | Measurement agreement under specified repeated conditions.                             |
+| Reproducibility          | Measurement agreement under changed conditions, such as operators or laboratories.     |
+| Confounding              | Distortion of an association by another variable related to the variables under study. |
+| Statistical significance | Result evaluated against a specified statistical model and threshold.                  |
+| Effect size              | Magnitude of an observed or estimated relationship or effect.                          |
+| Sensitivity analysis     | Examination of how results change under altered assumptions or inputs.                 |
+
+### 05 — Information, language and representation
+
+| Term                    | Technical meaning                                                                 |
+| ----------------------- | --------------------------------------------------------------------------------- |
+| Semiotics               | Study of signs and signification.                                                 |
+| Semantics               | Study of meaning.                                                                 |
+| Pragmatics              | Study of meaning in context and use.                                              |
+| Linguistics             | Scientific study of language.                                                     |
+| Grapheme                | Smallest contrastive functional unit in a writing system.                         |
+| Graphemics              | Study of writing systems and their structures.                                    |
+| Phoneme                 | Contrastive sound unit in a language.                                             |
+| Morphology              | Study of word structure and meaningful components.                                |
+| Syntax                  | Rules governing the arrangement of linguistic units.                              |
+| Lexicon                 | Vocabulary or inventory of lexical items.                                         |
+| Terminology             | Specialized vocabulary within a subject area.                                     |
+| Taxonomy                | Structured classification of entities or concepts.                                |
+| Ontology engineering    | Formal modeling of concepts and relationships within a domain.                    |
+| Serialization           | Encoding structured information into a form suitable for storage or transmission. |
+| Semantic correspondence | Relationship between meanings across expressions or representations.              |
+| Information entropy     | Quantitative measure of uncertainty in an information source.                     |
+
+### 06 — Institutional and accountability epistemology
+
+| Term                          | Technical meaning                                                                             |
+| ----------------------------- | --------------------------------------------------------------------------------------------- |
+| Institutional epistemology    | Examination of how institutions produce, authorize, manage, and communicate knowledge.        |
+| Epistemic governance          | Governance of knowledge processes, authority, access, and accountability.                     |
+| Interpretive authority        | Recognized capacity to assign meaning or significance within a defined context.               |
+| Information asymmetry         | Unequal distribution of information among participants.                                       |
+| Procedural transparency       | Visibility of procedures, decisions, and relevant supporting records.                         |
+| Auditability                  | Ability to reconstruct and examine an activity or decision.                                   |
+| Traceability                  | Ability to follow an item through its origin, transformations, and disposition.               |
+| Accountability                | Obligation to explain and answer for actions within a defined responsibility.                 |
+| Institutional legitimacy      | Recognition that an institution's authority or conduct is justified under relevant standards. |
+| Administrative classification | Categorization assigned through an administrative process.                                    |
+| Documentary genealogy         | Traceable history of a document and its derivative versions.                                  |
+| Record retention              | Preservation of records under applicable requirements.                                        |
+| Corrective action             | Action intended to address an identified deficiency or nonconformity.                         |
+
+### 07 — Epistemic distinctions for STRATIFORM
+
+These distinctions should remain explicit throughout the architecture:
+
+| Distinction                    | Governing meaning                                                            |
+| ------------------------------ | ---------------------------------------------------------------------------- |
+| Knowledge ≠ Information        | Information does not automatically constitute justified knowledge.           |
+| Observation ≠ Interpretation   | An event's description is not its explanation.                               |
+| Evidence ≠ Proof               | Evidence supports evaluation; proof depends on a specified standard.         |
+| Measurement ≠ Metric           | A measurement produces a result; a metric defines a quantitative assessment. |
+| Correlation ≠ Causation        | Association alone does not establish causal influence.                       |
+| Authentication ≠ Validation    | Authentic origin does not guarantee correctness or suitability.              |
+| Accuracy ≠ Precision           | Closeness to reference differs from repeatability.                           |
+| Classification ≠ Determination | Assigning a category does not establish a formal finding.                    |
+| Attribution ≠ Responsibility   | Identifying an actor does not automatically establish liability.             |
+| Intelligibility ≠ Validity     | Understandable information is not necessarily correct.                       |
+
+### 08 — STRATIFORM project-defined terminology
+
+The following terms are project-defined operational concepts, not established scientific disciplines or universally recognized scientific standards.
+
+| Term                            | Project-defined function                                                                               |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Scout I — Epistemic             | Source, provenance, chronology, authorship, evidentiary position, and uncertainty.                     |
+| Scion II — Scientific           | Measurement, analysis, hypothesis examination, comparison, and reproducibility.                        |
+| Secretary I\|I — Articulatory   | Descriptive intelligibility, terminology correspondence, graphemic integrity, and documentary clarity. |
+| Omniepistemic Equilibrium (OEE) | Preservation of distinct evidentiary and interpretive states without silent overwrite.                 |
+| Epistemic Articulacy            | Capacity to express and distinguish knowledge claims, relationships, and limitations.                  |
+| Epistemic Stratification        | Organization of knowledge claims by evidentiary and interpretive status.                               |
+| Articulacy Substrate            | Foundational structures supporting articulation.                                                       |
+| Substrate Articulacy            | Capacity of an underlying system to articulate its own state and relationships.                        |
+| Intelligibility Status          | Project classification of descriptive or analytical readiness.                                         |
+| Force-Dependent Sequencing      | Project rule in which operational force determines directional sequence.                               |
+
+### 09 — Epistemic classification and evaluation
+
+A claim should be assigned a status that reflects its actual support:
+
+* Unexamined — no substantive assessment performed.
+
+* Descriptive — observation or statement recorded.
+
+* Documented — supporting record identified.
+
+* Corroborated — additional supporting evidence obtained.
+
+* Analytically evaluated — examined through an identified method.
+
+* Scientifically supported — supported within the limitations of the applicable scientific method.
+
+* Institutionally determined — formally decided by an identified institution within its authority.
+
+* Legally adjudicated — determined by an authorized court or tribunal within the scope of its decision.
+
+* Unresolved — evidence or interpretation remains insufficient or conflicting.
+
+These are project classifications. They are not interchangeable legal standards or a universal hierarchy of truth.
+
+### 10 — Governing epistemic declaration
+
+Scout establishes what is known and how it is sourced.
+
+Scion examines what can be tested, measured, or scientifically supported.
+
+Secretary establishes whether the examination is intelligible, accurately represented, and reconstructable.
+
+The three divisions may operate independently or in coordinated equilibrium.
+
+The governing principle remains:
+
+OBSERVATION ≠ INTERPRETATION ≠ ATTRIBUTION ≠ ADMINISTRATIVE FINDING ≠ SCIENTIFIC CONCLUSION ≠ LEGAL DETERMINATION.
+
+Preserve the source. Identify the claim. Examine the evidence. Test the method. Expose uncertainty. Maintain continuity.
+
+GROUNDZERO +1HP — STRATIFORM
+
+Evidence Builds Trust. Law Is To Be Made Clear.
+
+I can expand this into a complete Epistemic Science Terminology Registry with definitions, disciplinary origins, usage distinctions, and cross-references to Scout, Scion, and Secretary.
