@@ -1,0 +1,266 @@
+### EPISTEMIC LINGUISTICAL TERMINOLOGY
+
+Scientific Classification · Linguistic Structure · Semantic Integrity · Articulatory Precision
+
+Epistemic linguistics concerns the systematic examination of how knowledge is represented, expressed, interpreted, transmitted, classified, and validated through language.
+
+The following registry organizes established linguistic and epistemological terminology alongside analytical and implementation terminology.
+
+### 01\. Epistemic Foundations
+
+| Term                     | Technical meaning                                                       |
+| ------------------------ | ----------------------------------------------------------------------- |
+| Epistemology             | Philosophical study of knowledge and justification.                     |
+| Epistemic                | Relating to knowledge, evidence, or belief.                             |
+| Epistemic justification  | Grounds supporting a knowledge claim.                                   |
+| Epistemic validity       | Whether a claim satisfies specified knowledge criteria.                 |
+| Epistemic certainty      | Degree of confidence in a proposition.                                  |
+| Epistemic uncertainty    | Limits or incompleteness of available knowledge.                        |
+| Epistemic calibration    | Alignment between confidence and evidentiary support.                   |
+| Epistemic provenance     | Traceability of information to its sources.                             |
+| Epistemic coherence      | Consistency among related knowledge claims.                             |
+| Epistemic accountability | Responsibility for the formation and communication of knowledge claims. |
+
+### 02\. Linguistical Foundations
+
+| Term               | Technical meaning                                      |
+| ------------------ | ------------------------------------------------------ |
+| Linguistics        | Scientific study of human language.                    |
+| Phonetics          | Study of speech sounds and their physical properties.  |
+| Phonology          | Organization and functional patterns of speech sounds. |
+| Morphology         | Structure and formation of words.                      |
+| Syntax             | Rules governing the arrangement of linguistic units.   |
+| Semantics          | Study of linguistic meaning.                           |
+| Pragmatics         | Study of meaning in context and language use.          |
+| Lexicology         | Study of vocabulary and lexical relationships.         |
+| Etymology          | Historical origin and development of words.            |
+| Graphemics         | Study of writing systems and grapheme structures.      |
+| Orthography        | Conventional spelling and writing rules.               |
+| Discourse analysis | Examination of language beyond individual sentences.   |
+| Sociolinguistics   | Relationship between language and social structures.   |
+| Neurolinguistics   | Study of the neural mechanisms underlying language.    |
+| Psycholinguistics  | Study of the cognitive processes involved in language. |
+
+### 03\. Semantic and Interpretive Terminology
+
+| Term                    | Technical meaning                                            |
+| ----------------------- | ------------------------------------------------------------ |
+| Semiosis                | Process through which signs generate meaning.                |
+| Semiotics               | Study of signs and signification.                            |
+| Signifier               | Form or representation of a sign.                            |
+| Signified               | Concept associated with a signifier.                         |
+| Denotation              | Direct or conventional meaning.                              |
+| Connotation             | Associated or implied meaning.                               |
+| Polysemy                | Multiple related meanings of a word.                         |
+| Homonymy                | Identical linguistic forms with unrelated meanings.          |
+| Synonymy                | Relationship between expressions with similar meanings.      |
+| Antonymy                | Relationship between expressions with contrasting meanings.  |
+| Ambiguity               | Presence of multiple possible interpretations.               |
+| Disambiguation          | Resolution of competing interpretations.                     |
+| Referential integrity   | Consistency between an expression and its intended referent. |
+| Semantic correspondence | Alignment between expressions and their intended meanings.   |
+| Semantic drift          | Change in meaning over time or through usage.                |
+
+### 04\. Articulatory and Graphemic Terminology
+
+| Term                        | Technical meaning                                              |
+| --------------------------- | -------------------------------------------------------------- |
+| Articulation                | Production or structured expression of linguistic units.       |
+| Articulatory phonetics      | Study of how speech sounds are physically produced.            |
+| Grapheme                    | Smallest functional unit of a writing system.                  |
+| Graphemic integrity         | Consistency in written representation.                         |
+| Phoneme                     | Contrastive sound unit in a language.                          |
+| Allophone                   | Context-dependent realization of a phoneme.                    |
+| Morpheme                    | Smallest meaningful linguistic unit.                           |
+| Lexeme                      | Abstract vocabulary unit encompassing word forms.              |
+| Syllabification             | Organization of speech into syllables.                         |
+| Prosody                     | Rhythm, stress, intonation, and related speech features.       |
+| Transcription               | Representation of spoken or written language.                  |
+| Transliteration             | Conversion between writing systems.                            |
+| Orthographic normalization  | Standardization of written forms.                              |
+| Phonological correspondence | Relationship between sound patterns and linguistic structures. |
+
+### 05\. Cognitive and Neurolinguistic Terminology
+
+* Language acquisition
+
+* Language processing
+
+* Cognitive linguistics
+
+* Metalinguistic awareness
+
+* Metacognition
+
+* Lexical retrieval
+
+* Semantic memory
+
+* Working memory
+
+* Verbal fluency
+
+* Linguistic competence
+
+* Linguistic performance
+
+* Receptive language
+
+* Expressive language
+
+* Cognitive representation
+
+* Conceptual mapping
+
+* Discourse comprehension
+
+* Inferential processing
+
+* Pragmatic competence
+
+* Cognitive disambiguation
+
+* Neurolinguistic processing
+
+### 06\. Epistemic Linguistical Integrity
+
+This classification concerns the reliability of information as it moves through linguistic representation.
+
+| Classification             | Diagnostic purpose                                    |
+| -------------------------- | ----------------------------------------------------- |
+| Terminological precision   | Determines whether terminology is correctly applied.  |
+| Lexical consistency        | Identifies inconsistent vocabulary usage.             |
+| Semantic integrity         | Preserves intended meaning.                           |
+| Syntactic integrity        | Preserves grammatical relationships.                  |
+| Graphemic integrity        | Preserves written-symbol accuracy.                    |
+| Referential integrity      | Preserves the identity of referenced entities.        |
+| Contextual integrity       | Maintains relevant interpretive context.              |
+| Discourse continuity       | Maintains logical continuity across statements.       |
+| Evidentiary correspondence | Connects assertions to supporting evidence.           |
+| Interpretive transparency  | Makes interpretive decisions identifiable.            |
+| Translation fidelity       | Preserves meaning across languages.                   |
+| Provenance continuity      | Maintains source attribution through transformations. |
+
+### 07\. Linguistic Diagnostic and Operational Terminology
+
+Observation
+
+* Linguistic identification
+
+* Lexical examination
+
+* Morphological decomposition
+
+* Syntactic parsing
+
+* Semantic extraction
+
+* Phonological classification
+
+* Graphemic examination
+
+Analysis
+
+* Terminological differentiation
+
+* Semantic comparison
+
+* Contextual evaluation
+
+* Referential examination
+
+* Inferential analysis
+
+* Discourse reconstruction
+
+* Interpretive variance
+
+Validation
+
+* Grammatical validation
+
+* Semantic validation
+
+* Referential validation
+
+* Source verification
+
+* Terminological verification
+
+* Contextual reconciliation
+
+* Translation verification
+
+Implementation
+
+* Linguistic normalization
+
+* Terminology standardization
+
+* Semantic indexing
+
+* Knowledge representation
+
+* Lexical mapping
+
+* Ontological classification
+
+* Multilingual interoperability
+
+### 08\. Advanced Epistemic Linguistical Constructs
+
+| Construct                        | Analytical function                                                                          |
+| -------------------------------- | -------------------------------------------------------------------------------------------- |
+| Epistemic articulation           | Expression of knowledge claims with identifiable evidentiary grounds.                        |
+| Epistemic lexicography           | Organization of knowledge-related terminology.                                               |
+| Epistemic semantics              | Examination of how linguistic meaning relates to knowledge.                                  |
+| Epistemic pragmatics             | Examination of knowledge claims in communicative contexts.                                   |
+| Linguistic provenance            | Traceability of linguistic information and transformations.                                  |
+| Semantic stratification          | Classification of meaning across analytical layers.                                          |
+| Terminological stratification    | Organization of vocabulary by domain and function.                                           |
+| Articulatory correspondence      | Alignment between intended concepts and expressed language.                                  |
+| Bidirectional linguistic mapping | Forward and reverse correspondence between linguistic representations.                       |
+| Metalinguistic examination       | Analysis of language using language itself.                                                  |
+| Epistemic translation            | Transformation of knowledge representations while preserving their evidentiary distinctions. |
+| Linguistic interoperability      | Ability of different linguistic systems to exchange and interpret information.               |
+
+### 09\. Stratiform Epistemic Linguistical Architecture
+
+A proposed organizational arrangement for your research framework:
+
+| Layer | Designation              | Function                                                                   |
+| ----- | ------------------------ | -------------------------------------------------------------------------- |
+| HI    | Knowledge representation | Establishes the originating artifact and its terminology.                  |
+| ME    | Linguistic articulation  | Structures descriptive language, explanation, and semantic correspondence. |
+| LO    | Evidentiary conclusion   | Establishes traceability, validation, and documentary output.              |
+
+Three independent operational functions:
+
+* Scout — Epistemic: Identifies, observes, classifies, and examines knowledge claims.
+
+* Scion — Scientific: Evaluates evidence, methodology, relationships, and analytical validity.
+
+* Secretary — Articulatory: Establishes descriptive intelligibility, terminology correspondence, graphemic integrity, and documentary clarity.
+
+These functions may operate independently or collectively, depending on the requested analytical task.
+
+### 10\. Terminological Distinction: Established vs. Proposed
+
+For scientific accuracy, distinguish recognized academic terminology from original framework terminology.
+
+| Established terminology  | Proposed framework terminology             |
+| ------------------------ | ------------------------------------------ |
+| Epistemology             | Epistemic Stratification                   |
+| Semantics                | Epistemic Semantic Stratification          |
+| Neurolinguistics         | Epistemic Neurolinguistical Integrity      |
+| Discourse analysis       | Epistemic Discourse Diagnostics            |
+| Metalinguistics          | Epistemic Linguistical Articulacy          |
+| Knowledge representation | Stratiform Knowledge Representation        |
+| Linguistic normalization | Epistemic Terminological Calibration       |
+| Semantic analysis        | Bidirectional Epistemic Linguistic Mapping |
+
+Foundational principle:
+
+Language is the representational medium; linguistics is the scientific discipline; epistemology examines the grounds of knowledge; and epistemic linguistical integrity examines the reliability of knowledge as it is articulated, interpreted, transmitted, and documented.
+
+This distinction provides a foundation for scientific intelligibility without confusing proprietary framework classifications with established academic disciplines.
