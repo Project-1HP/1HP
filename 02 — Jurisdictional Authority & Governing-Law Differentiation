@@ -1,0 +1,674 @@
+This becomes the STRATIFORM Jurisdictional Authority & Governing-Law Differentiation Diagnostic.
+
+Its purpose is to determine which law governs which relationship, decision, asset, institution, and transaction before assigning fiduciary duties or evaluating liability.
+
+The central rule is:
+
+LOCATION ≠ JURISDICTION ≠ GOVERNING LAW ≠ REGULATORY AUTHORITY ≠ PLACE OF TRANSACTION.
+
+An Arizona address, for example, does not automatically make Arizona law controlling. A trust may select another state's law; a probate proceeding may be administered by a different state's court; a corporation may be incorporated elsewhere; and an investment adviser may be subject to federal and state regulatory requirements simultaneously.
+
+### 1\. Diagnostic architecture
+
+# GROUNDZERO +1HP — STRATIFORM
+# JURISDICTIONAL AUTHORITY & GOVERNING-LAW DIFFERENTIATION DIAGNOSTIC
+
+**Registry ID:** STR-JUR-001
+**Version:** 1.0
+**Jurisdictional scope:** United States — multistate and federal differentiation
+**Arizona reference framework:** Included
+**Operational principles:** Evidence · Ethics · Epistemics (3E)
+
+---
+
+## I. PURPOSE
+
+Determine the applicable jurisdiction, governing law, institutional authority, and regulatory framework for each fiduciary relationship and associated event.
+
+The diagnostic prevents an institution's location, an individual's residence, a document's execution location, or a transaction's location from being treated as independently conclusive of governing law.
+
+It examines seven jurisdictional dimensions:
+
+J01 — Trust Governing-Law Clause
+J02 — Probate Court and Estate Jurisdiction
+J03 — Conservatorship Order and Protective Jurisdiction
+J04 — Principal's Location and Power-of-Attorney Authority
+J05 — Corporate State of Incorporation
+J06 — Investment Adviser Registration and Regulatory Authority
+J07 — Transaction Location and Property Situs
+
+Each dimension receives an independent determination before the integrated jurisdictional position is established.
+
+---
+
+## II. J01 — TRUST GOVERNING-LAW CLAUSE
+
+### A. Identification
+
+Trust name: _______________________________
+
+Trust date: ________________________________
+
+Settlor: ___________________________________
+
+Original trustee: ____________________________
+
+Current trustee: ____________________________
+
+Trust instrument location: ___________________
+
+Trust execution jurisdiction: ________________
+
+Trustee residence: __________________________
+
+Trustee principal place of business: ___________
+
+Principal place of administration: ____________
+
+### B. Governing-law examination
+
+1. Does the trust instrument contain an express governing-law clause?
+2. Which jurisdiction is expressly designated?
+3. Does the clause address interpretation, validity, administration, or all three?
+4. Does the designated jurisdiction have a sufficient connection to the trust?
+5. Where is the trust principally administered?
+6. Where does the trustee reside or conduct business?
+7. Where are trust assets held?
+8. Has the principal place of administration changed?
+9. Was any change made in accordance with the trust instrument and applicable law?
+10. Are there mandatory legal rules that cannot be displaced by the governing-law clause?
+
+### C. Arizona statutory anchors
+
+A.R.S. § 14-10105 — Default and mandatory rules.
+
+A.R.S. § 14-10107 — Governing law.
+
+A.R.S. § 14-10108 — Principal place of administration.
+
+A.R.S. § 14-10818 — Jurisdiction over trustee and beneficiary.
+
+### D. Differentiating determination
+
+Record separately:
+
+- Law governing trust interpretation.
+- Law governing trust validity.
+- Law governing trust administration.
+- Court jurisdiction over the trust.
+- Mandatory law applicable to particular assets or transactions.
+
+**Important:** A choice-of-law clause does not automatically resolve every jurisdictional question. Under Arizona § 14-10107, the designated law governs the meaning and effect of trust terms, while the statute also provides rules addressing validity and administration when there is no controlling designation.
+
+---
+
+## III. J02 — PROBATE COURT AND ESTATE JURISDICTION
+
+### A. Identification
+
+Decedent: __________________________________
+
+Date of death: ______________________________
+
+Domicile at death: ___________________________
+
+Probate state: _______________________________
+
+Probate county: ______________________________
+
+Court name: __________________________________
+
+Case number: _________________________________
+
+Personal representative: ______________________
+
+Appointment date: ____________________________
+
+Letters issued: _______________________________
+
+### B. Estate jurisdiction examination
+
+1. Where was the decedent domiciled at death?
+2. Where was the probate proceeding first commenced?
+3. Is there an existing appointment or testacy proceeding in another state?
+4. Where are the estate's real-property assets located?
+5. Where are financial accounts, securities, and other personal assets held?
+6. Is ancillary administration required or pending?
+7. Which court issued the appointment?
+8. Which court has authority to supervise the personal representative?
+9. Have any orders restricted the personal representative's authority?
+10. Are proceedings pending in another jurisdiction?
+
+### C. Arizona statutory anchors
+
+A.R.S. § 14-1301 — Territorial application.
+
+A.R.S. § 14-1302 — Subject-matter jurisdiction.
+
+A.R.S. § 14-1303 — Venue and transfer.
+
+A.R.S. § 14-3105 — Proceedings affecting estate administration.
+
+A.R.S. § 14-3201 — Venue for estate proceedings.
+
+### D. Differentiating determination
+
+Identify:
+
+- Decedent's domicile.
+- Original probate jurisdiction.
+- Supervising court.
+- Venue.
+- Location of estate property.
+- Ancillary administration requirements.
+- Applicable law for estate administration.
+- Authority of the personal representative.
+
+Do not equate the location of an estate asset with exclusive authority over the entire estate.
+
+---
+
+## IV. J03 — CONSERVATORSHIP ORDER AND PROTECTIVE JURISDICTION
+
+### A. Identification
+
+Protected person: ____________________________
+
+Residence: __________________________________
+
+Conservator: _________________________________
+
+Appointing state: ____________________________
+
+Appointing court: ____________________________
+
+Case number: _________________________________
+
+Appointment date: ____________________________
+
+Letters of conservatorship: ____________________
+
+Court-imposed restrictions: ___________________
+
+### B. Protective jurisdiction examination
+
+1. Which court appointed the conservator?
+2. Where was the protected person located when proceedings commenced?
+3. Where does the protected person currently reside?
+4. Has the person relocated?
+5. Has the original protective proceeding been transferred?
+6. Has another state registered the protective order?
+7. Which assets are subject to the order?
+8. Are assets located outside the appointing state?
+9. Does the conservator have authority to act in the other jurisdiction?
+10. Are additional local proceedings or court approvals required?
+
+### C. Arizona statutory anchors
+
+A.R.S. § 14-12301 — Transfer of guardianship or conservatorship to another state.
+
+A.R.S. § 14-12403 — Effect of registration of an out-of-state order.
+
+A.R.S. § 14-5431 — Payment of debt and delivery of property to a foreign conservator without local proceedings.
+
+### D. Differentiating determination
+
+Record:
+
+- Original appointment jurisdiction.
+- Current supervising court.
+- Protected person's present location.
+- Order registration status.
+- Transfer status.
+- Property jurisdiction.
+- Scope of recognized authority.
+- Any local restrictions.
+
+The original appointment and any subsequent transfer or registration must be examined separately.
+
+---
+
+## V. J04 — PRINCIPAL'S LOCATION AND POWER-OF-ATTORNEY AUTHORITY
+
+### A. Identification
+
+Principal: __________________________________
+
+Agent / attorney-in-fact: ______________________
+
+Principal's domicile: _________________________
+
+Principal's residence when executed: ___________
+
+Principal's current residence: _________________
+
+Execution date: ______________________________
+
+Execution state: ______________________________
+
+Notarization jurisdiction: ____________________
+
+Witness jurisdiction: _________________________
+
+Governing-law clause: _________________________
+
+### B. Authority examination
+
+1. Where was the instrument executed?
+2. Was execution valid under the applicable law?
+3. Does the instrument designate governing law?
+4. What powers were granted?
+5. When did the powers become effective?
+6. Is the authority durable?
+7. Is the instrument subject to conditions or limitations?
+8. Has the principal revoked the instrument?
+9. Has the principal died?
+10. Has a court appointed a guardian or conservator?
+11. Has the agent acted outside the instrument's scope?
+12. Where were the disputed transactions performed?
+
+### C. Arizona statutory anchor
+
+A.R.S. § 14-5501(C) recognizes a power of attorney executed in another United States jurisdiction when it was validly executed in the jurisdiction where created.
+
+This validity provision should not be confused with a universal rule that Arizona law governs the interpretation of every out-of-state instrument.
+
+### D. Differentiating determination
+
+Separate:
+
+- Validity of execution.
+- Meaning and interpretation.
+- Scope of authority.
+- Effective date.
+- Termination.
+- Applicable agency duties.
+- Court supervision.
+- Third-party acceptance requirements.
+- Law applicable to each disputed transaction.
+
+---
+
+## VI. J05 — CORPORATE STATE OF INCORPORATION
+
+### A. Identification
+
+Corporate legal name: ________________________
+
+Entity type: __________________________________
+
+State of incorporation: _______________________
+
+Date of incorporation: ________________________
+
+Principal executive office: ____________________
+
+Foreign qualification states: __________________
+
+Director or officer: ___________________________
+
+Board or committee: ___________________________
+
+Corporate governing documents: _________________
+
+### B. Corporate jurisdiction examination
+
+1. Where was the corporation legally incorporated?
+2. Is it a domestic or foreign corporation in the state under examination?
+3. Where is its principal executive office?
+4. Where does it conduct business?
+5. Which state's corporate statute governs internal corporate affairs?
+6. Which state's securities and employment laws may separately apply?
+7. Where did the challenged board decision occur?
+8. Where did the corporation suffer the alleged injury?
+9. Are federal regulatory requirements implicated?
+10. Does a contract contain a separate governing-law or forum-selection clause?
+
+### C. Arizona statutory anchors
+
+A.R.S. § 10-3801 — Board authority.
+
+A.R.S. § 10-3830 — General standards for directors.
+
+A.R.S. Title 10 — Arizona Business Corporation Act.
+
+### D. Differentiating determination
+
+Distinguish:
+
+- State of incorporation.
+- Principal place of business.
+- Foreign qualification.
+- Internal corporate affairs.
+- Contractual obligations.
+- Securities regulation.
+- Employment and other external regulatory obligations.
+- Litigation forum and jurisdiction.
+
+The internal-affairs doctrine generally points to the incorporation state's law for internal corporate relationships, subject to applicable conflicts principles and exceptions. It does not mean that every external transaction is governed by that state.
+
+---
+
+## VII. J06 — INVESTMENT ADVISER REGISTRATION AND REGULATORY AUTHORITY
+
+### A. Identification
+
+Adviser legal name: ___________________________
+
+Adviser business address: ______________________
+
+Principal office and place of business: ___________
+
+SEC registration status: _______________________
+
+SEC file number: ______________________________
+
+State registration status: ______________________
+
+Investment adviser representative: ______________
+
+Client residence: _____________________________
+
+Client account location: _______________________
+
+Custodian: ____________________________________
+
+Regulatory assets under management: ____________
+
+### B. Regulatory examination
+
+1. Is the person or entity acting as an investment adviser?
+2. Is the adviser registered with the SEC?
+3. Is the adviser registered with a state regulator?
+4. Does a registration exemption apply?
+5. Where is the principal office and place of business?
+6. In which states does the adviser have clients?
+7. What is the regulatory assets-under-management calculation?
+8. Is the adviser subject to state examination?
+9. Are investment adviser representatives separately registered?
+10. Which regulator has primary examination and enforcement responsibility?
+11. Are federal antifraud and fiduciary requirements applicable?
+12. Are state-specific obligations also applicable?
+
+### C. Federal statutory anchors
+
+Investment Advisers Act of 1940:
+
+15 U.S.C. § 80b-3 — Registration of investment advisers.
+
+15 U.S.C. § 80b-3a — State and federal responsibilities.
+
+15 U.S.C. § 80b-6 — Prohibited transactions.
+
+SEC Commission Interpretation, Release IA-5248 (2019) — Investment adviser fiduciary duty.
+
+### D. Arizona regulatory anchors
+
+Arizona Revised Statutes, Title 44, Chapter 13 — Securities regulation.
+
+Arizona Corporation Commission, Securities Division — State securities regulatory authority.
+
+### E. Differentiating determination
+
+Record:
+
+- Federal registration.
+- State registration.
+- Registration exemptions.
+- Principal office.
+- Client locations.
+- Adviser representative registration.
+- Custody status.
+- Applicable fiduciary standard.
+- Regulatory complaint authority.
+- Relevant transaction jurisdiction.
+
+Registration status and fiduciary duty are related but separate questions. Registration does not independently establish that every transaction was proper.
+
+---
+
+## VIII. J07 — TRANSACTION LOCATION AND PROPERTY SITUS
+
+### A. Transaction identification
+
+Transaction identifier: _________________________
+
+Date: ________________________________________
+
+Asset or instrument: ___________________________
+
+Transaction type: _____________________________
+
+Originating institution: _______________________
+
+Receiving institution: _________________________
+
+Account location: _____________________________
+
+Execution location: ____________________________
+
+Property location: _____________________________
+
+Contract governing law: ________________________
+
+Contract forum-selection clause: ________________
+
+### B. Transaction jurisdiction examination
+
+1. Where was the transaction authorized?
+2. Where was it executed?
+3. Where was it recorded or settled?
+4. Where was the relevant property located?
+5. Where were the parties domiciled or principally located?
+6. Which law governs the contract?
+7. Does federal regulation apply?
+8. Does the transaction involve interstate commerce?
+9. Does a specialized securities, banking, real-property, or probate rule apply?
+10. Is the transaction connected to more than one jurisdiction?
+11. Which court has personal and subject-matter jurisdiction?
+12. Are there applicable choice-of-law or forum-selection provisions?
+
+### C. Property differentiation
+
+**Real property:** Examine the law of the property's location, title, recording, and applicable local requirements.
+
+**Personal property:** Examine the relevant choice-of-law rules, ownership records, custody, and transaction characteristics.
+
+**Securities and financial accounts:** Distinguish the account relationship, intermediary jurisdiction, security entitlement, transaction execution, and applicable federal or state securities requirements.
+
+**Contractual transactions:** Examine governing-law and forum-selection clauses separately.
+
+### D. Differentiating determination
+
+The transaction location is one jurisdictional connection. It does not independently establish the governing law for every fiduciary duty, contractual issue, or property right.
+
+---
+
+## IX. CROSS-DIMENSIONAL JURISDICTIONAL MATRIX
+
+| Dimension | Primary jurisdictional question | Evidence |
+|---|---|---|
+| J01 Trust | What law governs the trust terms and administration? | Trust instrument, amendments, administration records |
+| J02 Probate | Which court supervises estate administration? | Domicile evidence, court docket, letters |
+| J03 Conservatorship | Which order controls and where is it recognized? | Appointment, letters, registration, transfer orders |
+| J04 Power of attorney | Which law validates and interprets the agent's authority? | Instrument, execution records, revocation |
+| J05 Corporation | Which state's corporate law governs internal affairs? | Charter, incorporation certificate, bylaws |
+| J06 Adviser | Which federal or state regulator governs registration and conduct? | SEC/IARD records, state registration, advisory agreement |
+| J07 Transaction | Which laws govern the asset, transaction, contract, and forum? | Transaction records, property title, contracts |
+
+---
+
+## X. CONFLICT AND OVERLAP DIAGNOSTIC
+
+When multiple jurisdictions appear relevant, record each independently.
+
+**Jurisdiction A:** ______________________________
+
+Basis of connection: ____________________________
+
+Relevant law: __________________________________
+
+**Jurisdiction B:** ______________________________
+
+Basis of connection: ____________________________
+
+Relevant law: __________________________________
+
+**Jurisdiction C:** ______________________________
+
+Basis of connection: ____________________________
+
+Relevant law: __________________________________
+
+### Conflict examination
+
+- [ ] Express governing-law clause.
+- [ ] Mandatory statutory rule.
+- [ ] Court order.
+- [ ] State-of-incorporation rule.
+- [ ] Principal domicile.
+- [ ] Property situs.
+- [ ] Regulatory registration.
+- [ ] Contractual forum selection.
+- [ ] Federal preemption or exclusive federal authority.
+- [ ] Concurrent jurisdiction.
+- [ ] Tribal jurisdiction.
+- [ ] Unresolved choice-of-law question.
+
+**Conflict analysis:**
+
+________________________________________________
+
+________________________________________________
+
+**Controlling authority, if established:**
+
+________________________________________________
+
+**Reason for selection:**
+
+________________________________________________
+
+**Alternative jurisdictional position:**
+
+________________________________________________
+
+Do not resolve a conflict by selecting the state with the most convenient address. Identify the applicable choice-of-law rule and its factual connections.
+
+---
+
+## XI. JURISDICTIONAL STATUS CLASSIFICATION
+
+J-0 — Jurisdiction not identified.
+
+J-1 — Potential jurisdiction identified.
+
+J-2 — Relevant jurisdictional connection documented.
+
+J-3 — Applicable governing-law provision located.
+
+J-4 — Governing-law analysis completed, subject to legal verification.
+
+J-5 — Conflicting or concurrent jurisdiction requires determination.
+
+J-6 — Competent court or regulatory authority has issued a determination.
+
+JU — Unresolved.
+
+These are STRATIFORM project classifications, not legal standards or court determinations.
+
+---
+
+## XII. REQUIRED DIAGNOSTIC OUTPUT
+
+Each completed examination must produce:
+
+1. Capacity identification.
+2. Legal relationship.
+3. Governing-law source.
+4. Jurisdictional connection.
+5. Court or regulatory authority.
+6. Applicable statutory provisions.
+7. Mandatory legal constraints.
+8. Relevant instrument or order.
+9. Evidence of the connection.
+10. Conflict-of-law analysis.
+11. Remaining uncertainty.
+12. Recommended review pathway.
+
+---
+
+## XIII. THREE-DIVISION RESPONSIBILITY
+
+**SCOUT I — EPISTEMIC**
+
+Establishes the original jurisdictional evidence, document provenance, court records, appointment records, registration status, and chronology.
+
+**SCION II — SCIENTIFIC**
+
+Examines the relationships among jurisdictions, financial transactions, asset locations, corporate structures, regulatory classifications, and causal dependencies.
+
+**SECRETARY I|I — ARTICULATORY**
+
+Produces the governing-law description, statutory correspondence, jurisdictional distinctions, document genealogy, and accessible legal reference.
+
+The three divisions remain independently operable.
+
+---
+
+## XIV. GOVERNING DECLARATION
+
+No single geographic location establishes every applicable law.
+
+No governing-law clause automatically displaces mandatory statutory requirements.
+
+No appointment automatically establishes authority in every other state.
+
+No corporate office automatically displaces the law of incorporation for internal corporate affairs.
+
+No adviser registration automatically determines every state-law obligation.
+
+No transaction location independently determines every legal consequence.
+
+**STRATIFORM JURISDICTIONAL RULE**
+
+IDENTIFY THE RELATIONSHIP → ESTABLISH THE CONNECTION → LOCATE THE AUTHORITY → IDENTIFY THE GOVERNING LAW → TEST CONFLICTS → VERIFY THE DUTY → PRESERVE THE EVIDENCE → RECORD THE DETERMINATION.
+
+**GROUNDZERO +1HP — STRATIFORM**
+
+Evidence · Ethics · Epistemics.
+
+### 2\. Important statutory and regulatory findings
+
+These sources support the jurisdictional distinctions in the registry:
+
+* Trusts: Arizona A.R.S. § 14-10107 distinguishes the law governing trust terms from rules concerning validity and administration. Section 14-10108 addresses the principal place of administration. Governing law +1
+
+* Probate: Arizona A.R.S. § 14-3201 generally places the first estate proceeding in the county of the decedent's domicile, with a property-location alternative for a nonresident decedent. Arizona Legislature +1
+
+* Court jurisdiction: A.R.S. § 14-1302 addresses Arizona probate-court subject-matter jurisdiction over estates, protected persons, and trusts. Arizona Legislature
+
+* Conservatorships: Arizona recognizes registration of an out-of-state protective order and addresses transfer between states. Arizona Legislature +1
+
+* Powers of attorney: Arizona § 14-5501(C) recognizes certain powers validly executed in another U.S. jurisdiction. Arizona Legislature
+
+* Investment advisers: SEC and state registration responsibilities depend on regulatory status, assets under management, exemptions, and the adviser's principal office. Investment Advisers +2
+
+### 3\. Final jurisdictional decision sequence
+
+```mermaid
+
+flowchart TD
+    A["Identify fiduciary capacity"] --> B["Identify governing instrument or appointment"]
+    B --> C["Identify geographic and legal connections"]
+    C --> D["Determine court or regulatory authority"]
+    D --> E["Identify governing law"]
+    E --> F{"Multiple jurisdictions?"}
+    F -->|No| G["Verify mandatory rules and exceptions"]
+    F -->|Yes| H["Analyze choice-of-law and conflict rules"]
+    H --> G
+    G --> I["Identify applicable fiduciary duties"]
+    I --> J["Examine conduct and evidence"]
+    J --> K["Determine unresolved questions and review pathway"]
+```
+
