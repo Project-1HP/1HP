@@ -1,0 +1,272 @@
+### Epistemic Health Terminology
+
+Scientific, clinical, research, informational, and institutional terminology for examining how health knowledge is acquired, measured, interpreted, communicated, validated, and applied.
+
+Epistemic health terminology concerns the conditions under which health-related claims become knowable, evidentially supportable, scientifically interpretable, and responsibly communicated.
+
+A central distinction governs the registry:
+
+Health information ≠ clinical evidence ≠ scientific finding ≠ clinical diagnosis ≠ institutional determination.
+
+The following taxonomy separates established medical and scientific terminology from project-defined STRATIFORM terminology.
+
+### 01\. Health epistemology and knowledge formation
+
+| Term                    | Definition                                                                                                  |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Health epistemology     | Study of how health-related knowledge is acquired, justified, interpreted, and communicated.                |
+| Medical epistemology    | Examination of the knowledge foundations and reasoning used in medicine.                                    |
+| Clinical reasoning      | Interpretation of patient information to inform clinical judgments.                                         |
+| Clinical judgment       | Professional assessment based on relevant clinical information and expertise.                               |
+| Biomedical knowledge    | Knowledge concerning biological systems, disease mechanisms, and human health.                              |
+| Health literacy         | Capacity to find, understand, evaluate, and use health information and services.                            |
+| Epistemic uncertainty   | Uncertainty concerning what is known, justified, or supported by available evidence.                        |
+| Diagnostic uncertainty  | Uncertainty concerning the nature, cause, or classification of a health condition.                          |
+| Epistemic warrant       | Justification supporting acceptance of a knowledge claim.                                                   |
+| Knowledge translation   | Process of communicating and applying research knowledge in practice and policy.                            |
+| Evidence-based medicine | Integration of best available research evidence, clinical expertise, and patient values.                    |
+| Clinical equipoise      | Genuine professional uncertainty about the comparative merits of clinical interventions in a trial context. |
+
+### 02\. Clinical observation and documentation
+
+| Term                   | Definition                                                                             |
+| ---------------------- | -------------------------------------------------------------------------------------- |
+| Clinical observation   | Recorded observation of a person's health condition or clinical presentation.          |
+| Symptom                | Subjective experience reported by a person.                                            |
+| Sign                   | Observable or measurable indication of a health condition.                             |
+| Clinical history       | Documented account of relevant health experiences and events.                          |
+| Anamnesis              | Collection of a patient's medical history.                                             |
+| Physical examination   | Structured assessment of observable bodily characteristics and functions.              |
+| Clinical finding       | Result identified through examination, testing, or clinical assessment.                |
+| Differential diagnosis | Consideration of multiple possible explanations for a presentation.                    |
+| Clinical phenotype     | Observable characteristics associated with a biological or medical condition.          |
+| Longitudinal record    | Health documentation organized across time.                                            |
+| Clinical provenance    | Origin, authorship, chronology, and transformation history of clinical information.    |
+| Documentary integrity  | Preservation of the accuracy, completeness, authorship, and history of health records. |
+
+Important distinctions:
+
+* Symptom ≠ sign.
+
+* Observation ≠ diagnosis.
+
+* Clinical finding ≠ confirmed cause.
+
+* Missing documentation ≠ proof that an event did not occur.
+
+* A recorded diagnosis ≠ independent verification of its underlying evidence.
+
+### 03\. Biomedical and scientific research
+
+| Term                | Definition                                                                                        |
+| ------------------- | ------------------------------------------------------------------------------------------------- |
+| Biomedical research | Scientific investigation of biological processes and health-related questions.                    |
+| Clinical research   | Research involving human health, disease, interventions, or clinical outcomes.                    |
+| Epidemiology        | Study of the distribution and determinants of health-related conditions in populations.           |
+| Pathophysiology     | Study of functional changes associated with disease or abnormal physiological processes.          |
+| Etiology            | Cause or origin of a disease or condition.                                                        |
+| Pathogenesis        | Biological mechanisms through which a disease develops.                                           |
+| Biomarker           | Measurable indicator of a biological process, condition, or response.                             |
+| Outcome measure     | Defined variable used to assess a research outcome.                                               |
+| Endpoint            | Specifically designated outcome used in a study.                                                  |
+| Study population    | Defined group from which research participants are selected.                                      |
+| Cohort              | Group followed or examined according to defined characteristics or exposures.                     |
+| Control group       | Comparison group used to assess an intervention or exposure.                                      |
+| Confounding         | Distortion of an estimated relationship by another variable associated with exposure and outcome. |
+| External validity   | Extent to which findings can reasonably apply beyond the study conditions.                        |
+| Internal validity   | Extent to which a study supports its conclusions within its own design and data.                  |
+| Reproducibility     | Ability to obtain consistent results using the same data and analytical procedures.               |
+| Replicability       | Ability to obtain consistent findings through a new study or independent investigation.           |
+
+### 04\. Health measurement and metrology
+
+| Term                    | Definition                                                                                 |
+| ----------------------- | ------------------------------------------------------------------------------------------ |
+| Metrology               | Science of measurement and its application.                                                |
+| Measurand               | Quantity intended to be measured.                                                          |
+| Measurement validity    | Whether a measurement procedure appropriately assesses the intended construct or quantity. |
+| Measurement accuracy    | Closeness of a measured value to the relevant reference value.                             |
+| Measurement precision   | Closeness among repeated measurements.                                                     |
+| Calibration             | Establishing the relationship between an instrument's indications and reference standards. |
+| Sensitivity             | Ability of a test to identify individuals who have the condition of interest.              |
+| Specificity             | Ability of a test to identify individuals who do not have the condition of interest.       |
+| Reliability             | Consistency of a measurement or assessment under specified conditions.                     |
+| Measurement uncertainty | Quantified doubt associated with a measurement result.                                     |
+| Reference interval      | Range of values established for a specified reference population and method.               |
+| Clinical threshold      | Decision boundary used in a defined clinical context.                                      |
+| Physiological baseline  | Reference level describing an individual's or population's physiological state.            |
+| Signal-to-noise ratio   | Relationship between meaningful signal and background variation or interference.           |
+
+### 05\. Diagnostic and clinical epistemology
+
+| Term                      | Definition                                                                                                            |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Diagnostic validity       | Degree to which a diagnostic method identifies the condition it is intended to identify.                              |
+| Diagnostic accuracy       | Agreement between a diagnostic classification and an appropriate reference standard.                                  |
+| Diagnostic sensitivity    | Proportion of affected individuals correctly identified by a test.                                                    |
+| Diagnostic specificity    | Proportion of unaffected individuals correctly identified by a test.                                                  |
+| Positive predictive value | Probability that a positive test result corresponds to the condition of interest in the tested population.            |
+| Negative predictive value | Probability that a negative test result corresponds to absence of the condition of interest in the tested population. |
+| Differential assessment   | Structured consideration of competing diagnostic explanations.                                                        |
+| Diagnostic error          | A failure or delay in establishing an accurate and timely explanation of a health problem.                            |
+| Overdiagnosis             | Identification of a condition that would not have caused symptoms or harm during the person's lifetime.               |
+| Underdiagnosis            | Failure to identify a condition that is present.                                                                      |
+| Misclassification         | Incorrect assignment of an observation, individual, or condition to a category.                                       |
+| Diagnostic revision       | Change in diagnostic classification following additional information or reassessment.                                 |
+
+### 06\. Health information and data integrity
+
+| Term                          | Definition                                                                                 |
+| ----------------------------- | ------------------------------------------------------------------------------------------ |
+| Health information governance | Policies and responsibilities governing health information throughout its lifecycle.       |
+| Health information exchange   | Electronic or other structured transfer of health information between authorized entities. |
+| Data provenance               | Origin and transformation history of data.                                                 |
+| Data lineage                  | Traceable sequence of data movement and transformation.                                    |
+| Data integrity                | Preservation of data accuracy, completeness, consistency, and reliability.                 |
+| Data completeness             | Extent to which required information is present.                                           |
+| Data fidelity                 | Degree to which recorded information faithfully represents its source.                     |
+| Interoperability              | Ability of systems to exchange and meaningfully use information.                           |
+| Semantic interoperability     | Ability to preserve and interpret the meaning of exchanged information.                    |
+| Metadata                      | Information describing the characteristics, context, or structure of a record.             |
+| Audit trail                   | Chronological record of relevant access, changes, and actions.                             |
+| Record reconciliation         | Comparison and resolution of discrepancies across records.                                 |
+| Data minimization             | Limiting information collection or processing to what is necessary for a defined purpose.  |
+| De-identification             | Processing information to reduce its association with identifiable individuals.            |
+
+### 07\. Health systems and institutional epistemology
+
+| Term                             | Definition                                                                                         |
+| -------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Health-system governance         | Structures and processes through which health systems are directed and held accountable.           |
+| Clinical governance              | Framework for maintaining and improving the quality and safety of clinical care.                   |
+| Institutional accountability     | Responsibility of an organization for its decisions, actions, and obligations.                     |
+| Health-system performance        | Assessment of how effectively a health system achieves defined objectives.                         |
+| Access to care                   | Ability to obtain appropriate health services when needed.                                         |
+| Continuity of care               | Degree to which health services are coordinated and consistent over time.                          |
+| Care coordination                | Organization of activities and information among people and services involved in care.             |
+| Administrative determination     | Decision made through an institutional or administrative process.                                  |
+| Utilization review               | Assessment of the medical necessity, appropriateness, or efficiency of health services.            |
+| Clinical documentation integrity | Accuracy and consistency of clinical documentation in representing the care and findings recorded. |
+| Health equity                    | Absence of unfair and avoidable differences in health outcomes and opportunities for health.       |
+| Institutional bias               | Systematic distortion in institutional processes or decisions.                                     |
+| Information asymmetry            | Unequal distribution of relevant information among parties.                                        |
+| Procedural transparency          | Visibility and explainability of institutional processes and decisions.                            |
+
+### 08\. Research ethics, rights, and safeguards
+
+| Term                             | Definition                                                                                                               |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Research ethics                  | Principles governing the responsible conduct of research.                                                                |
+| Informed consent                 | Voluntary agreement based on adequate information and understanding.                                                     |
+| Assent                           | Affirmative agreement by a person who cannot legally provide full informed consent, where applicable.                    |
+| Institutional Review Board (IRB) | Committee responsible for reviewing covered human-subject research under applicable requirements.                        |
+| Human-subject protection         | Safeguards for individuals participating in research.                                                                    |
+| Beneficence                      | Ethical obligation to maximize potential benefits and minimize harms.                                                    |
+| Nonmaleficence                   | Principle of avoiding or minimizing harm.                                                                                |
+| Justice                          | Fair distribution of research burdens and benefits.                                                                      |
+| Confidentiality                  | Protection of information against unauthorized disclosure.                                                               |
+| Privacy                          | Appropriate control over access to and use of personal information.                                                      |
+| Vulnerability                    | Circumstances that may increase the risk of coercion, exploitation, or harm.                                             |
+| Adverse event                    | Unfavorable occurrence associated temporally with a medical intervention or research participation.                      |
+| Serious adverse event            | Adverse event meeting specified seriousness criteria.                                                                    |
+| Research misconduct              | Fabrication, falsification, or plagiarism in proposing, conducting, or reporting research, under applicable definitions. |
+| Conflict of interest             | Circumstance in which secondary interests may improperly influence professional judgment or responsibilities.            |
+
+### 09\. AI-mediated health information
+
+| Term                       | Definition                                                                                         |
+| -------------------------- | -------------------------------------------------------------------------------------------------- |
+| Clinical decision support  | Information or tools intended to assist clinical decision-making.                                  |
+| Algorithmic bias           | Systematic differences in algorithmic performance or outcomes across groups or contexts.           |
+| Model validation           | Evaluation of a model's performance against defined criteria and data.                             |
+| Model calibration          | Assessment of agreement between predicted probabilities and observed frequencies.                  |
+| Training-data provenance   | Origin and documentation of data used to train a model.                                            |
+| Dataset shift              | Change in the statistical characteristics of data between development and deployment settings.     |
+| Automation bias            | Tendency to over-rely on automated recommendations or outputs.                                     |
+| Explainability             | Ability to communicate how or why a system produced an output.                                     |
+| Human oversight            | Meaningful human review and responsibility within an automated process.                            |
+| Hallucination              | AI-generated content that is unsupported or fabricated while presented as factual.                 |
+| Clinical safety validation | Evaluation of whether a system meets defined safety requirements in its intended clinical context. |
+| Intended use               | Defined purpose, population, and conditions for which a system is designed or authorized.          |
+
+Governing distinction: An AI-generated health statement is not automatically a medical finding, clinical recommendation, validated scientific conclusion, or legally authoritative determination.
+
+### 10\. STRATIFORM project-defined health epistemology
+
+The following terms are project architecture, not established medical specialties or universally recognized clinical classifications.
+
+| Project term                       | Operational meaning                                                                                                     |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Health Epistemic Stratification    | Organization of health claims according to source, evidence, analytical status, and authority.                          |
+| Health Articulacy Substrate        | Foundational information structures supporting intelligible health documentation and communication.                     |
+| Health Substrate Articulacy        | Capacity of an underlying health information system to describe its own state, relationships, and limitations.          |
+| Health Provenance Integrity        | Preservation of source, authorship, chronology, and transformation history.                                             |
+| Health Intelligibility             | Degree to which health information is understandable, traceable, and accurately represented.                            |
+| Health Diagnostic Operability      | Capacity to examine health-related information, processes, and decisions without conflating their distinct authorities. |
+| Health Continuity Stratification   | Organization of health information across time, transitions, corrections, and dependencies.                             |
+| Health Epistemic Equilibrium       | Preservation of observation, interpretation, uncertainty, and competing explanations without silent substitution.       |
+| Health Evidence Differentiation    | Separation of reported symptoms, observed signs, measurements, research evidence, and formal findings.                  |
+| Health Interpretive Accountability | Traceability of who interpreted health information, under what authority, and on what evidentiary basis.                |
+
+### 11\. Health epistemic classification
+
+A proposed STRATIFORM classification for the status of health-related claims:
+
+| Status                           | Meaning                                                                                           |
+| -------------------------------- | ------------------------------------------------------------------------------------------------- |
+| H-0 — Unspecified                | Source or evidentiary position has not been established.                                          |
+| H-1 — Reported                   | Information has been reported by an identifiable or documented source.                            |
+| H-2 — Observed                   | A relevant observation has been recorded.                                                         |
+| H-3 — Documented                 | Supporting records or measurements are available.                                                 |
+| H-4 — Corroborated               | Independent or additional evidence supports the claim.                                            |
+| H-5 — Analytically Evaluated     | Evidence and alternative explanations have been examined.                                         |
+| H-6 — Scientifically Supported   | A conclusion is supported by an appropriate scientific method and evidence.                       |
+| H-7 — Clinically Determined      | A qualified clinical professional has made a determination within the relevant scope of practice. |
+| H-8 — Institutionally Determined | An authorized institution has issued a formal determination.                                      |
+| H-9 — Unresolved                 | Available evidence does not support a defensible conclusion.                                      |
+
+These statuses are not necessarily a linear progression. A health claim can be clinically determined while its underlying scientific mechanism remains uncertain. An institutional determination can also be disputed or subsequently revised.
+
+### 12\. Three-division application
+
+| Division                      | Health-related responsibility                                                                                | Primary question                                                |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| Scout I — Epistemic           | Source, chronology, provenance, authorship, documentation, attribution, uncertainty.                         | What is known, reported, recorded, and independently traceable? |
+| Scion II — Scientific         | Measurement, methodology, hypotheses, comparison, statistical evaluation, reproducibility.                   | What can be scientifically tested, measured, or supported?      |
+| Secretary I\|I — Articulatory | Clinical terminology, descriptive intelligibility, graphemic integrity, documentary clarity, reconstruction. | Is the information accurately represented and understandable?   |
+
+The three divisions operate independently or in coordination. None substitutes for licensed clinical judgment, research ethics review, or institutional authority.
+
+### 13\. Governing epistemic distinctions
+
+* Health information ≠ clinical evidence.
+
+* Clinical evidence ≠ scientific consensus.
+
+* Scientific finding ≠ clinical diagnosis.
+
+* Clinical diagnosis ≠ legal determination.
+
+* Symptom ≠ physiological sign.
+
+* Association ≠ causation.
+
+* Measurement ≠ interpretation.
+
+* AI output ≠ validated medical knowledge.
+
+* Institutional decision ≠ independent scientific verification.
+
+* Absence of documentation ≠ proof of absence.
+
+* Diagnostic uncertainty ≠ diagnostic failure.
+
+* Research participation ≠ consent to unrelated information use.
+
+STRATIFORM governing declaration
+
+Health epistemic integrity requires preservation of the original observation, traceability of its source, differentiation of clinical and scientific interpretation, accurate measurement, transparent uncertainty, responsible communication, and appropriate authority for each determination.
+
+Scout establishes the evidentiary position. Scion examines scientific support. Secretary establishes descriptive and documentary intelligibility.
+
+The resulting architecture supports health research and institutional accountability without presenting a research classification as an individual medical diagnosis.
