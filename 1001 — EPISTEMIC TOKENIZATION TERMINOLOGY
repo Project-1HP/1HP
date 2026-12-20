@@ -1,0 +1,226 @@
+### EPISTEMIC TOKENIZATION TERMINOLOGY
+
+Digital Assets · Distributed Ledgers · Cryptographic Representation · Asset Provenance · Economic Rights · Ownership · Governance · Financial Integrity · Scientific Verification
+
+### 01\. Terminological calibration
+
+Epistemic tokenization is a proposed analytical framework for examining how real-world assets, digital objects, information, rights, obligations, and economic relationships are represented through tokens—and whether those representations are accurate, attributable, verifiable, intelligible, and supported by appropriate evidence.
+
+### Foundational definition
+
+> Epistemic tokenization is the evidence-oriented examination of the origin, identity, representation, authorization, ownership claims, economic characteristics, transferability, and verification status of tokenized objects and interests.
+
+The term is not an established blockchain or financial classification. It combines established concepts from epistemology, cryptography, accounting, property analysis, information science, and distributed ledger technology.
+
+### The fundamental distinction
+
+Tokenization creates a digital representation. It does not automatically create, transfer, authenticate, or legally establish the underlying asset or right.
+
+| Concept              | Primary question                                                             |
+| -------------------- | ---------------------------------------------------------------------------- |
+| Token existence      | Does the digital token exist?                                                |
+| Token authenticity   | Is the token associated with the claimed issuer or contract?                 |
+| Asset existence      | Does the asserted underlying asset exist?                                    |
+| Asset identification | Can the underlying asset be uniquely identified?                             |
+| Ownership            | Who legally or beneficially owns the relevant interest?                      |
+| Authority            | Was the token issued by an appropriately authorized party?                   |
+| Entitlement          | What rights, if any, does the token confer?                                  |
+| Valuation            | What is the defensible economic value?                                       |
+| Redemption           | Can the token be exchanged for the asserted underlying asset or entitlement? |
+| Enforceability       | Can the relevant rights or obligations be enforced under applicable law?     |
+
+### 02\. Foundational tokenization terminology
+
+| Term                 | Technical meaning                                                                            |
+| -------------------- | -------------------------------------------------------------------------------------------- |
+| Tokenization         | Creation of a digital token representing an asset, right, interest, or other defined object. |
+| Token                | Digital unit or identifier governed by a specified protocol or system.                       |
+| Digital asset        | Digitally represented asset or resource.                                                     |
+| Tokenized asset      | Asset or asserted interest represented through a token.                                      |
+| Token representation | Digital description or mapping of an underlying object or interest.                          |
+| Token issuance       | Creation and distribution of tokens.                                                         |
+| Token minting        | Protocol-level creation of token units.                                                      |
+| Token burning        | Protocol-level removal of token units.                                                       |
+| Token supply         | Quantity of tokens existing under the relevant issuance rules.                               |
+| Token allocation     | Assignment of tokens to specified recipients or categories.                                  |
+| Token distribution   | Process of transferring or making tokens available.                                          |
+| Token circulation    | Movement and availability of tokens within an economic system.                               |
+| Token transfer       | Movement of a token between addresses or accounts.                                           |
+| Token custody        | Control or safekeeping of tokens or associated cryptographic keys.                           |
+| Token retirement     | Removal of a token from active use under specified rules.                                    |
+| Token metadata       | Information describing a token or its associated object.                                     |
+| Token standard       | Technical specification defining token interfaces and behavior.                              |
+| Token contract       | Smart contract implementing token operations.                                                |
+
+### 03\. Token classification and economic structure
+
+| Classification               | Definition                                                                                         |
+| ---------------------------- | -------------------------------------------------------------------------------------------------- |
+| Fungible token               | Interchangeable unit within a defined token class.                                                 |
+| Non-fungible token (NFT)     | Individually distinguishable token.                                                                |
+| Semi-fungible token          | Token that can be interchangeable within defined classes or conditions.                            |
+| Utility token                | Token intended to provide access to a service, function, or platform.                              |
+| Governance token             | Token carrying specified governance participation rights.                                          |
+| Payment token                | Token designed for payment or transfer of value.                                                   |
+| Security token               | Token that may represent a regulated security depending on its characteristics and applicable law. |
+| Asset-backed token           | Token associated with an asserted underlying asset or pool of assets.                              |
+| Commodity-linked token       | Token associated with a commodity-related exposure or entitlement.                                 |
+| Real-world asset token (RWA) | Token representing or referencing a real-world asset or associated interest.                       |
+| Stablecoin                   | Digital asset designed to maintain a specified value relationship.                                 |
+| Synthetic asset              | Financial instrument designed to reproduce or reference another asset's economic exposure.         |
+| Receipt token                | Token representing a deposit, position, or claim under defined arrangements.                       |
+| Derivative token             | Token representing an exposure derived from another asset or reference variable.                   |
+| Reputation token             | Digital representation of a defined reputation-related measure or entitlement.                     |
+| Identity token               | Token or digital object associated with an identity representation.                                |
+| Data token                   | Token representing access to, control over, or a defined relationship with data.                   |
+
+Classification warning: These categories describe technical or economic designs. They do not automatically determine legal status.
+
+### 04\. Asset identity and provenance terminology
+
+| Term                           | Technical meaning                                                                                  |
+| ------------------------------ | -------------------------------------------------------------------------------------------------- |
+| Asset identity                 | Distinguishing characteristics used to identify an asset.                                          |
+| Asset registry                 | Organized record of identified assets and associated information.                                  |
+| Asset identifier               | Unique or contextually unique reference assigned to an asset.                                      |
+| Asset provenance               | Documented origin and history of an asset.                                                         |
+| Chain of title                 | Sequence of documented ownership interests and transfers.                                          |
+| Beneficial ownership           | Ownership or economic benefit held by or for a person, potentially distinct from registered title. |
+| Legal title                    | Ownership recognized through the applicable legal framework.                                       |
+| Custodial ownership            | Holding or control of an asset on behalf of another party under a custodial arrangement.           |
+| Encumbrance                    | Claim, restriction, lien, or other burden affecting an asset.                                      |
+| Asset verification             | Examination of evidence supporting an asset's existence, identity, and relevant characteristics.   |
+| Asset attestation              | An attributable assertion concerning an asset or its condition.                                    |
+| Asset reconciliation           | Comparison of asset records against independent evidence or accounting records.                    |
+| Asset registry synchronization | Alignment of token records with the relevant external asset registry.                              |
+| Title verification             | Examination of evidence supporting ownership or legal title.                                       |
+| Chain-of-custody record        | Chronological record of custody and handling.                                                      |
+| Asset substitution             | Replacement of an identified asset with another asset.                                             |
+| Double issuance                | Creation of multiple representations or claims that exceed the authorized underlying interest.     |
+| Duplicate representation       | Multiple tokens or records representing the same asserted asset or interest.                       |
+| Fractionalization              | Division of an asset or economic interest into smaller units or shares.                            |
+| Asset segregation              | Separation of assets by ownership, purpose, or custodial status.                                   |
+
+### Provenance questions
+
+Every tokenized asset should be examined against the following questions:
+
+* What precisely is being represented?
+
+* Does the underlying object or interest exist?
+
+* Who created the original asset record?
+
+* Who authorized token issuance?
+
+* Who holds legal title?
+
+* Who holds beneficial interests?
+
+* Are there liens, restrictions, or competing claims?
+
+* Can the token be reconciled with the underlying asset?
+
+* What happens if the underlying asset is sold, damaged, destroyed, or transferred?
+
+* What evidence supports each assertion?
+
+### 05\. Rights, entitlements, and obligations
+
+Tokenization can represent different kinds of relationships. These must not be treated as equivalent.
+
+| Term                    | Technical or legal meaning                                                                               |
+| ----------------------- | -------------------------------------------------------------------------------------------------------- |
+| Ownership interest      | An interest recognized as ownership under the applicable legal framework.                                |
+| Beneficial interest     | An economic or beneficial interest in an asset or arrangement.                                           |
+| Contractual right       | A right arising from an agreement.                                                                       |
+| Access right            | Permission to access a resource, service, or system.                                                     |
+| Usage right             | Permission to use an asset or resource under defined conditions.                                         |
+| Revenue participation   | Contractual entitlement to a specified portion of revenue.                                               |
+| Profit participation    | Contractual entitlement tied to defined profit calculations.                                             |
+| Debt claim              | A claim for repayment of an obligation.                                                                  |
+| Equity interest         | An ownership interest in an entity or enterprise.                                                        |
+| Voting right            | Authority to participate in specified decisions.                                                         |
+| Redemption right        | Contractual or other recognized entitlement to exchange a token for an asset, payment, or other benefit. |
+| Transfer right          | Permission or legal capacity to transfer an interest.                                                    |
+| Licensing right         | Permission to use intellectual property or another protected resource under specified conditions.        |
+| Collateral interest     | An interest securing an obligation.                                                                      |
+| Beneficiary entitlement | A benefit available to a person under a trust, contract, or other legal arrangement.                     |
+| Restriction             | Limitation on use, transfer, redemption, or exercise of a right.                                         |
+| Obligation              | A duty to perform or refrain from specified conduct.                                                     |
+| Covenant                | A binding promise or undertaking under an applicable legal arrangement.                                  |
+| Conditional entitlement | A right that arises or becomes exercisable when specified conditions are met.                            |
+
+Epistemic requirement: The token's technical metadata, the issuer's description, and the legally operative documents must be compared. A token label alone does not establish an enforceable right.
+
+### 06\. Token issuance and lifecycle terminology
+
+| Term             | Technical meaning                                                                                    |
+| ---------------- | ---------------------------------------------------------------------------------------------------- |
+| Issuer           | Person or organization creating or issuing a token.                                                  |
+| Originator       | Source from which the underlying asset, information, or interest originates.                         |
+| Sponsor          | Entity supporting or financing an issuance or project.                                               |
+| Underwriter      | Entity undertaking specified distribution or placement responsibilities where applicable.            |
+| Distributor      | Entity involved in making tokens available to recipients.                                            |
+| Registrar        | Entity maintaining a relevant ownership or issuance record.                                          |
+| Transfer agent   | Entity performing specified recordkeeping and transfer functions.                                    |
+| Custodian        | Entity holding assets or controlling them on behalf of another party.                                |
+| Token holder     | Person or entity controlling or holding tokens through an account, wallet, or custodial arrangement. |
+| Beneficiary      | Person or entity entitled to receive a defined benefit.                                              |
+| Mint authority   | Mechanism or party authorized to create tokens.                                                      |
+| Burn authority   | Mechanism or party authorized to destroy or retire tokens.                                           |
+| Supply schedule  | Defined pattern of token issuance or release.                                                        |
+| Vesting schedule | Rules governing when allocated tokens become available.                                              |
+| Lockup period    | Period during which specified transfers or uses are restricted.                                      |
+| Token migration  | Movement from one token contract, network, or technical implementation to another.                   |
+| Contract upgrade | Modification or replacement of a token's governing software.                                         |
+| Redemption event | Event in which tokens are exchanged for an underlying entitlement.                                   |
+| Maturity         | Date or condition when a financial obligation or instrument reaches its specified endpoint.          |
+| Wind-down        | Orderly termination of a token arrangement or service.                                               |
+| Deregistration   | Removal from a registry where such removal is supported and applicable.                              |
+
+### Token lifecycle
+
+```text
+
+ASSET / INTEREST IDENTIFICATION
+          ↓
+SOURCE AND TITLE EXAMINATION
+          ↓
+ISSUER AUTHORITY VERIFICATION
+          ↓
+RIGHTS AND OBLIGATIONS DEFINITION
+          ↓
+TOKEN DESIGN AND CLASSIFICATION
+          ↓
+SMART CONTRACT IMPLEMENTATION
+          ↓
+INDEPENDENT TECHNICAL REVIEW
+          ↓
+ISSUANCE AND DISTRIBUTION
+          ↓
+CUSTODY AND TRANSFER
+          ↓
+RECONCILIATION AND AUDIT
+          ↓
+REDEMPTION / RETIREMENT / WIND-DOWN
+```
+
+### 07\. Token economics and measurement
+
+| Term                    | Technical meaning                                                                                       |
+| ----------------------- | ------------------------------------------------------------------------------------------------------- |
+| Tokenomics              | Study of token supply, distribution, incentives, demand, and economic behavior.                         |
+| Token valuation         | Estimation of the economic value of a token.                                                            |
+| Market capitalization   | Token price multiplied by a defined supply measure.                                                     |
+| Fully diluted valuation | Token price multiplied by a stated fully diluted supply assumption.                                     |
+| Circulating supply      | Estimated amount of tokens available in circulation under a stated methodology.                         |
+| Maximum supply          | Maximum number of tokens permitted by the system's rules.                                               |
+| Total supply            | Total tokens currently issued, subject to the chosen accounting convention.                             |
+| Emission rate           | Rate at which new tokens are introduced.                                                                |
+| Inflation rate          | Rate of increase in token supply over a defined period.                                                 |
+| Deflationary mechanism  | Mechanism intended to reduce supply or its growth rate.                                                 |
+| Token velocity          | Rate at which tokens circulate or change hands under a specified measurement.                           |
+| Liquidity depth         | Amount of available liquidity across a range of prices.                                                 |
+| Market depth            | Available buy and sell orders at different price levels.                                                |
+| Price discovery         | Process through which market particip
